@@ -1,0 +1,2407 @@
+# Nobu8.hlp: KEY<TAB>English (tools/hlp.py: keys and marks; script/hlp_nobu8.txt has the Japanese)
+1	The Screens (Main)
+t2	Setup Window
+3	Clan Choice Screen   |The Screens
+5	Note: Click the parts marked * in the picture below for an explanation.
+t7	Fictional Scenario Window
+8	Fictional Scenario Screen   |The Screens
+t12	Strategy Screen
+13	Strategy Screen   |The Screens
+t17	Strategy Window
+18	Strategy Window   |The Screens
+19	• Strategy Window of your own clan
+22	• Strategy Window of another clan
+t24	Battle Screen (Field Battle)
+25	Battle Screen (Field Battle)   |The Screens
+t29	Battle Screen (Siege)
+30	Battle Screen (Siege)   |The Screens
+37	Strategy Commands
+t38	Corps
+39	Corps   |Strategy Commands - Commands^**
+40	Creates a corps unit.
+41	How to|: 1. Click [Corps] in the Strategy Window. Or choose "Corps" from the Commands menu.
+42	2. The Create Corps Unit Window appears. Choose the staff officers, unit types, troops, gold, rice, escort troops, horses and guns.^3. Click [OK] to create the corps unit. Choose its target on the strategy map.^4. When you have chosen the target, the Corps Unit Window appears. Choose the corps action.
+43	Description|: Creates a corps unit to attack another clan or to carry goods to your own castles.
+44	A corps unit can be given the following six corps actions. Which of them you can choose depends on the target.
+45	[Attack]>Attacks another clan's corps unit or castle. A battle begins when the corps unit reaches the target.^>Only if the target is another clan's corps unit or castle.^[Organise]>Reorganises the corps together with another corps unit of your own. Possible when the corps unit reaches the target. The commander-in-chief cannot be changed.^>Only if the target is one of your own corps units.^[Split]>Splits the corps unit. Possible when the corps unit reaches the target. After the split, choose where to place the new corps unit. The commander-in-chief cannot be changed.
+46	>Only if the target is not a castle.^[Transport]>Carries goods to one of your own castles. When the corps unit reaches the castle, it enters and hands over the goods. The corps is then disbanded and the officers return to their home castles.^>Only if the target is one of your own castles.^[Pursue]>Follows a corps unit until that unit is disbanded or the order is cancelled.^>Only if the target is a corps unit.^[Move]>Moves the corps unit to the target. When it arrives, it waits. If there is already a unit there, it is placed on a tile nearby. If the target is your own castle, the unit enters it and disbands.
+47	>Only if the target is not another clan's castle.
+48	How far a corps unit can go in one turn depends on its Movement. The more officers and troops it has, the lower its Movement.
+t49	Develop
+50	Develop   |Strategy Commands - Commands^*
+51	Creates a development unit.
+52	How to|: 1. Click [Develop] in the Strategy Window. Or choose "Develop" from the Commands menu.
+53	2. The Development Unit Window appears. Choose the officers and the development terrain.^3. Click [OK] to create the development unit and begin the work.
+54	Effect|: Income of rice, gold, troops or guns UP
+55	Gold DOWN
+56	Description|: Builds {development terrain} (rice paddies, fields, towns, specialities, villages, smithies, free markets) in the castle's domain, which brings income (rice, gold, troops, guns). To build it, you create a development unit. What can be built depends on the terrain. The time needed depends on the Politics and skills of the magistrate and of the other officers.
+t57	List of Development Terrain
+60.0	Name
+60.1	Income^(when)
+60.2	Where It Can Be Built
+60.3	Gold^needed
+60.4	Notes
+61.0	Rice Paddy LV1
+61.1	Rice^(9th month)
+61.2	Marsh^Flat land next to a river or lake^Flat land within 3 tiles of a river with flood control
+61.3	100
+61.4	The higher the LV, the higher the income.^LV3 needs a magistrate with the Farming skill.
+62.0	Rice Paddy LV2
+62.3	200
+63.0	Rice Paddy LV3
+63.3	300
+64.0	Field
+64.2	Flat land or hills not next to a river or lake^Flat land or hills with no flood-controlled river within 3 tiles
+64.4	Brings more rice than Rice Paddy LV1, but less than Rice Paddy LV2.
+65.0	Town LV1
+65.1	Gold^(monthly)
+65.2	Flat land
+65.4	The higher the LV, the higher the income.^LV3 needs a magistrate with the Commerce skill.
+66.0	Town LV2
+67.0	Town LV3
+68.0	Speciality
+68.1	Gold^or^rice^(depends on^the goods)
+68.2	Flat land, hills
+68.4	Each province has its own speciality. Some bring gold, others rice.
+69.0	Village LV1
+69.1	Troops^(monthly)
+69.4	The higher the LV of the village, the higher the castle's troop limit. When the castle reaches its limit, its troops no longer increase.^LV3 needs a magistrate with the Building skill.
+70.0	Village LV2
+71.0	Village LV3
+72.0	Free Market
+72.3	500
+72.4	One can be built each time the "Build Free Market" event takes place.
+73.0	Gunsmith Village
+73.1	Guns^(monthly)
+73.4	One can be built each time the "Gunsmith Visit" event takes place.
+t75	Build
+76	Build   |Strategy Commands - Commands^**
+77	Creates a building unit.
+78	How to|: 1. Click [Build] in the Strategy Window. Or choose "Build" from the Commands menu.
+79	2. The Create Building Unit Window appears. Choose the officers.^3. Click [OK] to create the building unit. Choose its target on the strategy map.^4. When you have chosen the target, the Building Unit Window appears. Choose the work.^5. Click [OK] and the building unit sets out. When it arrives, it begins the work.
+80	Effect|: Depends on the work^Description|: Creates a building unit to do building work on the strategy map (build castles, repair, flood control, build roads).
+81	A building unit can be given the following six kinds of work. Which of them you can choose depends on the target.
+82	[Build Castle]>Builds a new branch castle. Costs 2000 gold.^>Only if the target is flat land or hills outside every domain. A province can have no more than 4 branch castles. Not possible on tiles next to a border.^[Repair]>Raises the castle's Defence. With a high Defence, the terrain effect of the keep and towers and the strength of the gates are higher in battle. Costs 50 gold.^>Only if the target is one of your own castles.^[Flood Control]>Builds a levee along a river. More tiles can then be made into rice paddies, and typhoons and floods do less damage. Choose where the work starts and ends. Costs 200 gold.
+83	>Only if the target is a river without flood control.^[Build Road]>Builds a new road. Choose where it starts and ends. Costs 100 gold.^>The target can be any tile outside other clans' domains. It has no effect on terrain where no road can be built, such as sea or mountains.^[Demolish]>Removes development terrain or buildings (castles, roads, levees) and restores the original terrain. Costs 2000 gold for a branch castle, nothing for the rest.^>Only if the target is development terrain or a building in your own domain.
+84	[Move]>Moves the building unit to the target. When it arrives, it waits. If there is already a unit there, it is placed on a tile nearby. If the target is your own castle, the unit enters it and disbands.^>Only if the target is not another clan's castle.
+85	How far a building unit can go in one turn does not depend on the number of its officers. The time needed for the work depends on the Politics and skills of the magistrate and of the other officers.
+t86	Ploys Commands
+87	Ploys Commands   |Strategy Commands - Commands
+88	Commands for plotting against other clans.
+89	Description|: Plots against another clan. Success depends on Prestige, the officer's Intellect and the target officer's Loyalty. Not possible against your allies.
+90	[Ploys]^There are six Ploys commands:
+91	l>{Incite}^l>{Rebellion}^l>{Rumours}^l>{Sway}^l>{Assassinate}^l>{Ploy}
+t92	Incite (Strategy Commands)
+93	Incite   |Strategy Commands - Commands - Ploys^*
+94	Makes another clan's officer change sides in battle.
+95	How to|: 1. Click [Ploys] in the Strategy Window, then the subcommand [Incite]. Or choose "Ploys - Incite" from the Commands menu.
+96	2. The Incite Window appears. Choose the officer and the target.^3. Click [OK] to carry out the command. If the target is far away, this may take several months.
+97	Effect|: The target changes sides during a battle^Description|: Makes another clan's officer promise to change sides in battle. If it succeeds, you can call him over with the battle command "Rider - Incite". Not possible with daimyo and allied clans. The higher your clan's Prestige and the officer's Intellect, the better the chance of success.
+t98	Rebellion
+99	Rebellion   |Strategy Commands - Commands - Ploys^*
+100	Makes another clan's officer rebel.
+101	How to|: 1. Click [Ploys] in the Strategy Window, then the subcommand [Rebellion]. Or choose "Ploys - Rebellion" from the Commands menu.
+102	2. The Rebellion Window appears. Choose the officer and the target.^3. Click [OK] to carry out the command. If the target is far away, this may take several months.
+103	Effect|: The target rebels or leaves his clan^Description|: Urges another clan's officer to rebel. If it succeeds, a castle lord is more likely to rebel, and other officers are more likely to leave their clan. The higher your clan's Prestige and the officer's Intellect, the better the chance of success.
+t104	Rumours
+105	Rumours   |Strategy Commands - Commands - Ploys^*
+106	Lowers the Loyalty of another clan's officer.
+107	How to|: 1. Click [Ploys] in the Strategy Window, then the subcommand [Rumours]. Or choose "Ploys - Rumours" from the Commands menu.
+108	2. The Rumours Window appears. Choose the officer and the target.^3. Click [OK] to carry out the command. If the target is far away, this may take several months.
+109	Effect|: The target's Loyalty |DOWN^Description|: Spreads bad rumours about another daimyo to turn an officer against him. If it succeeds, the officer's Loyalty falls. The higher the friendship between your clan and the target clan and the officer's Intellect, the better the chance of success. A ninja has an even better chance.
+t110	Sway
+111	Sway   |Strategy Commands - Commands - Ploys^*
+112	Changes the character of another clan's officer.
+113	How to|: 1. Click [Ploys] in the Strategy Window, then the subcommand [Sway]. Or choose "Ploys - Sway" from the Commands menu.
+114	2. The Sway Window appears. Choose the officer and the target.^3. Click [OK] to carry out the command. If the target is far away, this may take several months.
+115	Effect|: Changes the target's character^Description|: Changes the mind of another clan's officer. If it succeeds, his character (whether he values duty or Prestige) becomes more like that of your officer. Ploys and diplomacy then become easier. The higher the officer's Intellect, the better the chance of success. A ninja has an even better chance.
+t116	Assassinate
+117	Assassinate   |Strategy Commands - Commands - Ploys^*
+118	Assassinates another clan's officer.
+119	How to|: 1. Click [Ploys] in the Strategy Window, then the subcommand [Assassinate]. Or choose "Ploys - Assassinate" from the Commands menu.
+120	2. The Assassinate Window appears. Choose the officer and the target.^3. Click [OK] to carry out the command. If the target is far away, this may take several months.
+121	Effect|: Kills the target^Description|: Assassinates another clan's officer. If it succeeds, the officer dies. The higher the officer's War and Intellect, the better the chance of success. A ninja or a swordsman has an even better chance.
+t122	Ploy (Strategy Commands)
+123	Ploy   |Strategy Commands - Commands - Ploys^*
+124	Lowers the Defence of another clan's castle.
+125	How to|: 1. Click [Ploys] in the Strategy Window, then the subcommand [Ploy]. Or choose "Ploys - Ploy" from the Commands menu.
+126	2. The Ploy Window appears. Choose the officer and the target.^3. Click [OK] to carry out the command. If the target is far away, this may take several months.
+127	Effect|: The castle's Defence |DOWN^Description|: Sets fire to another clan's castle. If it succeeds, the castle's Defence falls. Sometimes some of its rice is lost too. The higher the officer's Intellect, the better the chance of success. A ninja has an even better chance.
+t128	Diplomacy Commands
+129	Diplomacy Commands   |Strategy Commands - Commands
+130	Commands for diplomacy. There are seven of them.
+131	Description|: Deals with other clans: form alliances, raise friendship and so on. Success depends on Prestige, friendship, the officer's Politics, court titles and so on.
+132	[Diplomacy]^There are seven Diplomacy commands:
+133	l>{Alliance}^l>{Marriage}^l>{Absorb}^l>{Demand}^l>{Tribute}^l>{Break Pact}^l>{Aid}
+t134	Alliance
+135	Alliance   |Strategy Commands - Commands - Diplomacy^*
+136	Forms an alliance with another clan.
+137	How to|: 1. Click [Diplomacy] in the Strategy Window, then the subcommand [Alliance]. Or choose "Diplomacy - Alliance" from the Commands menu.
+138	2. The Alliance Window appears. Choose the officer and the target.^3. Click [OK] to carry out the command. If the target is far away, this may take several months.
+139	Effect|: Alliance with the target daimyo, friendship |UP^Description|: Negotiates a pact of non-aggression with another clan. If it succeeds, the pact is made and friendship rises. An ally can be asked for reinforcements in a siege with "Aid". Neither side can attack the other until the alliance is ended with "Break Pact". The higher your clan's Prestige, friendship with the target clan and the officer's Politics, the better the chance of success. The Diplomacy skill raises the chance further.
+t140	Marriage
+141	Marriage   |Strategy Commands - Commands - Diplomacy^*
+142	Forms a marriage tie with another clan.
+143	How to|: 1. Click [Diplomacy] in the Strategy Window, then the subcommand [Marriage]. Or choose "Diplomacy - Marriage" from the Commands menu.
+144	2. The Marriage Window appears. Choose the officer and the target.^3. Click [OK] to carry out the command. If the target is far away, this may take several months.
+145	Effect|: Marriage tie with the target daimyo, friendship |UP^Description|: Offers one of your princesses in marriage to another clan. If its daimyo is already married, the offer goes to one of his kin. Only possible if you have an unmarried princess. If it succeeds, the clans are tied by marriage and friendship rises. The higher your clan's Prestige, friendship with the target clan and the officer's Politics, the better the chance of success. The Diplomacy skill raises the chance further.
+t146	Absorb
+147	Absorb   |Strategy Commands - Commands - Diplomacy^*
+148	Brings an independent power under your rule.
+149	How to|: 1. Click [Diplomacy] in the Strategy Window, then the subcommand [Absorb]. Or choose "Diplomacy - Absorb" from the Commands menu.
+150	2. The Absorb Window appears. Choose the officer and the target.^3. Click [OK] to carry out the command. If the target is far away, this may take several months.
+151	Effect|: The independent power joins you^Description|: Urges an independent power to submit to you. If it succeeds, its castle lord becomes your retainer and you gain its castle, goods and officers. The higher your clan's Prestige and the officer's Politics, the better the chance of success. The Diplomacy skill raises the chance further.
+t152	Demand (Strategy Commands)
+153	Demand   |Strategy Commands - Commands - Diplomacy^*
+154	Makes another clan surrender.
+155	How to|: 1. Click [Diplomacy] in the Strategy Window, then the subcommand [Demand]. Or choose "Diplomacy - Demand" from the Commands menu.
+156	2. The Demand Window appears. Choose the officer and the target.^3. Click [OK] to carry out the command. If the target is far away, this may take several months.
+157	Effect|: Another clan joins you^Description|: Calls on another clan to surrender. If it succeeds, its daimyo becomes your retainer and you gain the clan's castles, goods and officers. The former daimyo becomes a Senior Elder, and his Merit is halved. If it fails, friendship falls. The higher your clan's Prestige and the officer's Politics, the better the chance of success. The Diplomacy skill raises the chance further.
+t158	Tribute
+159	Tribute   |Strategy Commands - Commands - Diplomacy^*
+160	Sends another clan a gift to raise friendship.
+161	How to|: 1. Click [Diplomacy] in the Strategy Window, then the subcommand [Tribute]. Or choose "Diplomacy - Tribute" from the Commands menu.
+162	2. The Tribute Window appears. Choose the officer, the target and the treasure.^3. Click [OK] to carry out the command. If the target is far away, this may take several months.
+163	Effect|: Friendship |UP^Description|: Gives a treasure to another clan to raise friendship. The higher your clan's Prestige and friendship with the target clan, the better the chance of success.
+t164	Break Pact
+165	Break Pact   |Strategy Commands - Commands - Diplomacy^*
+166	Ends an alliance with another clan.
+167	How to|: 1. Click [Diplomacy] in the Strategy Window, then the subcommand [Break Pact]. Or choose "Diplomacy - Break Pact" from the Commands menu.
+168	2. The Break Pact Window appears. Choose the officer and the target.^3. Click [OK] to carry out the command. If the target is far away, this may take several months.
+169	Effect|: Friendship DOWN, Fame |DOWN^Description|: Breaks with an ally and ends the alliance. Only possible with an allied clan. The Loyalty of your retainers and the daimyo's Fame fall.
+t170	Aid
+171	Aid   |Strategy Commands - Commands - Diplomacy^*
+172	Asks an ally for reinforcements.
+173	How to|: 1. Click [Diplomacy] in the Strategy Window, then the subcommand [Aid]. Or choose "Diplomacy - Aid" from the Commands menu.
+174	2. The Aid Window appears. Choose the officer and the target.^3. Click [OK] to carry out the command. If the target is far away, this may take several months.
+175	Effect|: Another clan's reinforcements join a siege^Description|: Asks an ally to send reinforcements in a siege. The higher the friendship with the target clan and the officer's Politics, the better the chance of success. The Diplomacy skill raises the chance further.
+176	Reinforcements can only be sent if the ally has a province next to that of the besieged castle.^If you have agreed to help another clan, you are asked when the battle begins whether you really want to send reinforcements. Click [Yes] to open the {Choose Castle Window} and choose the castle that sends them. The {Organise Aid Window} appears. Up to 5 officers can take part. Organise the reinforcements and click [OK] to send them.
+t177	Court Commands
+178	Court Commands   |Strategy Commands - Commands
+179	Commands for dealing with the Imperial Court.
+180	Description|: Sends an envoy to the Kyoto Palace to deal with the Court. This affects Prestige. Success depends on friendship with the Court, the daimyo's court title, the officer's Politics and the officer's court title. Holding Nijo Castle / the Muromachi Palace raises the chance.
+181	[Court]^There are eight Court commands:
+182	l>{Court Title}^l>{Imperial Permit}^l>{Punish}^l>{Enemy of Court}^l>{Pardon}^l>{Recommend}^l>{Present}^l>{Slander}
+t184	Court Title
+185	Court Title   |Strategy Commands - Commands - Court^*
+186	Receives a court title from the Court.
+187	How to|: 1. Click [Court] in the Strategy Window, then the subcommand [Court Title]. Or choose "Court - Court Title" from the Commands menu.
+188	2. The Court Title Window appears. Choose the officer.^3. Click [OK] to carry out the command. If the castle is far from Kyoto, this may take several months.
+189	Effect|: You receive a court title^Description|: Asks the Court to grant a court title. If it succeeds, you receive one. The higher your clan's Prestige, friendship with the Court and the officer's Politics and court title, the better the chance of success. The Diplomacy skill raises the chance further.
+190	All the titles you hold except the highest can be given to your retainers with "Daimyo - Reward".
+t191	Imperial Permit
+192	Imperial Permit   |Strategy Commands - Commands - Court^*
+193	Raises your own Prestige for a time.
+194	How to|: 1. Click [Court] in the Strategy Window, then the subcommand [Imperial Permit]. Or choose "Court - Imperial Permit" from the Commands menu.
+195	2. The Imperial Permit Window appears. Choose the officer.^3. Click [OK] to carry out the command. If the castle is far from Kyoto, this may take several months.
+196	Effect|: Prestige |UP^Description|: Asks the Court for an imperial permit to pacify the provinces around you. If it succeeds, you receive the permit and your Prestige rises for a time. How long this lasts varies. The higher your friendship with the Court, the daimyo's court title and the officer's Politics and court title, the better the chance of success. The Diplomacy skill raises the chance further.
+t197	Punish
+198	Punish   |Strategy Commands - Commands - Court^*
+199	Lowers another clan's Prestige for a time.
+200	How to|: 1. Click [Court] in the Strategy Window, then the subcommand [Punish]. Or choose "Court - Punish" from the Commands menu.
+201	2. The Punish Window appears. Choose the officer and the target clan.^3. Click [OK] to carry out the command. If the castle is far from Kyoto, this may take several months.
+202	Effect|: The target clan's Prestige |DOWN^Description|: Asks the Court for an order to punish another clan. If it succeeds, the order is issued. The target daimyo's friendship with the Court falls by 100, and his Prestige falls to three quarters for a time. How long this lasts varies. The higher your friendship with the Court, the daimyo's court title and the officer's Politics, Intellect and court title, the better the chance of success. The Diplomacy skill raises the chance further. It never succeeds if the target clan's friendship with the Court is higher than your own.
+t203	Enemy of Court
+204	Enemy of Court   |Strategy Commands - Commands - Court^*
+205	Makes another clan an enemy of the Court.
+206	How to|: 1. Click [Court] in the Strategy Window, then the subcommand [Enemy of Court]. Or choose "Court - Enemy of Court" from the Commands menu.
+207	2. The Enemy of Court Window appears. Choose the officer and the target clan.^3. Click [OK] to carry out the command. If the castle is far from Kyoto, this may take several months.
+208	Effect|: The target clan's Prestige |DOWN^Description|: Asks the Court to declare another clan an enemy of the Court. If it succeeds, the clan's friendship with the Court falls to 0 and its Prestige is halved. This lasts until that clan succeeds with "Court - Pardon". The higher your friendship with the Court, the daimyo's court title and the officer's Politics, Intellect and court title, the better the chance of success. The Diplomacy skill raises the chance further.
+t209	Pardon
+210	Pardon   |Strategy Commands - Commands - Court^*
+211	Ends your state as an enemy of the Court.
+212	How to|: 1. Click [Court] in the Strategy Window, then the subcommand [Pardon]. Or choose "Court - Pardon" from the Commands menu.
+213	2. The Pardon Window appears. Choose the officer.^3. Click [OK] to carry out the command. If the castle is far from Kyoto, this may take several months.
+214	Effect|: Prestige restored^Description|: Asks the Court to withdraw the edict that makes you an enemy of the Court. If it succeeds, the edict is withdrawn and your Prestige returns to its former value. The higher your friendship with the Court, the daimyo's court title and the officer's Politics and court title, the better the chance of success. The Diplomacy skill raises the chance further.
+t215	Recommend
+216	Recommend   |Strategy Commands - Commands - Court^*
+217	Raises the Prestige of an allied clan.
+218	How to|: 1. Click [Court] in the Strategy Window, then the subcommand [Recommend]. Or choose "Court - Recommend" from the Commands menu.
+219	2. The Recommend Window appears. Choose the officer and the target clan.^3. Click [OK] to carry out the command. If the castle is far from Kyoto, this may take several months.
+220	Effect|: The target clan's Prestige UP, friendship UP, Prestige |UP^Description|: Raises another clan's Prestige. Only possible with an allied clan. If it succeeds, the target clan's Prestige, your friendship with it and your own Prestige rise. The higher your friendship with the Court and with the target clan, the daimyo's court title and the officer's Politics and court title, the better the chance of success. The Diplomacy skill raises the chance further.
+t221	Present
+222	Present   |Strategy Commands - Commands - Court^*
+223	Presents gold to the Court to raise your friendship with it.
+224	How to|: 1. Click [Court] in the Strategy Window, then the subcommand [Present]. Or choose "Court - Present" from the Commands menu.
+225	2. The Present Window appears. Choose the officer and the amount of gold.^3. Click [OK] to carry out the command. If the castle is far from Kyoto, this may take several months.
+226	Effect|: Friendship with the Court |UP^Description|: Presents gold to the Court to raise your friendship with it. You can present up to 10,000 at a time. If the sum is too small, it may fail. The higher your friendship with the Court, the daimyo's court title and the officer's Politics and court title, the better the chance of success. The Diplomacy skill raises the chance further.
+t227	Slander
+228	Slander   |Strategy Commands - Commands - Court^*
+229	Lowers another clan's friendship with the Court.
+230	How to|: 1. Click [Court] in the Strategy Window, then the subcommand [Slander]. Or choose "Court - Slander" from the Commands menu.
+231	2. The Slander Window appears. Choose the officer and the target clan.^3. Click [OK] to carry out the command. If the castle is far from Kyoto, this may take several months.
+232	Effect|: The target clan's friendship with the Court |DOWN^Description|: Sends an envoy to the Court to slander another clan. If it succeeds, that clan's friendship with the Court falls. The higher your friendship with the Court, the daimyo's court title and the officer's Politics, Intellect and court title, the better the chance of success. The Diplomacy skill raises the chance further. It never succeeds if the target daimyo's court title is higher than your own.
+t233	Move Commands
+234	Move Commands   |Strategy Commands - Commands
+235	Commands for moving officers.
+236	Description|: Moves officers.
+237	[Move]^There are two Move commands:
+238	l>{Send}^l>{Summon}
+t239	Send
+240	Send   |Strategy Commands - Commands - Move^*
+241	Moves officers to another castle.
+242	How to|: 1. Click [Move] in the Strategy Window, then the subcommand [Send]. Or choose "Castle - Send" from the Commands menu.
+243	2. The Send Window appears. Choose the destination castle and the officers to move.^3. Click [OK] to carry out the command. If the destination is far away, the journey may take several months.
+244	Effect|: Moves officers^Description|: Moves officers from this castle to another of your castles.
+t245	Summon
+246	Summon   |Strategy Commands - Commands - Move^*
+247	Gathers officers in one castle.
+248	How to|: 1. Click [Move] in the Strategy Window, then the subcommand [Summon]. Or choose "Castle - Summon" from the Commands menu.
+249	2. The Summon Window appears. Choose the destination castle and the officers to move.^3. Click [OK] to carry out the command. If the destination is far away, the journey may take several months.
+250	Effect|: Moves officers^Description|: Calls officers here from your other castles. You can choose from all your retainers.
+t251	Castle Commands
+252	Castle Commands   |Strategy Commands - Commands
+253	Recruits ronin, trades with merchants and so on.
+254	Description|: Recruits ronin, trades with merchants, delegates the rule of a main castle.
+255	[Castle]^There are three Castle commands:
+256	l>{Recruit}^l>{Trade}^l>{Delegate}
+t257	Recruit
+258	Recruit   |Strategy Commands - Commands - Castle^*
+259	Recruits a ronin.
+260	How to|: 1. Click [Castle] in the Strategy Window, then the subcommand [Recruit]. Or choose "Castle - Recruit" from the Commands menu.
+261	2. The Recruit Window appears. Choose the officer and the ronin to recruit.^3. Click [OK] to carry out the command.
+262	Effect|: Officers |UP^Description|: Recruits a ronin who is staying in one of your castles as a retainer. Only possible if there is a ronin in the castle town. The ronin icon * then appears in the Strategy Window. The higher your Prestige and the officer's Politics, the better the chance of success. The Recruit skill raises the chance further. How well the ronin gets on with the officer and the daimyo also counts.
+t263	Trade
+264	Trade   |Strategy Commands - Commands - Castle^*
+265	Trades with a merchant.
+266	How to|: 1. Click [Castle] in the Strategy Window, then the subcommand [Trade]. Or choose "Castle - Trade" from the Commands menu.
+267	2. The Trade Window appears. Choose the officer and what to trade.^3. Click [OK] to carry out the command.
+268	Effect|: Gold, rice, guns, horses, treasures UP / |DOWN^Description|: Buys goods from a merchant or sells them (rice, guns, horses, treasures). You can buy several kinds at once. Only possible in a castle with a merchant. The merchant icon * then appears in the Strategy Window. There is always a merchant in Takaya Castle (Sakai), the Muromachi Palace / Nijo Castle (Kyoto) and Tachibanayama Castle (Hakata). Treasures from the Nanban lands can be traded once you have allowed missionary work in the "Missionary Visit" event. Buy when the market price is low, sell when it is high. The prices of treasures do not depend on the market.
+t269	Delegate (Strategy Commands)
+270	Delegate   |Strategy Commands - Commands - Castle^*
+271	Delegates the rule of the castle.
+272	How to|: 1. Click [Castle] in the Strategy Window, then the subcommand [Delegate]. Or choose "Castle - Delegate" from the Commands menu.
+273	2. The Delegate Castle Window appears. Choose the kind of delegation and the target.^3. Click [OK] to carry out the command.
+274	Effect|: The castle's rule is delegated^Description|: Delegates the rule of the castle. Only possible for a main castle without the daimyo. You can choose from the following kinds of delegation.
+275	*>[Direct]
+276	No delegation.
+277	*>[Aggressive]
+278	The castle tries to take the castle you name. The target can be a castle of an independent power or of a clan that is not your ally.
+279	*>[Cautious]
+280	The castle weakens the castle you name with ploys. The target can be a castle of an independent power or of a clan that is not your ally.
+281	*>[Domestic]
+282	The castle concentrates on domestic work to produce goods and carries them to the castle you name. The target can be one of your own castles.
+283	*>[Support]
+284	The castle sends reinforcements when enemy corps come near the castle you name. Otherwise it builds up its forces. The target can be one of your own castles.
+t285	Daimyo Commands
+286	Daimyo Commands   |Strategy Commands - Commands
+287	Commands of the daimyo.
+288	Description|: Makes officers your kin, rewards them and so on.
+289	[Daimyo]^There are five Daimyo commands:
+290	l>{Retire}^l>{Betroth}^l>{Adopt}^l>{Reward}^l>{Banish}
+t291	Retire
+292	Retire   |Strategy Commands - Commands - Daimyo^*
+293	Makes another officer the new daimyo.
+294	How to|: 1. Click [Daimyo] in the Strategy Window, then the subcommand [Retire]. Or choose "Daimyo - Retire" from the Commands menu.
+295	2. The Retire Window appears. Choose the officer who will be the heir.^3. Click [OK] to carry out the command.
+296	Effect|: Change of daimyo^Description|: Hands the headship of the clan to one of your kin and retires. If you have no kin, you choose one of your retainers. The officer becomes the new daimyo, and the old one leaves the game. All his treasures pass to the heir. Some of his court titles may be lost. How many of them the heir keeps depends on friendship with the Court and on the heir's Politics and Intellect.
+t297	Betroth
+298	Betroth   |Strategy Commands - Commands - Daimyo^*
+299	Marries a princess to a retainer to make him your kin.
+300	How to|: 1. Click [Daimyo] in the Strategy Window, then the subcommand [Betroth]. Or choose "Daimyo - Betroth" from the Commands menu.
+301	2. The Betroth Window appears. Choose the officer and the princess.^3. Click [OK] to carry out the command.
+302	Effect|: A retainer becomes your kin^Description|: Marries a princess to one of your retainers. The officer becomes your kin and his Loyalty rises. Only possible if you have a princess and a retainer who is not your kin.
+t303	Adopt
+304	Adopt   |Strategy Commands - Commands - Daimyo^*
+305	Adopts a retainer's child to make him your kin.
+306	How to|: 1. Click [Daimyo] in the Strategy Window, then the subcommand [Adopt]. Or choose "Daimyo - Adopt" from the Commands menu.
+307	2. The Adopt Window appears. Choose the child to adopt (an officer not yet of age).^3. Click [OK] to carry out the command.
+308	Effect|: A retainer's child becomes your kin^Description|: Adopts an officer who is not yet of age. When he comes of age, he appears as your kin. Only possible if your clan has an officer not yet of age who is not your kin.
+t309	Reward
+310	Reward   |Strategy Commands - Commands - Daimyo^*
+311	Gives court titles and treasures to officers or takes them back.
+312	How to|: 1. Click [Daimyo] in the Strategy Window, then the subcommand [Reward]. Or choose "Daimyo - Reward" from the Commands menu.
+313	2. The Reward Window appears. Choose the officer and what to give or take.^3. Click [OK] to carry out the command.
+314	Effect|: The retainer's Loyalty UP, stats UP, new skills, callings or special effects (for a reward)^Description|: Gives retainers rewards (court titles, treasures) or takes them back. A reward raises Loyalty, taking it back lowers it. Court titles cannot be taken back. Depending on its type, a treasure can raise stats or bring a skill, a calling or a special effect.
+t315	Banish
+316	Banish   |Strategy Commands - Commands - Daimyo^*
+317	Banishes an officer, who becomes a ronin.
+318	How to|: 1. Click [Daimyo] in the Strategy Window, then the subcommand [Banish]. Or choose "Daimyo - Banish" from the Commands menu.
+319	2. The Banish Window appears. Choose the officer to banish.^3. Click [OK] to carry out the command.
+320	Effect|: Officers |DOWN^Description|: Banishes a retainer from your clan. The officer becomes a ronin. Some may rebel instead.
+t321	Save
+322	Save   |Strategy Commands - File^*
+323	Saves the game.
+324	How to|: 1. Choose "Save" from the File menu.
+325	2. The list of saved games appears. Enter a name for the save file and choose where to save. Click [Cancel] to go back to the game without saving.
+326	Description|: Saves the game you are playing. You can keep up to 10 saved games.
+t327	Load
+328	Load   |Strategy Commands - File^*
+329	Loads a saved game.
+330	How to|: 1. Choose "Load" from the File menu.
+331	2. The list of saved games appears. Choose the one to load. Click [Cancel] to go back to the game without loading.
+332	Description|: Leaves the present game and goes on with a saved one.
+t333	Return to Title Setup
+334	Return to Title Setup   |Strategy Commands - File
+335	Returns to the title setup.
+336	How to|: 1. Choose "Return to Title Setup" from the File menu.
+337	2. The setup screen appears.
+338	Description|: Leaves the game and returns to the {setup}.
+t339	Functions
+340	Functions   |Strategy Commands - File
+341	Lets players leave the game.
+342	How to|: 1. Choose "Functions" from the File menu.
+343	2. Choose "Leave Alone" or "All Leave" from the submenu.^3. A message asks you to confirm. Click [OK] and you or all players leave the game.
+344	Description|: Lets players leave the game.
+345	With "Leave Alone", the computer takes over your clan and you leave the game. With "All Leave", the computer takes over the clans of all players and the game goes on as a demo.
+t346	Settings
+347	Settings   |Strategy Commands - File^*
+348	Changes the settings.
+349	How to|: 1. Choose "Settings" from the File menu.
+350	2. The Settings Window appears. Set the BGM, sound, animation, messages and battles.^3. Click [OK] to use the changes in the game. Click [Cancel] to discard them.
+351	Description|: Changes the settings of the game. You can set the following.
+352	[BGM]>Switches the background music on or off.^>[On]: BGM on / [Off]: BGM off^[Sound]>Switches the sound effects on or off.^>[On]: sound on / [Off]: sound off^[Animation]>Switches the animation on the strategy screen (birds, clouds and so on) on or off.^>[On]: animation on / [Off]: animation off^[Messages]>Changes the speed of the messages.^>[Fast]: fast / [Med]: normal / [Slow]: slow
+353	[Own Battles]>Sets whether you see your own clan's battles. The battles you do not see are delegated.
+354	>[Watch]: Always. This includes battles at delegated castles.^>[Choose]: You are asked at each battle.^>[Command]: Only battles that are not delegated.
+355	[Other Battles]>Sets whether you see the battles of other clans.
+356	>[Watch]: Always.^>[Choose]: You are asked at each battle.^>[Switch]: You do not see the battle, but the screen moves to the castle where it takes place.^>[No Switch]: You do not see the battle, and the screen does not move.
+t357	Exit
+358	Exit   |Strategy Commands - File
+359	Ends the game.
+360	How to|: 1. Choose "Exit" from the File menu.
+361	2. The game ends.
+362	Description|: Ends the game.
+t363	Daimyo Info (Strategy Commands)
+364	Daimyo Info   |Strategy Commands - Info^**
+365	Shows the Daimyo List.
+366	How to|: 1. Choose "Daimyo Info" from the Info menu.
+367	2. The Daimyo List appears. Choose an entry to open the Daimyo Info Window.
+368	Description|: Shows the Daimyo Info.
+t369	Province Info (Strategy Commands)
+370	Province Info   |Strategy Commands - Info^**
+371	Shows the Province List.
+372	How to|: 1. Choose "Province Info" from the Info menu.
+373	2. The Province List appears. Choose an entry to open the Province Info Window.
+374	Description|: Shows the Province Info.
+t375	Castle Info (Strategy Commands)
+376	Castle Info   |Strategy Commands - Info^**
+377	Shows the Castle List.
+378	How to|: 1. Choose "Castle Info" from the Info menu.
+379	2. The Castle List appears. Choose an entry to open the Castle Info Window.
+380	Description|: Shows the Castle Info.
+t381	Officer Info (Strategy Commands)
+382	Officer Info   |Strategy Commands - Info^**
+383	Shows the Officer List.
+384	How to|: 1. Choose "Officer Info" from the Info menu.
+385	2. The Officer List appears. Choose an entry to open the Officer Info Window.
+386	Description|: Shows the Officer Info.
+t387	Princess Info
+388	Princess Info   |Strategy Commands - Info^**
+389	Shows the Princess List.
+390	How to|: 1. Choose "Princess Info" from the Info menu.
+391	2. The Princess List appears. Choose an entry to open the Princess Info Window.
+392	Description|: Shows the Princess Info.
+t393	Unit Info
+394	Unit Info   |Strategy Commands - Info^*
+395	Shows the Unit List.
+396	How to|: 1. Choose "Unit Info" from the Info menu.
+397	2. The Unit List appears. Choose an entry to open the Unit Info Window.
+398	Description|: Shows the Unit Info.
+t399	Treasure Info
+400	Treasure Info   |Strategy Commands - Info^**
+401	Shows the Treasure List.
+402	How to|: 1. Choose "Treasure Info" from the Info menu.
+403	2. The Treasure List appears. Choose an entry to open the Treasure Info Window.
+404	Description|: Shows the Treasure Info.
+t405	Court Title Info
+406	Court Title Info   |Strategy Commands - Info^*
+407	Shows the Court Title List.
+408	How to|: 1. Choose "Court Title Info" from the Info menu.
+409	2. The Court Title List appears.
+410	Description|: Shows the Court Title List.
+t411	Shogunate Post Info
+412	Shogunate Post Info   |Strategy Commands - Info^*
+413	Shows the Shogunate Posts.
+414	How to|: 1. Choose "Shogunate Post Info" from the Info menu.
+415	2. The Shogunate Posts appears.
+416	Description|: Shows the Shogunate Posts.
+t417	Home Castle
+418	Home Castle   |Strategy Commands - View
+419	Moves the screen to the daimyo's castle.
+420	How to|: 1. Choose "Home Castle" from the View menu.
+421	2. The daimyo's castle appears in the middle of the screen.
+422	Description|: Moves the screen to the daimyo's castle.
+t423	Domain
+424	Domain   |Strategy Commands - View
+425	Shows or hides the castles' domains.
+426	How to|: 1. Choose "Domain" from the View menu.
+427	2. The domains are shown or hidden.
+428	Description|: If "Domain" is ticked, the domains are shown. If not, they are hidden.
+429	Your own domain is red, those of other clans are yellow.
+t430	Borders
+431	Borders   |Strategy Commands - View
+432	Shows or hides the borders.
+433	How to|: 1. Choose "Borders" from the View menu.
+434	2. The borders are shown or hidden.
+435	Description|: If "Borders" is ticked, the borders of the provinces are shown. If not, they are hidden.
+t436	Medium Map
+437	Medium Map   |Strategy Commands - View^*
+438	Shows the Medium Map.
+439	How to|: 1. Choose "Medium Map" from the View menu.
+440	2. The Medium Map Window appears. Click [Close] to close it.
+441	Description|: Shows the Medium Map. It shows the alliances between the clans, who rules each province, disasters and so on.
+t442	Small Map
+443	Small Map   |Strategy Commands - View^*
+444	Shows the Small Map.
+445	How to|: 1. Choose "Small Map" from the View menu.
+446	2. The Small Map Window appears. Click [×] to close it.
+447	Description|: Shows the Small Map. The light blue frame is the part shown on the screen. Click anywhere on the Small Map to move the frame and the screen.
+448	Drag the window frame to change the size of the Small Map Window.
+t449	Officers Not Acted
+450	Officers Not Acted   |Strategy Commands - View^*
+451	Lists the officers who have not acted yet.
+452	How to|: 1. Choose "Officers Not Acted" from the View menu.
+453	2. The Officers Not Acted Window appears. Click [×] to close it.
+454	Description|: Lists the officers who have not carried out a command yet. Choose one and click [Move] * to go to the officer's castle.
+t455	Chronicle (Strategy Commands)
+456	Chronicle   |Strategy Commands^*
+457	Shows a chronicle of your game.
+458	How to|: 1. Click "Chronicle" in the menu bar.
+459	2. The Chronicle appears.
+460	Description|: Records the course of your game and shows it as a chronicle.
+461	The chronicle is written automatically as you play. The same scenario and daimyo can give a different record, depending on how the game goes.^It is saved together with your game.^It records the following kinds of events.
+463.0	Item
+463.1	Contents
+464.0	Historical events
+464.1	Historical events that took place.
+465.0	Personnel
+465.1	Birth and death of daimyo; birth, coming of age and death of their children; betrothals and adoptions; death and departure of retainers; fall of clans; rebellions that concern your provinces and changes of side under pressure; new daimyo and new independent powers.
+466.0	Battles
+466.1	Large field battles, sea battles of medium size or larger, and sieges in which you took part. Also officers killed in battle or captured and beheaded.
+467.0	Diplomacy
+467.1	Alliances, marriages, demands and absorbed powers.
+468.0	Ploys
+468.1	Assassinations, incitements and rebellions.
+469.0	Court
+469.1	Orders to punish, enemies of the Court, and court titles.
+470.0	Other
+470.1	New castles, and the fall of the Ashikaga shogunate.
+472	Note: The chronicle holds up to 500 entries. After that the oldest ones are deleted (some entries are always kept).
+t473	Goals
+474	Goals   |Strategy Commands^*
+475	Shows the goal of the short scenario you are playing.
+476	How to|: 1. Click "Goals" in the menu bar.
+477	2. The goal of the short scenario appears.
+478	Description|: Shows the goal of the game.
+479	In Short Play Mode, it shows the goal of the short scenario.
+t480	Wait and See (Strategy Commands)
+481	Wait and See   |Strategy Commands
+482	Ends the turn.
+483	How to|: 1. Click "Wait and See" in the menu bar. Or right-click on the strategy map.
+484	2. A message asks you to confirm. Click [OK] to end the turn.
+485	Description|: Ends the turn. Units that move to their target by themselves, such as corps units and building units, then move or carry out their orders.
+t486	Officer Editor
+487	Officer Editor   |Strategy Commands - Editor^*
+488	Edits the data of officers.
+489	How to|: 1. Choose "Officer Editor" from the Editor menu.
+490	2. The Officer Editor Window appears.^3. Click [OK] to use the changes in the game. Click [Cancel] to discard them.
+491	Description|: Edits the data of officers.
+492	Not possible in Short Play Mode.
+t493	Daimyo Editor
+494	Daimyo Editor   |Strategy Commands - Editor^*
+495	Edits the data of daimyo.
+496	How to|: 1. Choose "Daimyo Editor" from the Editor menu.
+497	2. The Daimyo Editor Window appears.^3. Click [OK] to use the changes in the game. Click [Cancel] to discard them.
+498	Description|: Edits the data of daimyo.
+t499	Castle Editor
+500	Castle Editor   |Strategy Commands - Editor^*
+501	Edits the data of castles.
+502	How to|: 1. Choose "Castle Editor" from the Editor menu.
+503	2. The Castle Editor Window appears.^3. Click [OK] to use the changes in the game. Click [Cancel] to discard them.
+504	Description|: Edits the data of castles.
+t506	Help Topics
+507	Help Topics   |Strategy Commands - Help
+508	Shows this help, "Nobunaga's Ambition: Reppuuden with Power-Up Kit Help".
+509	How to|: 1. Choose "Help Topics" from the Help menu.
+510	2. "Nobunaga's Ambition: Reppuuden with Power-Up Kit Help" appears.
+511	Description|: Shows this help, "Nobunaga's Ambition: Reppuuden with Power-Up Kit Help".
+t513	About
+514	About   |Strategy Commands - Help^*
+515	Shows the version of "Nobunaga's Ambition: Reppuuden with Power-Up Kit".
+516	How to|: 1. Choose "About" from the Help menu.
+517	2. The About Window appears.
+518	Description|: Shows the version of "Nobunaga's Ambition: Reppuuden with Power-Up Kit".
+519	Click the URL of Koei's home page to open it in your web browser. For this, your computer needs a web browser and an Internet connection.
+523	Battle Commands
+t524	Move
+525	Move   |Battle Commands
+526	Moves a unit.
+527	How to|: 1. Choose the unit to move.
+528	2. The movement range appears. Click the place to move to. Click [Cancel] to stop.
+529	3. After the move, if there is an enemy unit in range of a {Normal} {Assault} {Salvo} {Formation Attack} you can attack it.
+530	• Description|: Moves a unit. How far it can go depends on its Movement. It cannot move to a tile with another unit. In a siege, you can enter the castle by wrecking a gate (bringing its strength down to 0) or by climbing over the wall. Move onto the main keep to take the castle.
+531	[Attack after moving]^After its move, a unit can go on to attack an enemy in range (only Normal, Assault, Salvo and Formation Attack).
+t532	Attack Commands
+533	Attack Commands   |Battle Commands
+534	Attacks an enemy unit.
+535	How to|: 1. Choose the unit that attacks. Or finish its move.
+536	2. If there are enemy units in range, attack markers (**) appear. Click the unit to attack.^3. If there are several ways to attack, the attack commands appear. Click one to attack.
+537	• Description: |Attacks an enemy unit. The higher the War and unit aptitude of the unit's officer, the stronger the attack. The higher the officer's Command, the smaller the losses.
+538	[Ways to attack]^Different units can attack in different ways.
+539	l>{Normal}^l>{Assault}^l>{Bows}^l>{Guns}^l>{Salvo}^l>{Cannon}^l>{Formation Attack}
+t540	Normal
+541	Normal   |Battle Commands - Attack
+542	Makes a normal attack on an enemy unit.
+543	• How to|: See "{Attack Commands}".^• Units|: all^• Description|: Makes a normal attack on an enemy unit. A unit commanding a formation cannot do this.
+544	[Range]^*
+t545	Assault
+546	Assault   |Battle Commands - Attack
+547	Charges at an enemy unit.
+548	How to|: See "{Attack Commands}".^• Units: |cavalry, mounted gunners^• Description|: Charges at an enemy unit again and again. The higher the corps' spirit and the unit aptitude, the more often it charges. With the Cavalry Charge skill, it does more damage. Units with pikes or behind a fence cannot be charged. A unit commanding a formation cannot do this.
+t550	Bows (Attack Commands)
+551	Bows   |Battle Commands - Attack
+552	Attacks an enemy unit with bows.
+553	• How to: |See "{Attack Commands}".^• Units: |bows, sekibune, atakebune^• Description: |Attacks with bows. The range is longer from a higher tile. With the Fire Pots skill, fire arrows can be shot in clear or cloudy weather. In a siege it cannot hit units inside the castle walls (except from a tile higher than the inside of the castle). A unit commanding a formation cannot do this.
+t555	Guns
+556	Guns   |Battle Commands - Attack
+557	Attacks an enemy unit with guns.
+558	• How to: |See "{Attack Commands}".^• Units: |gunners, mounted gunners, ironclads^• Description: |Shoots at an enemy unit with guns. Only possible in clear or cloudy weather. The range is longer from a higher tile. In a siege it cannot hit units inside the castle walls (except from a tile higher than the inside of the castle). A unit commanding a formation cannot do this.
+t560	Salvo
+561	Salvo   |Battle Commands - Attack
+562	Attacks an enemy unit with several units at once.
+563	• How to: |See "{Attack Commands}".^• Units: |infantry, pikes, cavalry, mounted gunners, sekibune, atakebune, ironclads^• Description: |Attacks an enemy unit with all your units that can reach it. Units that have already acted, or are confused or taunted, cannot take part. A unit commanding a formation cannot do this.
+t565	Cannon
+566	Cannon   |Battle Commands - Attack
+567	Attacks an enemy unit with cannon.
+568	• How to: |See "{Attack Commands}".^• Units: |units with cannon (except cavalry and mounted gunners)^• Description: |Fires at an enemy unit with cannon. Only possible in sieges and sea battles, in clear or cloudy weather. The range is long, but the shot may miss. When the unit's cannon break, it can no longer do this. The cannon of ironclads never break. A unit commanding a formation cannot do this.
+t570	Formation Attack
+571	Formation Attack   |Battle Commands - Attack
+572	Attacks an enemy unit with the whole formation.
+573	• How to: |See "{Attack Commands}".^• Units: |commander-in-chief, aides (except in No Formation)^• Description: |Attacks an enemy unit with all the units in the formation. Units that have already acted, or are confused or taunted, cannot take part. If the enemy is in a formation too, the effect depends on how the two formations match.
+574	[Range]^Only units that are next to the attacker's formation and in front of it, or diagonally in front of it, can be attacked.
+t575	Break Gate
+576	Break Gate   |Battle Commands
+577	Lowers the strength of a gate.
+578	• How to: |1. Choose a unit next to a gate.
+579	2. A break gate marker (*) appears on the gate. Click it to lower the gate's strength. At 0 the gate is destroyed.
+580	• Units: |infantry, bows, pikes, cavalry, mounted gunners, gunners^• Description: |Lowers the strength of a gate next to the unit. At 0 the gate is destroyed, and the attackers can enter the castle through it. Only possible in sieges. The higher the War of the unit's officer, the stronger the attack. The Building skill makes it stronger still.
+581	[Range]^Only a gate next to the unit.
+t582	Ruse Commands
+583	Ruse Commands   |Battle Commands
+584	Uses a ruse on an enemy unit.
+585	• Description: |Uses a ruse on an enemy unit. Only possible in medium and large field battles and sieges. Some ruses can only be used by the strategist. Success depends on the officer's Intellect and the corps' spirit.
+586	[Ruse]^There are eight ruses:
+587	l>{Confuse}^l>{Taunt}^l>{Fire}^l>{Spirit}^l>{False Orders}^l>{Feud}^l>{Discord}^l>{Hinder}
+t588	Confuse
+589	Confuse   |Battle Commands - Ruse
+590	Confuses an enemy unit.
+591	How to|: 1. Choose the unit that acts.
+592	2. Click the battle command [Ruse].^3. Choose the subcommand [Confuse]. Markers appear on the enemy units in range.^4. Click a marked enemy unit to use Confuse on it.
+593	• Units: |all^• Description|: Confuses an enemy unit. A confused unit cannot carry out commands until it recovers.
+594	[Range]^*
+t595	Taunt
+596	Taunt   |Battle Commands - Ruse
+597	Taunts an enemy unit.
+599	2. Click the battle command [Ruse].^3. Choose the subcommand [Taunt]. Markers appear on the enemy units in range.^4. Click a marked enemy unit to use Taunt on it.
+600	• Units: |all^• Description|: Taunts an enemy unit. A taunted unit attacks whatever is around it and cannot carry out commands until it recovers.
+t602	Fire
+603	Fire   |Battle Commands - Ruse
+604	Sets fire near an enemy unit.
+606	2. Click the battle command [Ruse].^3. Choose the subcommand [Fire]. Direction markers appear.^4. Click a marker to set fire to the next tile in that direction.
+607	• Units: |all^• Description|: Sets fire to a tile next to the unit. Only possible in clear or cloudy weather. The Fire Pots skill raises the chance of success. A unit or gate on a burning tile loses troops or strength every turn until the fire goes out.
+t608	Spirit
+609	Spirit   |Battle Commands - Ruse
+610	Lowers the spirit of the enemy corps.
+612	2. Click the battle command [Ruse].^3. Choose the subcommand [Spirit].
+613	• Units: |strategist^• Description|: Lowers the spirit of the enemy corps. A corps whose spirit falls to 0 loses the battle.
+t614	False Orders
+615	False Orders   |Battle Commands - Ruse
+616	Confuses several enemy units.
+618	2. Click the battle command [Ruse].^3. Choose the subcommand [False Orders] to use it on all the enemy units it can affect.
+619	• Units: |strategist^• Description|: Confuses several enemy units with false orders. A confused unit cannot carry out commands until it recovers.
+620	False orders affect the units that meet all of these conditions:
+621	l>It is not the commander-in-chief, the strategist or an aide^l>It is not confused^l>It is in an enemy formation
+t623	Feud
+624	Feud   |Battle Commands - Ruse
+625	Makes enemy units fight each other.
+626	• How to: |1. Choose the unit that acts.
+627	2. Click the battle command [Ruse].^3. Choose the subcommand [Feud]. Markers appear on the enemy units it can affect.^4. Click a marked enemy unit to use Feud on it.
+628	• Units: |strategist^• Description: |Makes enemy units fight each other. Only possible in large field battles.
+629	Feud affects the units that meet all of these conditions:
+630	l>It is in range^l>It is confused or taunted^l>It is next to another enemy unit
+631	[Range]^The range of Feud is the command range of your commander-in-chief.
+t632	Discord
+633	Discord   |Battle Commands - Ruse
+634	Takes the enemy's strategist out of play.
+636	2. Click the battle command [Ruse].^3. Choose the subcommand [Discord] to use it on the enemy's commander-in-chief.
+637	• Units: |strategist^• Description: |Sets the commander-in-chief against the strategist, who becomes an ordinary unit. Only possible in large field battles, with the enemy's commander-in-chief in range, and only once for each unit.
+638	[Range]^The range of Discord is the command range of your commander-in-chief.
+t639	Hinder
+640	Hinder   |Battle Commands - Ruse
+641	Lowers the number of times the enemy can use "Rider".
+643	2. Click the battle command [Ruse].^3. Choose the subcommand [Hinder]. Markers appear on the enemy units it can affect.^4. Click a marked enemy unit to use Hinder on it.
+644	• Units: |strategist^• Description: |Hinders the riders of the enemy's commander-in-chief and aides, so that "Rider" can be used fewer times. Only possible in large field battles.
+645	Hinder affects the units that meet all of these conditions:
+646	l>It is in range^l>It is the commander-in-chief or an aide^l>It has riders left
+647	[Range]^The range of Hinder is the command range of your commander-in-chief.
+t648	Rider Commands
+649	Rider Commands   |Battle Commands
+650	Gives various orders by rider.
+651	• Description|: Gives various orders by rider. How many times this is possible depends on the officer's Command. The most is 10 times.
+652	[Rider]^There are seven Rider commands:
+653	l>{Re-form}^l>{Shout}^l>{Demand}^l>{Rally}^l>{Sortie}^l>{Incite}^l>{Entice}
+t654	Re-form
+655	Re-form   |Battle Commands - Rider
+656	Changes the formation.
+658	2. Click the battle command [Rider].^3. Choose the subcommand [Re-form]. The Re-form Window appears.^4. Choose the formation and click [OK] to change it.
+659	• Units: |commander-in-chief, aides^• Description: |Changes the formation. Only possible in medium and large field battles.
+t660	Shout
+661	Shout   |Battle Commands - Rider
+662	Brings confused or taunted units back to order.
+664	2. Click the battle command [Rider].^3. Choose the subcommand [Shout]. Markers appear on your units that are confused or taunted.^4. Choose a unit to carry it out.
+665	• Units: |commander-in-chief, aides^• Description: |Brings a confused or taunted unit back to order. Only possible in medium and large field battles and sieges.
+t666	Demand (Battle Commands)
+667	Demand   |Battle Commands - Rider
+668	Makes the enemy give up the castle.
+670	2. Click the battle command [Rider].^3. Choose the subcommand [Demand] to carry it out.
+671	• Units: |commander-in-chief^• Description: |Calls on the defenders of a castle to surrender. If it succeeds, they give up the castle and you win. The defending officers retreat. Only possible in sieges.
+t672	Rally
+673	Rally   |Battle Commands - Rider
+674	Restores the corps' spirit.
+676	2. Click the battle command [Rider].^3. Choose the subcommand [Rally] to carry it out.
+677	• Units: |commander-in-chief^• Description: |Encourages the troops. If it succeeds, the corps' spirit rises. Only possible in medium and large field battles and sieges.
+t678	Sortie
+679	Sortie   |Battle Commands - Rider
+680	Sends a reserve unit into battle.
+682	2. Click the battle command [Rider].^3. Choose the subcommand [Sortie]. The {Choose Unit Window} appears.^4. Choose one unit and click [OK] to send it into battle.
+683	• Units: |commander-in-chief^• Description: |Sends one of the corps' reserve units into battle. Not possible if there are no reserves, if the field already holds the most units allowed, or if there are units on all the entry points of the map. Only possible in medium and large field battles and sieges.
+t684	Incite (Battle Commands)
+685	Incite   |Battle Commands - Rider
+686	Makes an enemy unit you have incited change sides.
+688	2. Click the battle command [Rider].^3. Choose the subcommand [Incite]. Markers appear on the enemy units that have promised to change sides.^4. Choose a unit to carry it out.
+689	• Units: |commander-in-chief^• Description: |Makes an enemy officer change sides. The unit then fights for you. Only possible in medium and large field battles and sieges. It works only on units that have promised to change sides through the strategy command "Ploys - Incite", and it always succeeds.
+t690	Entice
+691	Entice   |Battle Commands - Rider
+692	Makes enemy units change sides.
+694	2. Click the battle command [Rider].^3. Choose the subcommand [Entice] to carry it out.
+695	• Units: |commander-in-chief^• Description: |Persuades the defending units to join you. If it succeeds, they fight for you. Only possible for the attackers in a siege, and only while the defenders' spirit is 30 or less.
+t696	Works Commands (Battle Commands)
+697	Works Commands   |Battle Commands
+698	Builds and wrecks fences and mounds, climbs castle walls.
+699	• Description: |Builds or wrecks fences and mounds, or climbs over a castle wall to enter the castle.
+700	[Works]^There are four Works commands:
+701	l>{Fence}^l>{Mound}^l>{Wreck}^l>{Climb}
+t702	Fence
+703	Fence   |Battle Commands - Ploy
+704	Builds a fence on the unit's tile.
+706	2. Click the battle command [Ploy].^3. Choose the subcommand [Fence] to carry it out.
+707	• Units: |infantry, bows, pikes^• Description: |Builds a fence on the unit's tile, which raises its terrain defence. Only possible in medium and large field battles and sieges, on grass, bare ground and woods. It is finished after two turns of work. If the officer has the Building skill, one turn is enough.
+t708	Mound
+709	Mound   |Battle Commands - Ploy
+710	Builds a mound on the unit's tile.
+712	2. Click the battle command [Ploy].^3. Choose the subcommand [Mound] to carry it out.
+713	• Units: |infantry, bows, pikes^• Description: |Builds a mound on the unit's tile, which raises its height by 1. Only possible in medium and large field battles and sieges, on grass and bare ground. Not possible if the tile is already higher than all the tiles around it. It is finished after two turns of work. If the officer has the Building skill, one turn is enough.
+t714	Wreck
+715	Wreck   |Battle Commands - Ploy
+716	Lowers the strength of a fence or mound.
+718	2. Click the battle command [Works].^3. Choose the subcommand [Wreck]. If there is only one fence or mound next to the unit, it is attacked at once. If there are two or more, choose one.
+719	• Units: |infantry, bows, pikes, cavalry, mounted gunners, gunners^• Description: |Lowers the strength of a fence or mound next to the unit. At 0 it is destroyed (an unfinished one is destroyed at once). The Building skill makes the attack stronger.
+t720	Climb
+721	Climb   |Battle Commands - Ploy
+722	Climbs over a castle wall into the castle.
+724	2. Click the battle command [Works].^3. Choose the subcommand [Climb]. Direction markers appear.^4. Choose the direction of the wall to climb it.
+725	• Units: |infantry, bows, pikes^• Description: |Climbs over a wall next to the unit into the castle. This may fail, and then some troops may be lost. The higher the infantry aptitude of the unit's officer, the better the chance of success. A ninja has a better chance.
+t726	Arms Commands
+727	Arms Commands   |Battle Commands
+728	Changes the arms of infantry.
+729	• Description: |Changes the arms of infantry. Infantry attacks in different ways, depending on its arms.
+730	[Arms]^Infantry can choose from three kinds of arms:
+731	l>{Infantry}^l>{Pikes}^l>{Bows}
+t732	Infantry
+733	Infantry   |Battle Commands - Arms
+734	Gives infantry its normal arms back.
+735	• How to: |1. Choose the unit whose arms you want to change.
+736	2. Click the battle command [Arms].^3. Choose the subcommand [Infantry]. The unit becomes normal infantry.
+737	• Units: |infantry armed with bows or pikes^• Description: |Gives infantry its normal arms back.
+t738	Pikes
+739	Pikes   |Battle Commands - Arms
+740	Arms infantry with pikes.
+742	2. Click the battle command [Arms].^3. Choose the subcommand [Pikes]. The unit is now armed with pikes.
+743	• Units: |infantry, infantry armed with bows^• Description: |Arms infantry with pikes. A unit with pikes cannot be charged.
+t744	Bows (Arms Commands)
+745	Bows   |Battle Commands - Arms
+746	Arms infantry with bows.
+748	2. Click the battle command [Arms].^3. Choose the subcommand [Bows]. The unit is now armed with bows.
+749	• Units: |infantry, infantry armed with pikes^• Description: |Arms infantry with bows.
+t750	Policy
+751	Policy   |Battle Commands
+752	Sets how units outside the command range act.
+753	• How to: |1. Choose the unit whose policy you want to change.
+754	2. Click the battle command [Policy].^3. Choose the policy from the subcommands. The policy is changed.
+755	• Units: |all (aides only when in No Formation)^• Description: |Sets how units outside the command range act. Only possible in large field battles.
+756	If the commander-in-chief uses it, the policy of all the other units is changed at once. The commander-in-chief can only choose Attack or Guard.^[Policy]^There are four policies:
+757	l>Attack: attacks the enemy units nearby.^l>Guard: waits. Shoots with bows or guns when it can.^l>Join: joins the formation you name.^l>Retreat: retreats from the battlefield.
+t758	Retreat
+759	Retreat   |Battle Commands
+760	Makes a unit retreat.
+761	How to|: 1. Choose the unit that is to retreat.
+762	2. Click the battle command [Retreat]. The unit retreats.
+763	• Units: |all^• Description|: Makes a unit retreat from the battlefield. Only possible on the outermost tiles of the battle map. It always succeeds.
+t764	File
+765	File   |Menu Commands in Battle
+766	Ends the game or changes the settings.
+767	Exit|: Ends the game.^• Settings|: Changes the settings.
+t768	Delegate (Battle Commands)
+769	Delegate   |Menu Commands in Battle
+770	Delegates the battle.
+t771	Info
+772	Info   |Menu Commands in Battle
+773	Shows information.
+774	Unit Info|: Shows the {Unit Info Window}.^Corps Info|: Shows the {Corps Info Window}.^• Unit List|: Shows the {Choose Unit Window}.
+t775	View
+776	View   |Menu Commands in Battle
+777	Turns the view of the battle map or shows a small map of the whole field.
+778	• Small Map|: Shows the {Small Battle Map} of the whole field.^Turn Map Left|: Turns the view of the battle map 90 degrees to the left.^Turn Map Right|: Turns the view of the battle map 90 degrees to the right.
+t779	Wait and See (Battle Commands)
+780	Wait and See   |Menu Commands in Battle
+781	Ends the turn. The units that have not acted yet act according to their policy.
+t782	Help
+783	Help   |Menu Commands in Battle
+784	Shows the help and the version.
+788	Data
+t789	Daimyo Info (Data Reference)
+790	Daimyo Info^***
+791	Information about daimyo.
+792	Listed under "Info - Daimyo Info" in the menu bar. Choose a daimyo from the list, or the daimyo in the Strategy Window, to open the Daimyo Info Window.
+793.0	Item
+793.2	Values
+794.1	Clan name
+794.2	Name of the clan.
+794.3	-
+795.0	Daimyo's name
+795.1	Name of the officer who is daimyo.
+796.1	The daimyo's castle.
+797.0	Prestige
+797.1	The power and influence of the clan. A high value is a great advantage. It rises with victories in battle and through relations with other clans.
+797.2	0 or more
+798.0	Provinces
+798.1	Number of provinces ruled. Whoever holds the main castle rules the province.
+798.2	1-64
+799.0	Castles
+799.1	Number of castles owned.
+799.2	1-320
+800.0	Officers
+800.1	Number of officers in the whole clan.
+801.0	Daimyo's court title
+801.1	The highest court title held. Received through "Court - Court Title".
+802.0	Post
+802.1	Post in the shogunate. Received through events.
+803.0	Gold, rice, troops, horses, guns
+803.1	The clan's total of each.
+803.2	0-16,000,000
+804.1	Number of cannon the clan owns.^Cannon are gained through events.
+804.2	0-200
+805.0	Ironclads
+805.1	Number of ironclads the clan owns.^Ironclads are gained through events.
+805.2	0-8
+806.1	Friendship with the Imperial Court. The higher it is, the more likely the Court commands succeed. It rises through "Court - Present" and so on.
+807.0	Friendship
+807.1	Friendship with your clan. A clan with a high value is less likely to attack you. It can be raised with "Diplomacy - Tribute" and so on.
+807.2	0-100
+808.1	Whether the clan is your ally. Use "Diplomacy - Alliance" to form an alliance.
+808.2	O / ×
+809.1	Whether the clan is tied to yours by marriage. Use "Diplomacy - Marriage" to form a marriage tie.
+810.0	Aid from, aid to
+810.1	Whether you have asked an ally for reinforcements or have been asked for them. Use "Diplomacy - Aid" to ask for reinforcements.
+t812	Province Info (Data Reference)
+813	Province Info^**
+814	Information about provinces.
+815	Listed under "Info - Province Info" in the menu bar. Choose an entry from the list, or [Province Info] in the Strategy Window, to open the Province Info Window.
+816.2	Values
+817.1	Province name
+817.2	Name of the province.
+818.0	Ruler
+818.1	Name of the clan that holds the main castle.
+819.0	Main castle
+819.1	Name of the province's main castle.
+820.0	Branch castles
+820.1	Number of branch castles in the province.
+820.2	0-4
+821.0	Speciality
+821.1	The province's speciality.
+822.0	Speciality income
+822.1	What the speciality brings in.
+823.0	Uprising
+823.1	Whether an Ikko uprising can break out in the province.
+824.0	Heavy snow
+824.1	Whether there is heavy snow in the province.
+825.0	Heavy snow rate
+825.1	Chance of heavy snow from the 11th to the 2nd month. In heavy snow, corps units and building units need more Movement than usual.
+825.2	0-100%
+826.0	Harvest
+826.1	The province's harvest.
+826.2	None / good harvest / bad harvest / famine
+827.0	Supply
+827.1	Amount of rice, horses and guns in the province.
+827.2	0-65,535 (rice: 6,553,500)
+828.0	Supply growth
+828.1	How much the rice, horses and guns in the province grow in one month.
+828.2	0-255 (rice: 25,500)
+829.0	Market price
+829.1	Market price of rice, horses and guns in the province.
+t831	Castle Info (Data Reference)
+832	Castle Info^***
+833	Information about castles.
+834	Listed under "Info - Castle Info" in the menu bar. Choose a castle from the list, or [Castle Info] in the Strategy Window, to open the Castle Info Window. Part of the data is also shown in the Strategy Window.
+835.2	Values
+836.1	Castle name
+836.2	Name of the castle.
+837.0	Ruling daimyo
+837.1	Name of the clan that rules it.
+838.0	Castle lord
+838.1	Name of the castle lord.
+839.0	Province
+839.1	Province in which the castle lies.
+840.1	Whether it is a main castle.
+841.0	Officers
+841.1	Number of officers who belong to the castle.
+842.0	Not acted
+842.1	Number of officers who can still carry out a command.
+843.0	Gold, rice
+843.1	Amount of gold and rice in stock.
+843.2	0-50,000
+844.0	Delegation
+844.1	The kind of delegation.
+844.2	Aggressive / Cautious / Domestic / Support
+845.0	Ronin
+845.1	Whether there is a ronin in the castle town.
+845.2	O / × / icon
+846.0	Defence
+846.1	How strongly the castle is built. The higher the value, the more towers there are in a siege and the stronger the gates. The maximum differs from castle to castle. It is raised with "Build - Repair".
+846.2	0-160
+847.0	Towers
+847.1	Number of towers (the Castle Info Window also shows the maximum). The higher the Defence, the more towers. If a siege begins while there are at least as many towers as officers in the castle, captains take part as officers.
+848.0	Troops
+848.1	Number of troops in the castle.
+849.0	Troop income
+849.1	Troops gained each month.
+850.0	Troop limit
+850.1	The limit up to which the troops increase. It is higher if there are many villages with a high LV in the domain. A castle whose troops are above the limit gains no more.
+851.0	Wounded
+851.1	Number of wounded troops in one month.
+852.0	Recovered
+852.1	Number of wounded who recover each month.
+853.0	Horses, guns
+853.1	Number of horses and guns in stock. Needed to form cavalry and gunner units.
+854.0	Horse income, gun income
+854.1	Number of horses and guns the castle receives in a year.
+855.0	Merchant
+855.1	Whether there is a merchant in the castle. There is always one in Takaya Castle, the Muromachi Palace / Nijo Castle and Tachibanayama Castle.
+856.0	Gold balance, income, expense
+856.1	The gold balance and its details.
+857.0	Rice balance, income, expense
+857.1	The rice balance and its details.
+858.0	In the castle
+858.1	Number of officers in the castle. Only shown in the Castle Info Window.
+859.0	Away
+859.1	Number of officers away from the castle. Only shown in the Castle Info Window.
+860.0	Next month, income, expense (forecast)
+860.1	Next month's horses, guns and troops, with details. Click [Switch] for the forecast for the year. If the forecast for next month or the yearly balance is lower than what you own, it is shown in red. Only shown in the Castle Info Window.
+t862	Officer Info (Data Reference)
+863	Officer Info^***
+864	Information about officers.
+865	Listed under "Info - Officer Info" in the menu bar. [Officer Info] in the Strategy Window lists only the officers of that castle. Choose an officer from the list to open the Officer Info Window.^† = can go above the maximum through treasures.
+866.2	Values
+867.1	Officer's name
+867.2	Name of the officer.
+868.0	Age
+868.1	Age of the officer.
+869.0	Daimyo served
+869.1	The clan the officer serves.
+870.0	Kin
+870.1	Whether the officer is the daimyo's kin. Kin can be added with "Daimyo - Betroth" and "Daimyo - Adopt".
+871.0	Castle
+871.1	Name of the castle the officer belongs to.
+872.0	Loyalty
+872.1	Loyalty to the daimyo. If it is high, the officer is less likely to leave or rebel.
+873.0	Status (rank)
+873.1	The officer's rank. It rises automatically with Merit. The higher the rank, the more troops the officer can lead.
+873.2	Captain, General, Commander, Elder, Senior Elder, Daimyo
+874.0	Merit
+874.1	The officer's achievements, which lead to promotion. Merit is gained by carrying out commands.
+874.2	0-999
+875.0	Action
+875.1	Whether the officer has carried out a command.
+875.2	Not yet / done
+876.0	Stance on Prestige
+876.1	How much weight the officer gives to Prestige.
+876.2	Ignores / Low / High / Absolute
+877.0	Politics
+877.1	Skill in government. Affects Develop, Build, Diplomacy, Court and so on.
+877.2	1-100
+878.0	War
+878.1	Skill in fighting. A high value raises the unit's attack.
+879.0	Command
+879.1	Skill in commanding. Affects the command range, the unit's defence and so on.
+880.0	Intellect
+880.1	Intellect. Affects Diplomacy, Ploys and so on.
+881.0	Infantry, cavalry, guns, navy
+881.1	Aptitude for each unit type. Affects the unit's attack and so on.
+881.2	E, D, C, B, A, S (best)
+882.0	Skills
+882.1	[Farming] Helps Develop. Needed to build Rice Paddy LV3.
+883.1	[Commerce] Needed to build Town LV3.^[Building] Helps Build and "Works - Fence, Mound, Wreck". Needed to build Village LV3.^[Recruit] Helps "Castle - Recruit".^[Diplomacy] Helps Diplomacy.^[Volley] Gunners can attack twice in a row.^[Fire Pots] Fire arrows can be shot when attacking with bows.^[Cavalry Charge] Helps "Attack - Assault".^[Mounted Gunners] Needed to form units of mounted gunners.
+884.0	Formations
+884.1	The formations the officer knows: Crane, Scale, Geese, Moon, Yoke, Snake, Arrow and Circle.
+885.0	Sex
+885.1	The officer's sex. Only shown in the Officer List.
+885.2	Male / female
+886.0	Service
+886.1	Number of years the officer has served the clan.
+887.0	Birth parent
+887.1	Name of the officer who is the birth parent. Only shown in the Officer List.
+888.0	Adoptive parent
+888.1	Name of the officer who is the adoptive parent. Only shown in the Officer List.
+889.0	Ninja, tea master, swordsman, monk
+889.1	The officer's calling. A ninja is better at Ploys, a swordsman is better at "Ploys - Assassinate".
+890.1	The court title the officer holds. Given by the daimyo with "Daimyo - Reward".
+891.0	Biography, treasures, princess
+891.1	Click to see the officer's life in history, the officer's treasures or the princess. Only shown in the Officer Info Window.
+893	Hidden information
+894	Some of an officer's data is not shown in Officer Info.^It can only be seen and changed in the {Officer Editor} (for new officers also when you register or change them).
+896.1	Lifespan
+896.2	The higher the number, the longer the officer tends to live.
+897.0	Compatibility
+897.1	The closer the numbers of two officers, the better they get on.
+898.0	Duty
+898.1	The higher the number, the less likely the officer is to betray you.
+899.0	Max duty
+899.1	The higher the number, the higher the Loyalty that can be reached through treasures.
+900.0	Speech
+900.1	Changes the way the officer speaks.
+901.0	Mindset
+901.1	A trait of the officer. Shows whether the officer is progressive or conservative.
+902.0	Drive for Kyoto
+902.1	A trait of the officer. Shows whether the officer aims for Kyoto or prefers to strengthen the home provinces.
+903.0	View of Christianity
+903.1	A trait of the officer. Shows the officer's attitude to Christianity.
+908	The Screens (Windows)
+t909	Create Corps Unit Window
+910	Create Corps Unit Window^*
+911	Note: click the parts marked * in the picture below for an explanation.
+t913	Corps Unit Window
+914	Corps Unit Window^*
+t917	Development Unit Window
+918	Development Unit Window^*
+t921	Create Building Unit Window
+922	Create Building Unit Window^*
+t925	Building Unit Window
+926	Building Unit Window^*
+t929	Incite Window
+930	Incite Window^*
+t933	Rebellion Window
+934	Rebellion Window^*
+t937	Rumours Window
+938	Rumours Window^*
+t941	Sway Window
+942	Sway Window^*
+t945	Assassinate Window
+946	Assassinate Window^*
+t949	Ploy Window
+950	Ploy Window^*
+t953	Alliance Window
+954	Alliance Window^*
+t957	Marriage Window
+958	Marriage Window^*
+t961	Absorb Window
+962	Absorb Window^*
+t965	Demand Window
+966	Demand Window^*
+t969	Tribute Window
+970	Tribute Window^*
+t973	Break Pact Window
+974	Break Pact Window^*
+t977	Aid Window
+978	Aid Window^*
+t981	Court Title Window
+982	Court Title Window^*
+t985	Imperial Permit Window
+986	Imperial Permit Window^*
+t989	Punish Window
+990	Punish Window^*
+t993	Enemy of Court Window
+994	Enemy of Court Window^*
+t997	Pardon Window
+998	Pardon Window^*
+t1001	Recommend Window
+1002	Recommend Window^*
+t1005	Present Window
+1006	Present Window^*
+t1009	Slander Window
+1010	Slander Window^*
+t1013	Send Window
+1014	Send Window^*
+t1017	Summon Window
+1018	Summon Window^*
+t1021	Recruit Window
+1022	Recruit Window^*
+1026	Trade Window^*
+t1029	Delegate Castle Window
+1030	Delegate Castle Window^*
+t1033	Retire Window
+1034	Retire Window^*
+t1037	Betroth Window
+1038	Betroth Window^*
+t1041	Adopt Window
+1042	Adopt Window^*
+t1045	Reward Window
+1046	Reward Window^*
+t1049	Banish Window
+1050	Banish Window^*
+t1053	Daimyo Info Window
+1054	Daimyo Info Window^*
+t1057	Province Info Window
+1058	Province Info Window^*
+t1061	Castle Info Window
+1062	Castle Info Window^*
+t1065	Officer Info Window
+1066	Officer Info Window^*
+t1069	Princess Info Window
+1070	Princess Info Window^*
+t1073	Unit List Window
+1074	Unit List Window^*
+t1077	Treasure Info Window
+1078	Treasure Info Window^*
+t1081	Daimyo List Window
+1082	Daimyo List Window^**
+t1085	Unit Info Window (Battle)
+1086	Unit Info Window (Battle Screen)^*
+t1089	Choose Unit Window
+t1094	Choose Castle Window
+t1099	Organise Aid Window
+1100	Organise Aid Window^*
+t1103	Corps Info Window
+1104	Corps Info Window^*
+t1107	War Council Window
+t1112	Choose Direction Window
+t1117	Re-form Window
+1122	Note: ** are not shown if you opened the window from the War Council Window.
+t1123	Officer List Window
+1124	Officer List Window^**
+t1127	Officers Not Acted Window
+1128	Officers Not Acted Window^*
+t1131	Officer Biography Window
+t1136	Choose Officers Window (Several)
+t1141	Choose Officer Window (One)
+t1146	Flood Control Window
+t1151	Build Road Window
+t1156	Medium Map Window (Crest Mode)
+1157	Medium Map Window (Crest Mode)^*
+t1160	Medium Map Window (Alliance Mode)
+1161	Medium Map Window (Alliance Mode)^*
+t1164	Medium Map Window (Province Mode)
+1165	Medium Map Window (Province Mode)^*
+t1168	Medium Map Window (Castle Mode)
+1169	Medium Map Window (Castle Mode)^*
+t1172	Medium Map Window (Disaster Mode)
+1173	Medium Map Window (Disaster Mode)^*
+t1176	Province List Window
+1177	Province List Window^**
+t1180	Split Corps Unit Window
+t1185	Unit Info Window (Strategy Screen)
+t1190	Organise Corps Unit Window
+t1195	Corps Unit Info Window
+t1200	Cancel Placing Window
+t1205	Name Princess Officer Window
+t1210	Name Princess Window
+t1215	Princess List Window
+1216	Princess List Window^*
+t1219	Choose Princess Window
+t1224	Captive Window
+t1229	Prestige Details Window
+t1234	Treasure List Window
+1235	Treasure List Window^*
+t1238	Choose Treasure Window
+t1243	Court Title List Window
+1244	Court Title List Window^*
+t1247	Settings Window
+1248	Settings Window^*
+t1251	Building Unit Info Window
+t1256	Load Window
+1257	Load Window^*
+t1260	Choose Target Window
+t1265	Save Window
+1266	Save Window^*
+t1269	Recruit Window (Event)
+t1274	Castle List Window
+1275	Castle List Window^**
+t1278	Name Castle Window
+t1283	Shogunate Posts Window
+1284	Shogunate Posts Window^*
+t1287	Small Map Window
+1288	Small Map Window^*
+t1291	Small Battle Map Window
+1292	Small Battle Map Window^*
+t1295	About Window
+1296	About Window^*
+t1299	Choose Target Window (Medium Map)
+t1304	Development Unit Info Window
+t1309	Choose Daimyo Window (after the Honnoji Incident)
+1319	[C-in-C]
+1320	Click for a list of the officers in the unit.^Choose the commander-in-chief.^A daimyo is always the commander-in-chief.
+1322	[Staff]
+1323	Click for a list of the officers in the castle.^Choose the officers who will join the corps unit.
+1325	Corps size
+1326	Shows the size of the corps.^It depends on the number of officers in the corps unit.^The number is the total of the unit's troops.
+1328.0	1-5 officers
+1328.1	Small *
+1329.0	6-10 officers
+1329.1	Medium *
+1330.0	11 officers or more
+1330.1	Large *
+1333	Unit type
+1334	Shows the unit type of the officer's unit.^Each click changes it: infantry, cavalry, (mounted gunners), gunners.^Mounted gunners can only be chosen if the officer has the Mounted Gunners skill or owns a pistol (a treasure).
+1336	Unit aptitude
+1337	Shows the officer's aptitude for the present unit type.^Treasures can raise it.
+1340	Enter the number of troops the officer will lead.^The limit depends on the officer's rank.^Units of cavalry, mounted gunners and gunners cannot have more troops than you have horses or guns.^An officer with 0 troops cannot join the corps unit.
+1342	[Max Men]
+1343	Click to give each officer the most troops possible for the unit type.^If there are not enough troops, officers of higher rank come first.
+1346	Click to give the unit a cannon or take it away.^A unit with a cannon can use the cannon attack in a siege.^Each officer needs 1 cannon.
+1348	Ironclads
+1349	Click to give the unit an ironclad or take it away.^A unit with an ironclad becomes an ironclad unit in a sea battle.^Each officer needs 1 ironclad.
+1351	Movement
+1352	Shows the corps unit's Movement.^The more troops it has, the lower its Movement.
+1354	All officers
+1355	Shows the number of officers in the corps unit.
+1357	Total
+1358	Shows the corps unit's total of troops, cannon and ironclads.
+1360	Rice
+1361	Enter the rice the corps unit takes along.^It is used up on the way.
+1363	Rice in stock
+1364	Shows the rice in stock at the castle.^It falls by the amount the corps unit takes along.
+1366	How long the rice lasts
+1367	Shows how long the rice will last.
+1369	Owned
+1370	Shows how many cannon and ironclads the castle has.
+1372	Gold
+1373	Enter the gold the corps unit carries.
+1375	Escort troops
+1376	Enter the number of troops the corps unit escorts.
+1378	Horses
+1379	Enter the number of horses the corps unit carries.
+1382	Enter the number of guns the corps unit carries.
+1384	[OK]
+1385	Click to create the corps unit with these settings.^A warning appears if it has 0 rice or a unit with 0 troops.
+1387	[Cancel]
+1388	Click to stop creating the corps unit.
+1390	Gold in stock
+1391	Shows the gold in stock at the castle.^It falls by the amount the corps unit takes along.
+1393	Troops left
+1394	Shows the troops left in the castle.^They fall by the troops given to the officers of the corps unit and by the escort troops.
+1396	Horses in stock
+1397	Shows the horses in stock at the castle.^They fall when you form cavalry or mounted gunners or have the corps unit carry horses.
+1399	Guns in stock
+1400	Shows the guns in stock at the castle.^They fall when you form gunners or mounted gunners or have the corps unit carry guns.
+1404	[Steward]
+1405	Click for a list of the officers in the development unit.^Choose the officer who will be the magistrate.^A daimyo is always the magistrate.
+1408	Shows the magistrate's skills.^To build Rice Paddy LV3, Town LV3 or Village LV3, the magistrate needs the Farming, Commerce or Building skill.
+1410	[Officer]
+1411	Click for a list of the officers in the castle.^Choose the officers who will join the development unit.^Officers who do not get on with the magistrate slow the work down.
+1413	List of the officers taking part
+1414	Lists the officers in the development unit.
+1416	Magistrate's name
+1417	Shows the officer who is the magistrate.^Click [Steward] to change it.
+1420	Shows the name of the castle to develop.
+1423	Shows the state of the castle's domain.^Mark where and in which order to build development terrain to make or change your plan.^A × appears if the magistrate does not have the skill needed for the terrain you chose.
+1425	Development Terrain
+1426	Shows the {development terrain} you can build.^Click one to light up the tiles in the domain where it can be built.^[Remove] and [Clear All] cancel parts of the plan or all of it.^To get rid of development terrain that is already built, let a building unit demolish it.
+1428	Work time
+1429	Shows how long it will probably take to build all the {development terrain} in the plan.^The real time may differ, depending on how well the magistrate gets on with the other officers and so on.
+1431	Gold needed
+1432	Shows the gold needed to build all the {development terrain} in the plan and the gold in the castle.^The cost depends on the kind of terrain.
+1435	Shows the number of officers in the development unit.
+1437	All farming skills
+1438	Shows how many officers in the development unit have the Farming skill.
+1440	All commerce skills
+1441	Shows how many officers in the development unit have the Commerce skill.
+1443	All building skills
+1444	Shows how many officers in the development unit have the Building skill.
+1446	[Enter]
+1447	Click to take all the officers out of the development unit.
+1450	Click to begin the development with these settings.
+1453	Click to stop making or changing the plan.^This does not stop work that is already under way.
+1458	Click for a list of the officers in the building unit.^Choose the officer who will be the magistrate.^A daimyo is always the magistrate.^A magistrate with the Building skill is an advantage.
+1461	Click for a list of the officers in the castle.^Choose the officers who will join the building unit.^Officers who do not get on with the magistrate slow the work down.
+1464	Lists the officers in the building unit.
+1470	Click to create the building unit.
+1473	Click to stop creating the building unit.
+1476	Shows the number of officers in the building unit.
+1479	Shows how many officers in the building unit have the Building skill.
+1483	Clan
+1484	The clan the building unit belongs to.
+1486	Unit name
+1487	Name of the building unit.^A unit is named after its magistrate.
+1489	Home castle
+1490	The castle the building unit belongs to.
+1492	Gold of the home castle
+1493	The gold in the building unit's home castle.
+1496	Shows how long all the building work ordered will probably take.^The real time may differ, depending on how well the magistrate gets on with the other officers and so on.
+1498	Work
+1499	Shows what the building unit is doing now.
+1501	Present position
+1502	Shows where the building unit is now.
+1505	Shows the building unit's target.
+1508	Click for a list of the officers in the building unit.
+1510	Number of officers
+1511	Shows the number of officers in the building unit.
+1516	Building work
+1517	Shows the building work that can be done at the target.^Click one to begin it.
+1520	Click to stop changing the building work.^This does not stop work that is already under way.
+1522	Ploys and Diplomacy Windows
+1525	Click for a list of the officers in the castle.^Choose the officer who will carry out the command.
+1528	Shows the officer who carries out the command.^Click [Officer] to change it.
+1530	[Target]
+1531	Click to open the {Choose Target Window}.^Choose the target officer.
+1533	Target's name
+1534	Shows the officer who is the target of the command.^Click [Target] to change it.
+1536	Travel time
+1537	Shows how long it takes to reach the target.
+1540	Click to carry out the command.
+1543	Click to cancel the command.
+1548	Click to open the {Choose Target Window}.^Choose the target castle.
+1551	Shows the castle that is the target of the command.^Click [Target] to change it.
+1556	Click to open the {Choose Target Window}.^Choose the target clan.
+1559	Shows the clan that is the target of the command.^Click [Target] to change it.
+1563	[Princess]
+1564	Click for a list of your unmarried princesses.^Choose the princess to marry.
+1566	Princess's name
+1567	Shows the princess to marry.^Click [Princess] to change it.
+1572	Click to open the {Choose Target Window}.^Choose the castle of the independent power.
+1575	Shows the castle of the independent power.^Click [Target] to change it.
+1579	[Treasure]
+1580	Click for a list of the daimyo's treasures.^Choose the treasure to give.
+1582	Name of the tribute
+1583	Shows the treasure to give.^Click [Treasure] to change it.
+1587	Gold entry
+1588	Enter the gold to present to the Court.
+1591	Shows the gold in the castle.
+1593	Court Windows
+1595	[Daimyo]
+1599	Shows the clan that is the target of the command.^Click [Daimyo] to change it.
+1604	Click a province to open an enlarged map with its castles.^When choosing the destination, click the castle to move officers to. When choosing the origin, click the castle where the officers are.
+1606	Officer List
+1607	Lists the officers in the castle of origin.^Choose the officers to move.
+1609	[From]
+1610	Click to choose the castle of origin.^Use this to move officers from a castle other than the one that gave the command. Choose it on the medium map.
+1613	Shows the name of the castle of origin.
+1615	Information on the castle of origin
+1616	Shows the officers of the castle of origin (in the castle / away).
+1618	[To]
+1619	Click to choose the destination.^Choose the destination castle on the medium map.
+1622	Shows the name of the destination castle.
+1624	Information on the destination castle
+1625	Shows the officers of the destination castle (in the castle / away).
+1627	[Update]
+1628	Sends the officers without closing the window.
+1631	Lists all your retainers.^Choose the officers to move.
+1634	Shows the destination's castle lord, its officers (in the castle / away), its troops and its wounded.
+1637	Summons the officers without closing the window.
+1641	[Ronin]
+1642	Click for a list of the ronin in the castle.^Choose the ronin to recruit.
+1644	Information on the ronin
+1645	Shows information on the ronin you chose.
+1647	Trade Window
+1650	Shows how much gold will be left after the trade.
+1652	Rice, horses, guns
+1653	Enter how much rice and how many horses and guns you want to have after the trade.^A lower number than before means you sell, a higher one means you buy.^Do not enter the amount to buy or sell.
+1656	Shows the gold, rice, horses and guns the castle has now.
+1658	[Back]
+1659	Click to set rice, horses and guns back to what you have now.
+1661	Merchant's stock
+1662	Shows the merchant's rice, horses and guns.^You cannot buy more than this.
+1665	Shows the market prices of rice, horses and guns.^The selling price is the gold you get for 1 unit.^The buying price is the gold you pay for 1 unit.
+1667	[Sell Treasure]
+1668	Click for a list of the daimyo's treasures.^Choose the treasures to sell.
+1670	Treasures to sell
+1671	Shows the number of treasures to sell.
+1673	Selling price
+1674	Shows the total price of the treasures to sell.
+1676	[Buy Treasure]
+1677	Click for a list of the merchant's treasures.^Choose the treasures to buy.
+1679	Treasures to buy
+1680	Shows the number of treasures to buy.
+1682	Buying price
+1683	Shows the total price of the treasures to buy.
+1685	Merchant's treasures
+1686	Shows the number of treasures the merchant has.^You cannot buy more than this.
+1689	Choose the kind of delegation.
+1690.1	[Direct]
+1690.2	No delegation.
+1691.1	[Aggressive]
+1691.2	The castle tries to take the castle you name.
+1692.1	[Cautious]
+1692.2	The castle weakens the castle you name with ploys.
+1693.1	[Domestic]
+1693.2	The castle concentrates on domestic work to produce goods and carries them to the castle you name.
+1694.1	[Support]
+1694.2	The castle sends reinforcements when enemy corps come near the castle you name.
+1700	Explanation of the delegation
+1701	Explains the kind of delegation you chose.
+1703	[Heir]
+1704	Click for a list of the daimyo's kin.^If there are none, the retainers are listed.^Officers not yet of age are listed too.^Choose the new daimyo.
+1706	Officer Info
+1707	Shows information on the officer you chose.
+1710	Click for a list of the retainers who are not your kin.^Choose the officer to betroth.
+1713	Click for a list of the unmarried princesses.^Choose the princess to betroth.
+1715	[Adopt]
+1716	Click for a list of the officers not yet of age in your clan.^Choose the one to adopt.
+1719	Click for a list of your retainers.^Choose the officer to reward.
+1722	Shows information on the officer.^You can see beforehand how the reward will change the officer's stats.
+1724	List of the daimyo's treasures / court titles
+1725	Lists the daimyo's treasures or court titles.^Choose the one to give to the officer.
+1727	List of the officer's treasures / court titles
+1728	Lists the officer's treasures or court titles.^Choose the treasure to take back.^Court titles cannot be taken back.
+1730	[Reward]
+1731	Click to give the officer the treasure or court title chosen in the daimyo's list.
+1733	[Seize]
+1734	Click to take back the treasure chosen in the officer's list.^Court titles cannot be taken back.
+1736	[Title] / [Treasure]
+1737	Each click changes between the list of treasures and the list of court titles.
+1740	Click for a list of your retainers.^Choose the officers to banish.
+1743	Lists the officers to banish.
+1753	The daimyo's outlook
+1754	Shows what the daimyo thinks about ruling the provinces, the shogunate, the Court and Nanban culture.
+1760	The power and influence of the clan. A high value is a great advantage. It rises with victories in battle and through relations with other clans.^0 or more
+1763	Number of provinces ruled. Whoever holds the main castle rules the province.^1-64
+1766	Number of castles owned.^1-320
+1778	The clan's total of troops.^Maximum: 16,000,000
+1781	Number of cannon the clan owns.^Maximum: 200
+1784	Number of ironclads the clan owns.^Maximum: 8
+1787	Friendship with the Imperial Court. The higher it is, the more likely the Court commands succeed. It can be raised with "Court - Present" and so on.^Maximum: 200
+1790	Friendship with your clan. A clan with a high value is less likely to attack you. It can be raised with "Diplomacy - Tribute" and so on.^Maximum: 100
+1798	[Prestige]
+1799	Click to open the {Prestige Details Window}.
+1801	[Allies]
+1802	Click for a list of the clan's allies.
+1804	[Castle]
+1805	Click for a list of the clan's castles.
+1808	Click for a list of the clan's officers.
+1810	[Close]
+1811	Click to close the Daimyo Info Window.
+1815	[Status]
+1816	Click for a list of the clans' status.^Shows: clan, daimyo, home castle, Prestige, provinces, castles, officers, court title, post.
+1818	[Power]
+1819	Click for a list of the clans' power.^Shows: clan, gold, rice, troops, horses, guns, cannon, ironclads.
+1821	[Diplomacy]
+1822	Click for a list of the clans' diplomatic relations.^Shows: clan, Court, friendship, marriage, aid from, aid to.
+1824	List of clans
+1825	Lists the clans.^Choose a clan from the list to open the {Daimyo Info Window}.
+1839	The province's speciality.
+1847	Supply
+1848	Amount of rice, horses and guns in the province.^0-65,535 (rice: 6,553,500)
+1850	Supply growth
+1851	How much the rice, horses and guns in the province grow in one month.^0-255 (rice: 25,500)
+1857	Click for a list of the castles in the province.
+1860	Click to close the Province Info Window.
+1867	Ruling clan
+1873	Number of officers
+1880	Amount of gold, rice, horses, guns, troops and wounded in the castle.
+1883	Shows the kind of delegation.^Only shown if the castle is delegated.
+1885	Ronin icon
+1886	Only shown if there is a ronin in the castle town.
+1889	The castle's present and maximum Defence. Shows how strongly the castle is built. The higher the value, the more towers there are in a siege and the stronger the gates. The maximum differs from castle to castle. It is raised with "Build - Repair".
+1892	The castle's present and maximum number of towers. The higher the Defence, the more towers. If a siege begins while there are more towers than officers in the castle, captains take part as officers.
+1894	Merchant icon
+1895	Only shown if there is a merchant in the castle. There is always one in Takaya Castle, the Muromachi Palace / Nijo Castle and Tachibanayama Castle.
+1898	Number of officers in the castle.
+1901	Number of officers away from the castle.
+1904	Next month's horses, guns and troops, with details. Click [Switch] for the forecast for the year. If the forecast for next month or the yearly balance is lower than what you own, it is shown in red.
+1906	[Switch]
+1907	Click to change between the forecasts for next month and for the year.
+1910	Click to close the Castle Info Window.
+1912	Province, type
+1913	Shows the castle's province and whether it is a main or a branch castle.
+1933	Loyalty to the daimyo. If it is high, the officer is less likely to leave or rebel.^0-100
+1939	The officer's achievements, which lead to promotion. Merit is gained by carrying out commands.^0-999
+1945	Shows how the officer thinks about Prestige.
+1948	Skill in government. Affects Develop, Build, Diplomacy, Court and so on.^If treasures raise it, the raised value is shown in brackets.
+1951	Skill in fighting. A high value raises the unit's attack.^If treasures raise it, the raised value is shown in brackets.
+1954	Skill in commanding. Affects the command range, the unit's defence and so on.^If treasures raise it, the raised value is shown in brackets.
+1957	Intellect. Affects Diplomacy, Ploys and so on.^If treasures raise it, the raised value is shown in brackets.
+1960	Aptitude for each unit type. Affects the unit's attack and so on.
+1962	Domestic skills
+1963	Affects the commands it belongs to. The skills the officer has are shown in green.^[Farming] Helps Develop. Needed to build Rice Paddy LV3.^[Commerce] Needed to build Town LV3.^[Building] Helps Build and "Works - Fence, Mound, Wreck". Needed to build Village LV3.^[Recruit] Helps "Castle - Recruit".^[Diplomacy] Helps Diplomacy.
+1965	Battle skills
+1966	Affects the commands it belongs to. The skills the officer has are shown in yellow-green.^[Volley] Gunners can attack twice in a row.^[Fire Pots] Fire arrows can be shot when attacking with bows.^[Cavalry Charge] Helps "Attack - Assault".^[Mounted Gunners] Needed to form units of mounted gunners.
+1969	The formations the officer knows. From left to right: Crane, Scale, Geese, Moon, Yoke, Snake, Arrow and Circle.
+1974	Ninja, swordsman, tea master, monk
+1980	[Bio], [Treasure], [Princess]
+1981	Click to see the officer's life in history, the officer's treasures or the princess. Only shown in the Officer Info Window.
+1983	Status
+1984	Shows the officer's status (in the castle, carrying out a command and so on).
+1986	Command, destination
+1987	The command being carried out and the destination.^The destination is only shown for your own officers.
+1990	Click to close the Officer Info Window.
+1994	Name, years of birth and death
+1995	Shows the princess's name and her years of birth and death.
+1998	Click to close the Princess Info Window.
+2001	Shows information on the princess.
+2003	Husband
+2004	Shows the officer who is the princess's husband.
+2006	Father
+2007	Shows the officer who is the princess's father.
+2012	Click for a list of the units' status.^Shows: name, daimyo, leader, number of officers, home castle, action (acted or not).
+2014	[Develop]
+2015	Click for a list of the units' development work.^Shows: name, work, target, work time left.
+2017	[Military]
+2018	Click for a list of the units' military data.^Shows: name, work, target, troops, rice, gold, escort troops, horses, guns.
+2020	Unit List
+2021	Lists the units.^Choose a unit from the list to open the Unit Info Window.
+2023	Headings
+2024	Click to sort the list by this item.
+2028	Name
+2029	Name of the treasure.
+2031	Type
+2032	Type of the treasure.
+2034	Grade
+2035	Grade of the treasure.
+2037	Stats
+2038	The stat that rises for the owner of the treasure.
+2041	The unit aptitude that rises for the owner of the treasure.
+2043	Calling
+2044	The calling the owner of the treasure gains.
+2047	The skill the owner of the treasure gains.
+2050	Any other special effect the owner of the treasure gains.
+2052	Owner
+2053	The officer who owns the treasure.
+2056	Click to close the window.
+2060	Role
+2061	Role in the corps (commander-in-chief, aide, strategist, supply).
+2064	Click to open the {Officer Info Window}.
+2066	War, Command, Intellect, Politics
+2067	The officer's stats.
+2069	Rider
+2070	How many times "Rider" can be used.^Only shown for the commander-in-chief.^The higher the commander-in-chief's Command, the higher the number.
+2072	Troops
+2073	Number of troops in the unit.
+2076	The unit's type.
+2079	The corps' spirit.
+2082	Whether the unit has carried out a command.
+2085	The unit's status (normal, confused, taunted).
+2089	[Info]
+2090	Click for a list of information on the units.
+2092	[Abilities]
+2093	Click for a list of the units' abilities.^Shows: name, Volley, Cavalry Charge, Mounted Gunners, Fire Pots, Building, ninja.
+2095	[Formations]
+2096	Click for a list of the formations each officer knows.
+2098	List of units
+2099	Lists the units.^Choose a unit from the list.
+2103	[Aid from] (the wording depends on the command)
+2104	Click for a list of the information that matters for the command.
+2107	Click for a list of the castles' status.^Shows: castle, ruling daimyo, castle lord, province, main castle, officers, not acted, gold, rice, delegation.
+2110	Click for a list of the castles' military data.^Shows: castle, Defence, towers, troops, wounded, recovered, troop income, horses, horse income, guns, gun income.
+2112	[Economy]
+2113	Click for a list of the castles' economic data.^Shows: castle, merchant, gold balance, gold income, gold expense, rice balance, rice income, rice expense.
+2115	Castle List
+2116	Lists the castles.^Choose a castle from the list.
+2121	Click for a list of the officers in the castle.^Choose the officers who will join the reinforcements.^You can choose up to 5.
+2124	Shows the corps unit's total of troops and cannon.
+2126	Castle Info
+2127	Information on the castle that sends the reinforcements.
+2130	Click to send the reinforcements with these settings.
+2135	The clan the corps belongs to.
+2137	Name of the commander-in-chief
+2138	The corps' commander-in-chief.
+2141	The corps' total of troops.
+2143	Units
+2144	The corps' number of units.
+2147	The corps' spirit.^A corps whose spirit falls to 0 loses the battle.
+2150	The corps' rice.^It falls every turn, depending on the number of troops.^When it is 0, the spirit falls every turn.
+2154	Commander-in-chief
+2155	The corps' commander-in-chief.^Cannot be changed.
+2157	Strategist
+2158	Can only be clicked if the corps is medium or larger, in medium and large field battles and sieges.^Click to open the Choose Officers Window.^Choose one officer as strategist.^One officer cannot be strategist, aide and supply unit at once.
+2160	Aides
+2161	Can only be clicked if the corps is large, in large field battles.^Click to open the Choose Officers Window.^Choose 1 to 3 officers as aides. How many depends on the commander-in-chief's Command.^One officer cannot be strategist, aide and supply unit at once.
+2164	Can only be clicked in large field battles.^Click to open the Choose Officers Window.^Choose the officer of the supply unit.^One officer cannot be strategist, aide and supply unit at once.^In a large field battle there must be a supply unit (unless there is only the commander-in-chief).
+2167	Can only be clicked in medium and large field battles.^Click to open the {Re-form Window}.^Choose the formation. The commander-in-chief can also use the formations the strategist knows.
+2170	Can only be clicked if the corps has more units than the battle allows.^Click to open the Choose Officers Window.^Choose the officers who go into battle.^These are 5 in a small field battle, 10 in a medium one, and 20 in a large one or a siege.^The others are held in reserve. When units retreat, they can be sent into battle with "Rider - Sortie".
+2172	Units in the battle
+2173	Number of units that go into battle.
+2175	List of the officers in the battle
+2176	Lists the officers who go into battle.
+2179	Click to begin the battle with the settings of the war council.
+2184	Click to stop the move or attack.
+2189	Click * for a list of the formations the officer knows (for the commander-in-chief, those of the strategist too). Click ** to go through the formations one by one.
+2191	Formation preview
+2192	Shows the shape of the formation.^The yellow tile is the place of the commander-in-chief.
+2194	Attack
+2195	The formation's attack.^It is added to the units' attack in a Formation Attack.
+2197	Defence
+2198	The formation's defence.^It is added to the units' defence in a Formation Attack.
+2201	The formation's movement.^The number of stars compares the formations with each other. It is not the real Movement.
+2203	Good
+2204	Formations it is good against.^When fighting them, you do more damage and take less.
+2206	Poor
+2207	Formations it is poor against.^When fighting them, you do less damage and take more.
+2210	Click to change the formation.
+2213	Click to leave the formation as it is.
+2215	[Turn L]
+2216	Click to turn the preview 90 degrees to the left.^Not shown if you opened the window from the War Council Window.
+2218	[Turn R]
+2219	Click to turn the preview 90 degrees to the right.^Not shown if you opened the window from the War Council Window.
+2224	Click for a list of the officers' status.^Shows: name, age, daimyo, kin, castle, Loyalty, status, Merit, action, stance on Prestige.
+2226	[Stats]
+2227	Click for a list of the officers' stats.^Shows: Politics, War, Command, Intellect, infantry, cavalry, guns, navy.
+2229	[Skills]
+2230	Click for a list of the skills each officer has.
+2232	[Background]
+2233	Click for a list of the officers' background.^Shows: name, sex, service, birth parent, adoptive parent, ninja, tea master, swordsman, monk, court title.
+2236	Lists the officers.^Choose an officer from the list to open the {Officer Info Window}.
+2240	List of the officers who have not acted
+2241	Lists the officers who have not carried out a command this turn.
+2244	Shows the castle of the officer chosen in the list.
+2246	[Move]
+2247	Click to move the screen to the castle of the officer chosen in the list.
+2254	Reading
+2255	How the officer's name is read.
+2257	Years of birth and death
+2258	The officer's years of birth and death in history.
+2260	Biography
+2261	The officer's life in history.
+2264	Click to close the Officer Biography Window.
+2266	Choose Officers Window
+2268	Choose Officers (the wording depends on the command)
+2269	Click for a list of the stats that matter for the command.
+2272	Lists the officers.^Click a line to tick its box.^Click it again to clear the box.
+2274	[Sel]
+2275	Click to choose all the officers.^If the number is limited, they are chosen from the top of the list.
+2277	[Clr]
+2278	Click to clear the choice of officers.
+2280	Choose Officer Window (One)
+2283	Lists the officers.^Choose the officer who will carry out the command.
+2288	Choose where the flood control ends, then click to begin it.
+2291	Click to go back to the Building Unit Window.
+2296	Choose where the road ends, then click to build it.
+2301	Shows the crest of the ruling clan on each province.^Click a crest to see the ruling clan and the main castle of the province below.
+2303	Information on the clan
+2304	Information on the clan that rules the province chosen on the medium map.
+2306	Information on the main castle
+2307	Information on the main castle of the province chosen on the medium map.
+2309	[Alliance]
+2310	Click to change to {Alliance Mode}.
+2312	[Province]
+2313	Click to change to {Province Mode}.
+2316	Click to change to {Castle Mode}.
+2318	[Disaster]
+2319	Click to change to {Disaster Mode}.
+2322	Click to go to the main castle of the province chosen on the medium map.
+2325	Click to close the Medium Map Window.
+2330	Shows the crest of the ruling clan on each province.^Click a crest to see the crests of the clan's allies with a blue frame.^The ruling clan and the main castle of the province are shown below.
+2332	[Crest]
+2333	Click to change to {Crest Mode}.
+2338	Shows the crest of the ruling clan on each province.^Provinces whose castles all belong to one clan are coloured.^Click a crest to see the ruling clan and the main castle of the province below.
+2343	Provinces whose castles all belong to one clan are coloured.^Click a province to open an enlarged map with its castles. Click a castle to see the ruling clan and the castle below.
+2346	Information on the castle chosen on the medium map.
+2349	Click to go to the castle chosen on the medium map.
+2354	Shows the crest of the ruling clan on each province.^Provinces where the event chosen in the list below is taking place are coloured.^Click a crest to see the ruling clan and the main castle of the province below.
+2356	List of events
+2357	Click for a list of events (heavy snow, typhoon, bad harvest, famine, good harvest). The provinces where the chosen event is taking place are coloured on the medium map.
+2362	Click for a list of the provinces' status.^Shows: province, ruler, main castle, branch castles, speciality, speciality income, uprising, heavy snow, heavy snow rate, harvest.
+2364	[Market]
+2365	Click for a list of the provinces' market prices and supply.^Shows: rice supply, rice growth, rice price, horse supply, horse growth, horse price, gun supply, gun growth, gun price.
+2367	Province List
+2368	Lists the provinces.^Choose a province from the list to open the {Province Info Window}.
+2372	Organising the officers
+2373	The officers of the original corps unit are on the left, those of the new one on the right.^Choose an officer on the left and click * to move the officer to the new corps unit.^Choose an officer on the right and click * to move the officer back to the original corps unit.^The commander-in-chief of the original corps unit cannot be moved.
+2376	Click for a list of the officers in the new corps unit.^Choose the commander-in-chief.
+2378	Organising the goods
+2379	If you give one side more goods, the other side has less.
+2381	[Reset]
+2382	Click to set the corps units back to how they were.
+2385	Click to create the new corps unit.
+2389	[Unit]
+2390	Click for a list of the units' main data.^Shows: name, status, Loyalty, War, Command, troops, unit type, aptitude, cannon, ironclads, commander-in-chief.
+2395	Choose an officer on the left and click * to move the officer to the corps unit on the right.^Choose an officer on the right and click * to move the officer to the corps unit on the left.^The commanders-in-chief of both corps units cannot be moved.
+2397	[Join Up]
+2398	Click to join the corps unit on the left to the one on the right.^The commander-in-chief on the right leads the joined corps unit (unless the one on the left is a daimyo).
+2401	Number of cannon the corps unit has.
+2404	Number of ironclads the corps unit has.
+2406	Corps Unit Info
+2411	The clan the corps unit belongs to.
+2414	The corps unit's commander-in-chief.
+2417	Number of officers in the corps unit.
+2420	The corps unit's Movement.^The more troops, the lower the Movement.
+2423	The rice the corps unit takes along.
+2426	How long the rice will last.
+2428	Goods carried
+2429	The goods the corps unit carries.
+2432	The command being carried out and the destination.^Only shown for your own units.
+2435	Click to open the {Unit Info Window}.
+2438	Click to close the Corps Unit Info Window.
+2443	Click to go back to the Split Corps Unit Window.
+2445	Name Princess Officer Window, Name Princess Window
+2448	The clan the princess belongs to.
+2451	The princess's stats as an officer.
+2453	Suggested names
+2454	Lists names for the princess.^Choose one.
+2457	The name chosen from the list.
+2460	The name chosen from the list.^You can also type a name.
+2463	Click to give the princess the name you chose.
+2466	Click to give the princess a random name from the list. You are asked to confirm.
+2468	Princess List Window, Choose Princess Window
+2470	Princess List
+2471	Lists information on the princesses.^Choose a princess from the list to open the {Princess Info Window}.
+2476	Lists information on the princesses.^Choose a princess from the list.
+2480	[Recruit]
+2481	Click to take the captive into your service.^The officer may refuse.
+2483	[Release]
+2484	Click to release the captive.^The officer goes back to the former clan.^If that clan has fallen, the officer becomes a ronin.
+2486	[Behead]
+2487	Click to behead the captive.^The officer no longer appears in the game.
+2494	Daimyo's Prestige
+2495	The clan's present Prestige.^It is the sum of the values below, from Base Prestige to Recommend.^It is lower while the clan is an enemy of the Court or under an order to punish.
+2497	Base Prestige
+2498	The clan's Base Prestige.^It depends on the number of castles owned.^It rises when you take a castle.
+2500	Fame
+2501	The daimyo's Fame.^It rises with victories and falls with defeats.^The larger the battle, the more it rises.
+2504	Prestige from a shogunate post.^It rises when you receive a post.^The higher the post, the more it rises.
+2507	Prestige from a court title.^It rises when you receive a title.^The higher the title, the more it rises.
+2509	Marriage alliance
+2510	Prestige from an alliance with a marriage tie.^The higher the other clan's Prestige, the more it rises.^If you have several such alliances, the clan with the highest Prestige counts.
+2512	Holding Kyoto
+2513	Prestige from holding Nijo Castle / the Muromachi Palace.
+2515	Court edict
+2516	Prestige from an imperial permit.^It rises for a time if "Court - Imperial Permit" succeeds.^How long it lasts is random.
+2519	Prestige from a recommendation.^It rises when an ally uses "Court - Recommend" for you.
+2522	Click to close the Prestige Details Window.
+2526	Treasure List
+2527	Lists information on the treasures.^Choose a treasure from the list to open the {Treasure Info Window}.
+2532	Lists the treasures.^Click a line to tick its box.^Click it again to clear the box.
+2535	Click to choose all the treasures.
+2538	Click to clear the choice of treasures.
+2541	Click to confirm your choice.
+2544	Click to cancel your choice.
+2548	Court Title List
+2549	Lists the court titles.
+2553	BGM
+2554	Switches the background music on or off.
+2556	Sound
+2557	Switches the sound effects on or off.
+2559	Animation
+2560	Switches the animation on the strategy screen (birds, clouds and so on) on or off.
+2562	Messages
+2563	Changes the speed of the messages.
+2565	Own battles
+2566	Sets what happens when your own clan fights a battle.^[Watch] |Always shown^[Choose] |You are asked each time^[Command] |Only shown if the castle is not delegated
+2568	Other battles
+2569	Sets what happens when other clans fight a battle.^[Watch] |Always shown^[Choose] |You are asked each time^[Switch] |Not shown, but the screen moves to the castle of the battle^[No Switch] |Not shown, and the screen does not move
+2571	Building Unit Info
+2574	Click to open the {Officer List Window}.
+2577	Click to close the window.
+2580	The castle the unit belongs to.
+2583	Time from the start to the end of the command being carried out.
+2586	Name of the officer who is the magistrate.
+2590	List of saved games
+2591	Lists the saved games.^Choose the one to load.
+2596	Click to cancel the choice of target.
+2601	Lists the saved games.^Choose where to save.^If there is already a saved game there, a message asks you to confirm. Click [OK] to overwrite it.
+2603	Save file
+2604	Type here to change the name of the save file.
+2606	Game data
+2607	Scenario, difficulty, year and month of the game you are playing.
+2609	Present date and time
+2610	Date and time of saving.^This is not the date in the game.
+2614	[Yes]
+2615	Click to take the ronin into your service.
+2617	[No]
+2618	Click to turn the ronin away.
+2623	Click for a list of the castles' status.^Shows: castle, ruling daimyo, castle lord, province, main castle, officers, not acted, gold, rice, delegation, ronin.
+2626	Click for a list of the castles' military data.^Shows: castle, Defence, towers, troops, wounded, recovered, troop income, horses, horse income, guns, gun income.
+2629	Click for a list of the castles' economic data.^Shows: castle, merchant, gold balance, gold income, gold expense, rice balance, rice income, rice expense.
+2632	Lists the castles.^Choose a castle from the list to open the {Castle Info Window}.
+2637	Name of the province in which the castle lies.
+2639	Preview of the castle name
+2640	Shows the castle's name with its suffix.
+2643	Enter the name of the castle.^Only full-width kanji, hiragana and katakana can be used.
+2645	Suffix
+2646	Click for a list of suffixes.^Choose one.
+2649	Click to give the castle the name you entered.
+2652	Click to let the game name the castle. You are asked to confirm.
+2654	Shogunate Posts
+2655	Lists the posts of the shogunate.
+2662	Shows a map of all Japan.^The light blue frame is the part shown on the screen.^Click anywhere on the small map to move the frame and the screen.^Drag the window frame to change the size of the window.
+2673	The corps unit's target.
+2679	Shows how long the rice will last.
+2682	The gold, escort troops, horses and guns the corps unit carries.
+2685	The command the corps unit is carrying out and its destination.^Only shown when you give a new command to a corps unit on the move.
+2687	Corps action
+2688	Shows the corps actions possible at the target.^Choose one.
+2690	Cancel
+2691	Click to stop changing the corps action.^This does not stop the action that is already under way.
+2693	Small Battle Map
+2694	Shows the whole battle map.^The green frame is the part shown on the screen.^Click anywhere on the small map to move the frame and the screen.
+2699	The mode depends on the command.^If the target is a clan, the map is in Crest Mode. Click the crest of the target clan to see its information below.^If the target is an officer or a castle, the map is in Castle Mode. Click the province of the officer or castle to open an enlarged map with its castles. Click a castle to see the ruling clan and the castle below.
+2701	[Map / List]
+2702	Click to change between the medium map and the list.
+2705	Click to confirm the target.
+2708	Click to cancel the choice of target.
+2713	After the Honnoji Incident, choose the clan you want to play.^You can only choose one: Oda, Hashiba, Shibata or Akechi.^Click a crest to see the clan's information below.
+2716	Information on the clan chosen on the medium map.
+2718	[OK]
+2719	Click to go on playing with the clan chosen on the medium map.
+2724	The clan the development unit belongs to.
+2728	Version
+2729	Version of the game.
+2731	URL
+2732	The URL of Koei's home page.^Click it to open the page in your web browser. For this, your computer needs a web browser and an Internet connection.
+2735	Click to close the About Window.
+2738	Click a province to open an enlarged map with its castles.^Choose the castle to move the officer to.
+2742	Pop-up texts of The Screens (Main)
+2745	Click crests to choose the clans to play.^Point at a crest to see the name of the clan.^You can choose up to 8 clans. In Short Play Mode and New Daimyo Play Mode (Rebellion Start, Successor Start) you can only choose one.^Click a crest again to cancel the choice.
+2747	The clan chosen
+2748	Lists the clans you have chosen.
+2750	Daimyo info / scenario info
+2751	Shows information on the clan you have chosen.^If you have not chosen any, it shows information on the scenario.
+2753	Difficulty
+2754	Choose the difficulty of the game.
+2756	[Settings]
+2757	Click to open the {Settings Window}.
+2759	[Start Game]
+2760	Click to start the game.^If you start without choosing a clan, the game runs as a demo.
+2762	[Back]
+2763	Click to go back to the choice of scenario.
+2767	{Menu Commands}
+2768	Commands chosen from the menu.
+2770	Year and month
+2772	Tile info
+2773	Shows information on the tile under the cursor.
+2775	[Save]
+2776	Saves the game.
+2778	[Load]
+2779	Loads a saved game.
+2781	[Daimyo Info]
+2782	Opens the {Daimyo List Window}.
+2784	[Officer Info]
+2785	Opens the {Officer List Window}.
+2787	[Castle Info]
+2788	Opens the {Castle List Window}.
+2790	[Medium Map]
+2791	Opens the {Medium Map Window}.
+2793	[Small Map]
+2794	Opens the {Small Map Window}.
+2797	Opens the {Officers Not Acted Window}.
+2799	[Home Castle]
+2800	Shows the home castle (the daimyo's castle).
+2802	[Wait and See]
+2803	Ends the turn.
+2805	{Strategy Window}
+2806	Appears when you click a castle.
+2809	The province's main castle.^Its picture changes with the castle's level.
+2811	Branch castle
+2812	A branch castle of the province.^Its picture changes with the castle's level.
+2815	Your own domain is red, those of other clans are yellow.^Can be switched on and off with "View - Domain" in the menu.
+2818	Development terrain made with {Develop}.
+2820	Unit
+2821	With {Corps}, {Develop} and {Build}, the officers form a unit that acts on the strategy map.
+2823	Borders
+2824	Shows the borders between the provinces.^Can be switched on and off with "View - Borders" in the menu.
+2826	Strategy map
+2827	Made up of many kinds of terrain.
+2835	The clan's Prestige.
+2837	Flag
+2838	Shows the colour of the clan's flag.^The flags fly on the castles of the strategy screen and on the keep, towers and units of the battle screen.
+2841	Shows the province in which the castle lies.^Click for a list of the provinces the clan rules.
+2844	Shows the name of the castle.^Click for a list of the clan's castles in the province.
+2846	[Go to Castle]
+2847	Click to move the screen to the castle chosen with the province and castle names.
+2850	Lord of the castle chosen by its name.
+2852	In
+2853	Number of the castle's officers who are in the castle.^Shown in red if all of them have carried out a command.
+2855	Away
+2856	Number of the castle's officers who are away carrying out a command.
+2858	Goods
+2859	The castle's gold, rice, horses, guns and troops.
+2862	The castle's Defence.^It rises when a building unit repairs the castle.
+2864	[Province Info]
+2865	Click to open the {Province Info Window}.
+2868	Click to open the {Castle Info Window}.
+2871	Click to open the {Daimyo Info Window}.
+2877	Shows that there is a ronin in the castle town.
+2880	Shows that there is a merchant in the castle town.
+2882	Typhoon icon
+2883	Shows that a typhoon is passing over the castle.
+2885	Delegation icon
+2886	Shows that the castle is delegated.
+2889	Only shown in your own clan's Strategy Window.^Click to use the {strategy commands}.
+2891	Friendship
+2892	Only shown in other clans' Strategy Windows.^Shows the clan's friendship with yours.
+2894	Alliance icon
+2895	Shows that the clan is allied with yours.
+2897	Marriage icon
+2898	Shows that the clan is tied to yours by marriage.
+2902	Date
+2903	If the battle is not decided after 30 days, it is a draw.
+2905	Weather, wind
+2906	Weather and wind on the battlefield.^Some commands are not possible in some kinds of weather.
+2908	Attackers and defenders
+2909	Clans, troops and corps' spirit of the attackers and the defenders.
+2911	[Turn Map Left]
+2912	Click to turn the battle map 90 degrees to the left.
+2914	[Turn Map Right]
+2915	Click to turn the battle map 90 degrees to the right.
+2917	[Small Map]
+2918	Click to open the {Small Battle Map Window}.
+2920	[Unit Info]
+2923	[Choose Unit]
+2924	Click to open the {Choose Unit Window}.
+2926	[Corps Info]
+2927	Click to open the {Corps Info Window}.
+2929	{Battle Commands}
+2930	Appears when you click one of your own units.
+2933	Looks different for each unit type.^The commander-in-chief, the aides, the strategist and the supply unit each have a banner of their own.^Point at a unit to see the officer's name.
+2935	Movement range
+2936	Appears when you click one of your units that has not acted yet.^Click any tile in the range to move there.
+2939	Shown if the commander-in-chief or an aide has a formation.
+2941	Command range
+2942	Shown if the commander-in-chief has a command range.
+2944	Battle map
+2945	Its size depends on the size of the battle. The view can be turned by 90 degrees.^It is made up of many kinds of terrain.^There are differences in height. From a higher tile, bows and guns have a longer range.
+2949	Gate
+2950	Gates have strength.^The attackers can pass once they have brought it down to 0 with "Break Gate" or "Ruse - Fire".^The defenders can pass freely.
+2952	Tower
+2953	Taking a tower raises your corps' spirit.^The spirit of the side that loses it falls.^There are more towers if the castle's Defence is high.
+2955	Main keep
+2956	The attackers win if they take the main keep.
+2958	Castle wall
+2959	The wall protects those inside from attacks from outside (except from a tile higher than the inside of the castle).
+t2962	What the Power-Up Kit Adds
+2964	{Short Play Mode}
+2965	Play the game by reaching small goals such as unifying a region or defeating a clan.
+2966	{Register Officers & Treasures}
+2967	Make new officers and treasures.
+2968	{New Daimyo Play Mode}
+2969	Play with any officer as daimyo, even with a new officer you have made.
+2970	{Making a Chronicle}
+2971	Make a chronicle of your own game.
+2972	{Added Scenarios}
+2973	Six scenarios have been added.
+2974	{Edit Functions}
+2975	Edit the data of daimyo, officers and castles.
+2976	{Event Gallery}
+2977	Many events have been added.^You can also watch events again once they have taken place.
+t2978	What Is Short Play Mode?
+2979	What Is Short Play Mode?   |Short Play Mode 1
+2980	In Short Play Mode, besides the great goal of the game, the unification of Japan, you are set small goals such as unifying a region or defeating a clan.
+2981	When you reach the small goal, you have cleared the scenario. You can then choose a new short scenario and go on with the game.^Short Play Mode is for one player only.
+t2982	Starting Short Play Mode
+2983	Starting Short Play Mode   |Short Play Mode 2^*
+2984	1. Choose Short Play
+2985	Choose [Short Play] in the setup.
+2986	2. Choose the scenario
+2987	Choose the scenario to play.
+2988	3. Choose the daimyo to play
+2989	Choose the clan to play. You can only choose one.^Change the settings if you like and click [Start Game].
+2990	4. Choose the short scenario
+2991	The Choose Short Scenario Window appears.^Choose the genre of the short scenario and its goal and click [OK] to start the game.^There are six genres of short scenarios:
+2992	• Unify Region|: Unify a region such as Kanto or Kyushu.^• Defeat a Clan|: Defeat a certain clan or take a strong castle.^• Shogunate & Court|: March on Kyoto, defeat the enemies of the Shogun and so on.^• Personnel|: Gather able officers.^• Development|: Develop the land, build up your forces and so on.^• Other|: Raise your Prestige, unify provinces, defeat the Honganji and so on. If you choose to unify Japan, the game becomes Normal Play (not possible when you start a new game).
+t2993	Checking the Goal
+2994	Checking the Goal   |Short Play Mode 3^*
+2995	The menu bar has a new command, "Goals". It shows the goal of the short scenario you are playing.
+t2996	After Clearing a Short Scenario
+2997	After Clearing a Short Scenario   |Short Play Mode 4
+2998	1. Clear the short scenario
+2999	When you meet the conditions of the short scenario, you have cleared it and the short scenario ending is shown.
+3000	2. The chronicle appears
+3001	After the ending, the chronicle appears.
+3002	3. Choose the next short scenario
+3003	When you close the chronicle, the {Choose Short Scenario Window} appears. Choose the next short scenario. Depending on your game so far, some scenarios cannot be chosen.^If you choose to unify Japan under [Other], the game becomes Normal Play.
+t3004	When Time Runs Out
+3005	When Time Runs Out   |Short Play Mode 5
+3006	Short scenarios have a time limit. If you do not reach the goal in time, you do not see the short scenario ending.
+3007	If you reach the goal later, you can still choose the next short scenario.
+t3008	Making New Officers and Treasures
+3009	Registering New Officers and Treasures   |Register Officers & Treasures 1^**
+3010	1. Choose Register Officers & Treasures
+3011	Choose [Register Officers & Treasures] in the setup.
+3012	2. Choose New
+3013	The Registered List Window appears. Click * to register a new officer or * to register a new treasure. Then click [New].
+3014	Note: you can register up to 50 officers and 50 treasures.
+3015	3. Enter the information
+3016	The Register New Officer Window or the Register New Treasure Window appears. Enter the data. When you have finished, click [OK] to go back to the Registered List Window. Click [OK] there to save.
+3017	Note: if you click [Cancel] in the Registered List Window, the officers and treasures you have registered or changed are discarded.
+t3018	Bringing New Officers and Treasures into the Game
+3019	Bringing New Officers and Treasures into the Game   |Register Officers & Treasures 2
+3020	If you have registered new officers or treasures, you are asked at the start of a game whether they should appear. This is so in Normal Play, Short Play and New Daimyo Play. Choose [Yes] to let them appear.
+3021	In New Daimyo Play Mode you are not asked if you have already placed all the new officers in {Fictional Start}, or taken them all into your service in {Rebellion Start} or {Successor Start}.
+t3022	Starting New Daimyo Play
+3023	Starting New Daimyo Play   |New Daimyo Play Mode 1
+3024	You can start the game with any officer as daimyo, even with a new officer you have registered.
+3025	1. Choose New Daimyo Play
+3026	Choose [New Daimyo Play] in the setup.
+3029	3. Choose how to play
+3030	Choose one of the following three ways to start the game. The next steps depend on your choice.
+3031	{Fictional Start}: Change the places of officers, the daimyo who rule the castles and the places of new officers as you like, then start the game.^{Rebellion Start}: The officer you choose rebels at the start of the game and becomes a daimyo.^{Successor Start}: The officer you choose is the heir. The officer's lord retires at the start of the game, and the officer becomes daimyo.
+t3032	Fictional Start
+3033	Fictional Start   |New Daimyo Play Mode 2^*
+3034	1. Choose Fictional Start
+3035	Choose [Fictional Start] in New Daimyo Play Mode.
+3036	2. Make the fictional scenario
+3037	The fictional scenario screen appears. Change the places of officers, the daimyo who rule the castles and so on. You can also place the new officers you have registered.^Click [OK] to start the game with these settings.
+3038	Note: an officer who is daimyo can only be moved to a main castle of the same clan.^Note: [Change Daimyo] is not possible for a castle where a daimyo lives.
+3040	Examples of making a fictional scenario
+3041	1. To move an officer to another castle
+3042	1. Choose the castle of origin on the medium map.^2. Choose the officer from the list at the bottom of the screen.^3. Click [Move Officers].^4. Choose the destination castle.
+3043	2. To choose a branch castle
+3044	1. Click [Castle] to show the castles.^2. Click a province.^3. Choose a castle in the pop-up window.
+3045	3. To make a new officer a daimyo
+3046	1. Choose the main castle you want to rule on the medium map.^2. Click [Place Officers], choose the new officer who is to be daimyo, and place the officer in the castle.^3. Click [Create Daimyo] and choose the officer you placed in step 2 to make the officer the new daimyo of the castle.
+t3047	Rebellion Start
+3048	Rebellion Start   |New Daimyo Play 3
+3049	1. Choose Rebellion Start
+3050	Choose [Rebellion Start] in New Daimyo Play Mode.
+3051	2. Choose the officer who rebels (the one you play)
+3052	You are asked whether you want to play a new officer.^If you choose [Yes], a list of the new officers you have registered appears. Choose the one to play.^If you choose [No], a list of all the officers in the scenario appears. Choose the one to play. You cannot choose an officer who is already a daimyo.
+3053	3. Choose the clan
+3054	The Choose Daimyo Window appears. Choose the castle of the clan against which the officer rebels. You can only choose one clan.
+3055	Note: even if you chose a historical officer in step 2, you can choose any clan.
+3056	When you have chosen the clan, click [Start Game].
+3057	4. Choose the officers who join the rebellion
+3058	A list of the officers in the castle chosen in step 3 appears. Choose the officers who join the rebellion. You cannot choose the daimyo.^When you have chosen them, click [OK].
+3059	5. Choose whether new officers serve you
+3060	If you have registered new officers, you are asked whether they should serve you. If you choose [Yes], a list of the new officers appears. Choose the ones who will serve you.^The game then starts.
+3061	Note: if the clan had several main castles, the daimyo and the officers not chosen in step 3 move to another one. If there is no other main castle, they become ronin.
+t3062	Successor Start
+3063	Successor Start   |New Daimyo Play 4
+3064	1. Choose Successor Start
+3065	Choose [Successor Start] in New Daimyo Play Mode.
+3066	2. Choose the officer who will be the heir (the one you play)
+3069	The Choose Daimyo Window appears. Choose the clan whose heir the officer chosen in step 2 will be. You can only choose one clan.
+3072	4. Choose whether new officers serve you
+3073	If you have registered new officers, you are asked whether they should serve you. If you choose [Yes], a list of the new officers appears. Choose the ones who will serve you.
+3074	Note: after the start of the game, the former daimyo of the clan retires and no longer appears in the game.
+t3075	Making a Chronicle
+3076	Making a Chronicle^*
+3078	Your own chronicle
+3079	The game writes a chronicle of what you do. What happened in history is written beside it, so you can compare the two and make a Sengoku history of your own.^To see the chronicle, choose "Chronicle" in the menu bar.
+3080	What the chronicle records
+t3092	Added Scenarios
+3094	Besides the scenarios of "Nobunaga's Ambition: Reppuuden", the following six have been added.
+3095	Scenario 4: 1551, 3rd month   Nobunaga Takes Over
+3096	Oda Nobuhide, the strong man of Owari, dies suddenly. The man who follows him is known far and wide as a great fool... Oda Nobunaga, the revolutionary of the Sengoku age, enters the stage!
+3097	Scenario 5: 1577, 9th month   Battle of Tedorigawa
+3098	Oda Nobunaga has crushed the Takeda at Nagashino and taken a great step towards the unification of Japan. But now the strongest army of the age stands in his way: the Uesugi.
+3099	Scenario 6: 1583, 4th month   Battle of Shizugatake
+3100	At the Kiyosu conference, Hideyoshi has made himself guardian of the Oda clan. Katsuie and other senior retainers of the Oda resist him. The war over the conqueror's legacy comes to a head at Shizugatake.
+3101	Scenario 7: 1584, 3rd month   Komaki-Nagakute
+3102	A former ally becomes the greatest enemy and bars Hideyoshi's way to the rule of Japan. Hideyoshi against Ieyasu: their first and last duel begins!
+3103	Scenario 8: 1586, 1st month   Kyushu Campaign
+3104	Toyotomi Hideyoshi, Regent and Chancellor, answers the plea of the Otomo and raises an army to conquer Kyushu. The Shimazu, so close to their dream of uniting Kyushu, stand up bravely to the ruler of Japan.
+3105	Scenario 9: 1589, 11th month   Odawara Campaign
+3106	Hideyoshi holds all of western Japan, and his eyes turn to Kanto. The Hojo of Odawara prepare to meet him, and the lords of the north-east waver. Who will put an end to the Sengoku age?
+t3107	Edit Functions
+3108	Edit Functions^***
+3109	While playing, you can change data with the Daimyo Editor, the Officer Editor and the Castle Editor. The changes only affect the scenario you are playing.
+3110	Note: not possible while playing a short scenario.
+3111	Using the edit functions
+3112	1. Choose an editor
+3113	Click "Editor" in the menu bar. Choose "Officer Editor", "Daimyo Editor" or "Castle Editor". A list of officers, clans or castles appears.
+3114	2. Choose what to edit
+3115	Choose the officer, clan or castle to change from the list.
+3116	3. Edit
+3117	Change the data and click [OK].
+t3118	Event Gallery
+3119	Event Gallery^*
+3120	Many events have been added.
+3121	You can also watch events again once they have taken place.
+3122	Historical events
+3123	Besides the historical events of "Nobunaga's Ambition: Reppuuden", many more have been added.^There are also small new events, such as the discovery of a gold mine, that make the game livelier.
+3124	Event Gallery
+3125	Once a historical event has taken place, you can watch it again. Choose [Event Gallery] in the setup.
+3126	Note: the Event Gallery shows events close to actual history. The people in them may differ from those in the event you saw in your game.
+t3129	Choose Short Scenario Window
+3130	Choose Short Scenario Window^*
+t3133	Register New Officer Window
+3134	Register New Officer Window^**
+t3137	Register New Treasure Window
+3138	Register New Treasure Window^*
+3142	Fictional Scenario Screen^*
+t3145	Officer Editor Window
+3146	Officer Editor Window^**
+t3149	Daimyo Editor Window
+3150	Daimyo Editor Window^**
+t3153	Castle Editor Window
+3154	Castle Editor Window^**
+t3157	Goal Window
+3158	Goal Window^*
+t3161	Chronicle Window
+3162	Chronicle Window^*
+t3165	Registered List Window
+3166	Registered List Window^*
+t3169	Event Gallery Window
+3170	Event Gallery Window^*
+t3173	Change Birth Year Window
+t3177	Change Face CG Window
+3178	Change Face CG Window
+t3181	Change Treasure CG Window
+3182	Change Treasure CG Window
+t3185	Write Biography Window
+3192	Fictional Scenario Screen
+3195	Choose the castle whose officers or ruling daimyo you want to change.
+3197	Daimyo Info
+3198	Shows information on the clan that rules the castle chosen on the medium map.
+3201	Lists the officers in the castle chosen on the medium map.
+3203	Crest
+3204	Shows the crests on the medium map.^You can then see which daimyo rules each province. Only main castles can be chosen.
+3206	Castle
+3207	Shows the castles on the medium map.^Branch castles can then be chosen too.
+3209	Move Officers
+3210	Choose an officer from the list, click this, then choose the destination castle.^An officer who is daimyo can only be moved to a main castle of the same clan.
+3212	Change Daimyo
+3213	Choose a castle on the medium map, click this, then choose the daimyo who will rule it.^Not possible for a castle where a daimyo lives.
+3215	Place Officers
+3216	Choose a castle on the medium map, click this, then choose the new officers to place there.
+3218	Create Daimyo
+3219	Choose a main castle on the medium map, click this, then choose the officer in it who will be a new daimyo.^If the clan has several castles, the result depends on whether the castle is the daimyo's seat.^If it is the daimyo's seat: |the new daimyo rules all the castles of the clan (the daimyo is replaced).^If it is another castle: |you choose whether the new daimyo rules only this castle or all the castles of the clan (the daimyo is replaced).
+3221	Unify Province
+3222	Choose a main castle on the medium map and click this. The daimyo who rules it then rules all the castles in the province.
+3224	Independence
+3225	Choose a branch castle on the medium map and click this to make it an independent power.
+3227	OK
+3228	Click to start the game with these settings.
+3230	Back
+3231	Click to discard the settings and go back to the New Daimyo Play Mode screen.
+3235	The clan's data
+3236	Move the slider to enter the number.
+3239	The clan being edited.
+3242	Click to keep the changes and go back to the game.
+3245	Click to discard the changes and go back to the game.
+3250	Click and type the name. Up to 4 full-width characters.
+3253	Click to choose the castle's suffix. The suffixes are Castle, Hall, Gobo, Palace, -ji, Fort and Town.
+3255	The castle's data
+3260	List of historical events
+3261	Lists the historical events that have taken place.
+3263	Close
+3268	Family and given name
+3269	Click and type the names. Up to 4 full-width characters each for the family name and the given name.
+3272	Click to choose the sex.
+3274	Change CG
+3275	Click to choose a face CG from the list.
+3277	The officer's data
+3278	Merit and Service cannot be entered.
+3280	Skills, calling
+3281	Each click switches the item on or off (white letters = on).
+3284	Each click switches the item on or off (orange = on).
+3287	Each click switches the item on or off (white = on).
+3290	The higher the number, the longer the officer tends to live.^The officer's "life age" is worked out from this number.^As the officer comes near this age, death becomes more likely.^As a guide, the life age of an officer with Lifespan 1 is 45.^New officers who are past their life age at the start of the game cannot appear.^Not shown in Officer Info.
+3293	The closer the numbers of two officers, the better they get on.^The numbers 0 to 99 form a ring: 99 is followed by 0.^An officer with 0 gets on best with others who have 0,^then with those who have 1 or 99, and worst with those who have 50.^Compatibility affects Loyalty, recruiting, the efficiency of commands and so on.^Not shown in Officer Info.
+3296	The higher the number, the less likely the officer is to betray you. It cannot be higher than Max Duty.^Not shown in Officer Info.
+3299	The higher the number, the more easily treasures raise the officer's Loyalty.^Not shown in Officer Info.
+3302	Changes the way the officer speaks.^Not shown in Officer Info.
+3305	A trait of the officer. Shows whether the officer is progressive or conservative.^Not shown in Officer Info.
+3308	A trait of the officer. Shows whether the officer aims for Kyoto or prefers to strengthen the home provinces.^Not shown in Officer Info.
+3311	A trait of the officer. Shows the officer's attitude to Christianity.^Not shown in Officer Info.
+3313	Year of birth
+3314	Click to enter the year of birth. The officer appears in the game at the age of 16.
+3316	Father
+3317	Click to choose the officer who is the father. Only officers at least 16 years older can be chosen. A new officer cannot be the father. You can leave this empty.
+3320	Type up to 72 full-width characters. You can leave this empty.
+3322	Clr
+3323	Click to clear the father.
+3326	Click to confirm the new officer's data and go back to the Registered List Window.
+3329	Click to cancel the new officer and go back to the Registered List Window.
+3334	Click and type the name.^Up to 6 full-width characters.
+3337	Click to choose the grade.^The lower the number, the finer the treasure.
+3339	Type
+3340	Click to choose the type. Incense wood cannot be chosen.
+3343	Click to choose a treasure CG from the list.
+3345	Effect of the treasure
+3346	Set automatically when you enter the grade, the type and the stat / unit boost.
+3348	Stat / unit boost
+3349	Enter how much a stat or unit aptitude rises.^Only possible for types that affect a stat or unit aptitude.
+3351	Owner
+3352	Click to choose the officer who owns the treasure.^New officers cannot be chosen.
+3355	Click to clear the owner.
+3358	Click to confirm the new treasure's data and go back to the Registered List Window.
+3361	Click to cancel the new treasure and go back to the Registered List Window.
+3365	List of new officers / treasures
+3366	Lists the officers or treasures you have made.
+3368	New officer mode
+3369	Click to register new officers.
+3371	New treasure mode
+3372	Click to register new treasures.
+3374	New
+3375	Click to open the Register New Officer Window or the Register New Treasure Window.
+3377	Change
+3378	Choose a new officer or treasure from the list and click to edit it.
+3380	Delete
+3381	Choose a new officer or treasure from the list and click to delete it.
+3384	Click to save the new officers and treasures.
+3387	Click to discard the new officers and treasures.
+3391	Genre
+3392	Click to choose the genre of the short scenario.
+3394	Deadline
+3395	Deadline of the short scenario you chose.^If you do not clear it by then, you do not see the short scenario ending.
+3398	Shown when you choose a genre. Choose a goal.^Some goals may not be shown, depending on your game.
+3400	Explanation
+3401	Explains the goal you chose.
+3404	Click to start the short scenario with the goal you chose.
+3407	In the setup, click to go back to the choice of daimyo.^During a game, click to leave Short Play Mode and go on in Normal Play with the unification of Japan as the goal.
+3412	Year and month in the game.
+3414	History of your clan
+3415	What happened in the game.
+3417	Actual history
+3418	What happened in history.
+3420	Save as Text
+3421	Click to open the Save As dialog.^Enter a file name and click [Save] to save the chronicle as a text file.
+3424	Click to close the Chronicle Window.
+3429	Click to close the Goal Window.
+3432	The goal of the short scenario you are playing.
+3434	Explanation of the goal
+3435	Explains the goal of the short scenario you are playing.
+3438	Deadline of the short scenario you are playing.^If you do not reach the goal in time, you do not see the short scenario ending.
+3440	Path to the goal
+3441	Explains in detail what is needed to reach the goal of the short scenario you are playing.
+3446	Click to choose a face CG from the list.^Princess officers can only have the faces made for them. You cannot give them the faces of ordinary officers, or the other way round.
+3449	The higher the number, the less likely the officer is to betray you.^As a rule it cannot be higher than Max Duty, but it can be if the officer gets on well with the daimyo.^Not shown in Officer Info.
+3453	Rank
+3454	The officer's rank.^It depends on Merit.
+3457	The sex cannot be changed.
+3462	Move the slider to set the officer's year of birth.
+3464	Age at the start
+3465	Shows how old the officer will be at the start of each scenario.
+3468	Confirms the year of birth.
+3471	Cancels the change of the year of birth.
+3475	Face CGs
+3476	Choose the face CG to use.^If you choose another officer's face, you are asked whether to swap them.^Two officers cannot have the same face.
+3479	Name of the officer chosen in the list of face CGs.
+3482	Stats of the officer chosen in the list of face CGs.
+3484	Face CG group
+3485	Click to choose the group of face CGs.^When you register a new officer, the group of historical officers cannot be chosen.
+3487	Change page
+3488	Changes the page of the list of faces.
+3491	Confirms the change of the face CG.
+3494	Cancels the change of the face CG.
+3498	Treasure CGs
+3499	Choose the treasure CG to use.^The pictures shown depend on the type of the treasure.
+3502	Confirms the change of the treasure CG.
+3505	Cancels the change of the treasure CG.
+3509	Biography entry
+3510	Type up to 72 full-width characters.
+3513	Confirms the biography.
+3516	Cancels the biography.
+k0	Editor
+k1	Short Scenario
+k2	Short Scenario Ending
+k3	Short Play Mode
+k7	Power-Up Kit
+k10	Map
+k15	Delegate
+k21	Turn Right
+k24	Fictional Scenario
+k27	Turning
+k32	Demand
+k38	Bows
+k40	Corps Info
+k41	Ruse
+k46	Successor Start
+k47	Ploy
+k48	Works Commands
+k49	Attack
+k51	Siege
+k53	Battle Screen
+k55	Province Info
+k58	Turn Left
+k62	Time Up
+k68	Setup
+k77	Nobunaga's Ambition: Reppuuden with Power-Up Kit Help
+k78	New Treasures
+k79	New Daimyo Play
+k80	New Daimyo Play Mode
+k81	New Officers
+k82	Register Officers & Treasures
+k87	Wait and See
+k98	Interrupting a Game
+k117	Incite
+k118	Chronicle
+k126	Arms
+k128	Unit Info
+k141	Field Battle
+k146	Chronicle
+c3	Start-up
+c5	The Screens
+c6	Clan Choice Screen
+c7	Fictional Scenario Screen
+c8	Strategy Screen
+c9	Strategy Window
+c10	Battle Screen (Field Battle)
+c11	Battle Screen (Siege)
+c12	Command Reference
+c13	Strategy Commands
+c14	Corps
+c15	Corps
+c16	Develop
+c17	Develop
+c18	Build
+c19	Build
+c20	Ploys
+c21	Ploys Commands
+c22	Incite
+c23	Rebellion
+c24	Rumours
+c25	Sway
+c26	Assassinate
+c27	Ploy
+c28	Diplomacy
+c29	Diplomacy Commands
+c30	Alliance
+c31	Marriage
+c32	Absorb
+c33	Demand
+c34	Tribute
+c35	Break Pact
+c36	Aid
+c37	Court
+c38	Court Commands
+c39	Court Title
+c40	Imperial Permit
+c41	Punish
+c42	Enemy of Court
+c43	Pardon
+c44	Recommend
+c45	Present
+c46	Slander
+c47	Move
+c48	Move Commands
+c49	Send
+c50	Summon
+c51	Castle
+c52	Castle Commands
+c53	Recruit
+c54	Trade
+c55	Delegate
+c56	Daimyo
+c57	Daimyo Commands
+c58	Retire
+c59	Betroth
+c60	Adopt
+c61	Reward
+c62	Banish
+c63	Menu Commands in Strategy
+c64	File
+c65	Save
+c66	Load
+c67	Return to Title Setup
+c68	Functions
+c69	Settings
+c70	Exit
+c71	Commands
+c72	Corps
+c73	Develop
+c74	Build
+c75	Ploys
+c76	Diplomacy
+c77	Court
+c78	Move
+c79	Castle
+c80	Daimyo
+c81	Info
+c82	Daimyo Info
+c83	Province Info
+c84	Castle Info
+c85	Officer Info
+c86	Princess Info
+c87	Unit Info
+c88	Treasure Info
+c89	Court Title Info
+c90	Shogunate Post Info
+c91	View
+c92	Home Castle
+c93	Domain
+c94	Borders
+c95	Medium Map
+c96	Small Map
+c97	Officers Not Acted
+c98	Chronicle
+c99	Chronicle
+c100	Goals
+c101	Goals
+c102	Wait and See
+c103	Wait and See
+c104	Editor
+c105	Officer Editor
+c106	Daimyo Editor
+c107	Castle Editor
+c108	Help
+c109	Help Topics
+c110	About
+c111	Battle Commands
+c112	Move
+c113	Move
+c114	Attack
+c115	Attack Commands
+c116	Normal
+c117	Assault
+c118	Bows
+c119	Guns
+c120	Salvo
+c121	Cannon
+c122	Formation Attack
+c123	Break Gate
+c124	Break Gate
+c125	Ruse
+c126	Ruse Commands
+c127	Confuse
+c128	Taunt
+c129	Fire
+c130	Spirit
+c131	False Orders
+c132	Feud
+c133	Discord
+c134	Hinder
+c135	Rider
+c136	Rider Commands
+c137	Re-form
+c138	Shout
+c139	Demand
+c140	Rally
+c141	Sortie
+c142	Incite
+c143	Entice
+c144	Ploy
+c145	Works Commands
+c146	Fence
+c147	Mound
+c148	Wreck
+c149	Climb
+c150	Arms
+c151	Arms Commands
+c152	Infantry
+c153	Pikes
+c154	Bows
+c155	Policy
+c156	Policy
+c157	Retreat
+c158	Retreat
+c159	Menu Commands in Battle
+c160	File
+c161	Delegate
+c162	Info
+c163	View
+c164	Wait and See
+c165	Help
+c166	Data Reference
+c167	Daimyo Info
+c168	Province Info
+c169	Castle Info
+c170	Officer Info
+c171	What the Power-Up Kit Adds
+c172	What the Power-Up Kit Adds
+c173	Short Play Mode
+c174	What Is Short Play Mode?
+c175	Starting Short Play Mode
+c176	Checking the Goal
+c177	After Clearing a Short Scenario
+c178	When Time Runs Out
+c179	Registering New Officers and Treasures
+c180	Registering New Officers and Treasures
+c181	Bringing New Officers and Treasures into the Game
+c182	New Daimyo Play Mode
+c183	Starting New Daimyo Play
+c184	Fictional Start
+c185	Rebellion Start
+c186	Successor Start
+c187	Making a Chronicle
+c188	Added Scenarios
+c189	Edit Functions
+c190	Event Gallery

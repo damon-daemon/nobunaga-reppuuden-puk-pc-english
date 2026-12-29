@@ -1,0 +1,276 @@
+@25000
+Goal set: unify {v6f}
+
+@25001
+Took {v70}, main castle of {v6f}
+
+@25002
+Main castle {v70} falls to {v6f}
+
+@25003
+Goal achieved: {v6f} unified
+
+@25004
+Failed to take {v70}, main castle of {v6f}
+
+@25005
+Goal set: defeat {v6f}
+
+@25006
+Took {v70}, main castle of {v6f}
+
+@25007
+Main castle {v70} falls to {v6f}
+
+@25008
+Goal achieved: {v6f} defeated
+
+@25009
+Failed to take {v70}, main castle of {v6f}
+
+@25010
+Goal set: take {v70} in {v6f}
+
+@25011
+Took {v70}, main castle of {v6f}
+
+@25012
+Failed to take {v70}, main castle of {v6f}
+
+@25013
+Failed to take {v70}, main castle of {v6f}
+
+@25014
+{v6f} takes {v70}
+
+@25015
+Goal achieved: {v70} in {v6f} taken
+
+@25016
+Goal set: an audience with the Ashikaga Shogun
+
+@25017
+Audience with the Ashikaga Shogun granted
+
+@25018
+The Ashikaga Shogun asks us to unify the Kinai
+
+@25019
+Took {v70}, main castle of {v6f}
+
+@25020
+Main castle {v70} falls to {v6f}
+
+@25021
+Failed to take {v70}, main castle of {v6f}
+
+@25022
+The Kinai unified, as the Ashikaga Shogun asked
+
+@25023
+Goal set: destroy the Ashikaga shogunate and take Kyoto
+
+@25024
+Took {v6f}, main castle of the Ashikaga
+
+@25025
+Main castle {v6f} falls to the Ashikaga
+
+@25026
+Failed to take {v6f}, main castle of the Ashikaga
+
+@25027
+The Ashikaga shogunate is destroyed
+
+@25028
+Kyoto is taken
+
+@25029
+The Ashikaga shogunate is destroyed and Kyoto taken
+
+@25030
+The Ashikaga Shogun asks us to defeat {v6f}
+
+@25031
+Took {v70}, main castle of {v6f}
+
+@25032
+Main castle {v70} falls to {v6f}
+
+@25033
+Failed to take {v70}, main castle of {v6f}
+
+@25034
+{v6f} defeated, as the Shogun asked
+
+@25035
+Goal set: break the {v6f} encirclement
+
+@25036
+The {v6f} encirclement is broken
+
+@25037
+Took {v6f}, main castle of the Ashikaga
+
+@25038
+Main castle {v6f} falls to the Ashikaga
+
+@25039
+Failed to take {v6f}, main castle of the Ashikaga
+
+@25040
+Took {v6f}, main castle of {v70}
+
+@25041
+Main castle {v6f} falls to {v70}
+
+@25042
+Failed to take {v6f}, main castle of {v70}
+
+@25043
+Goal set: win the court title of {v6f}
+
+@25044
+Goal achieved: court title of {v6f} won
+
+@25045
+Appointed {v6f}, {v70}
+
+@25046
+Goal set: gather military talent
+
+@25047
+Goal achieved: military talent gathered
+
+@25048
+Goal set: gather political talent
+
+@25049
+Goal achieved: political talent gathered
+
+@25050
+Goal set: gather keen intellects
+
+@25051
+Goal achieved: keen intellects gathered
+
+@25052
+Goal set: gather tea masters and hold a tea ceremony
+
+@25053
+A tea ceremony is held at {v6f}
+
+@25054
+Goal set: hold a tournament
+
+@25055
+A tournament is held at {v6f}
+
+@25056
+Goal set: develop our lands
+
+@25057
+Goal achieved: lands developed
+
+@25058
+Goal set: increase rice production
+
+@25059
+Bought {v6f} rice
+
+@25060
+Goal achieved: rice production increased
+
+@25061
+Goal set: secure troops
+
+@25062
+A free market is built
+
+@25063
+Goal achieved: troops secured
+
+@25064
+Goal set: build an ironclad
+
+@25065
+{v6f}, skilled with navies, is recruited
+
+@25066
+{v6f}, skilled with guns, is recruited
+
+@25067
+Gained {v6f}, a main castle with a port
+
+@25068
+{v6f} is built near a port
+
+@25069
+Gained {v6f}, a branch castle with a port
+
+@25070
+The ironclad is completed
+
+@25071
+Goal set: raise our Prestige
+
+@25072
+Named an enemy of the Court
+
+@25073
+Alliance with {v6f} broken
+
+@25074
+{v6f} breaks the alliance
+
+@25075
+Appointed {v6f}
+
+@25076
+Main castle {v70} falls to {v6f}
+
+@25077
+Branch castle {v70} falls to {v6f}
+
+@25078
+Goal achieved: Prestige raised
+
+@25079
+Goal set: unify {v6f}
+
+@25080
+Took {v70}, main castle of {v6f}
+
+@25081
+Main castle {v70} falls to {v6f}
+
+@25082
+Branch castle {v70} falls to {v6f}
+
+@25083
+Goal achieved: {v6f} unified
+
+@25084
+Goal set: destroy the {v6f}
+
+@25085
+Failed to take {v70}, branch castle of {v6f}
+
+@25086
+Failed to take {v70}, main castle of {v6f}
+
+@25087
+Branch castle {v70} falls to {v6f}
+
+@25088
+Main castle {v70} falls to {v6f}
+
+@25089
+Beaten by the Ikko uprising at {v6f}
+
+@25090
+Beaten by the Ikko uprising at {v6f}
+
+@25091
+The {v6f} are destroyed
+

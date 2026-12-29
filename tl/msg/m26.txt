@@ -1,0 +1,831 @@
+@26001
+{v0534}, what is it you wish to say?
+
+@26002
+{v0132} is a rare master of war. I fear that fighting {v0134} any longer will only exhaust our lands.
+
+@26003
+It might therefore be best to receive {v0134}'s daughter, Princess {v0234}, as {v0434}'s wife and so make peace...
+
+@26004
+Accept {v0532}'s advice and seek peace with {v0132}?
+
+@26006
+I am most grateful you heed me. I shall go to {v0138} as envoy at once.
+
+@26007
+Peace...? Talk no nonsense! The Viper is my sworn enemy. Never speak those words again.
+
+@26008
+F-forgive me. I spoke out of turn...
+
+@26009
+Doku, what has {v0533} come for?
+
+@26010
+A troublesome matter, my lord. They wish to make peace with us... and, as proof, to receive Princess {v0234} as {v0434}'s wife.
+
+@26011
+What...? They want {v0434} to marry that fool...?
+
+@26012
+How shall I answer them?
+
+@26013
+Accept the request of {v0332} and marry Princess {v0234} to {v0432}?
+
+@26014
+The Viper's daughter wed to the fool... Hahaha, {v0334} has an amusing idea. Doku, we accept.
+
+@26015
+M-my lord!... Do you truly mean it?
+
+@26016
+I mean it entirely. You and {v0533} arrange the wedding. And fetch {v0234} for me.
+
+@26017
+Yes, my lord.
+
+@26018
+Out of the question. Who would hand a beloved daughter to a fool? I will have none of it.
+
+@26019
+Naturally, my lord. I shall send {v0533} packing at once.
+
+@26020
+They refused our offer. I am deeply sorry. My skill fell short...
+
+@26021
+Father, you called for me?
+
+@26022
+Ah, {v0234}. It is this: I want you to marry into the {v0333} clan.
+
+@26023
+What!? Marry into the {v0333}...? Surely the groom is not...
+
+@26024
+...It is just as you fear. The groom is that famous fool. And so... I am giving you this.
+
+@26025
+If {v0434} proves a true fool, stab him with this, then come straight back to {v0238}. Is that clear?
+
+@26026
+...That I cannot accept. I am to be Lord {v0434}'s wife. Should the need arise...
+
+@26027
+...I might turn this blade on you, Father... Will that still be acceptable?
+
+@26028
+Ugh... Wahahahaha... Now that is the Viper's daughter! Too fine a bride for the likes of {v0434}!
+
+@26030
+I am {v0234}. I am an unworthy bride, but I hope that for many years...
+
+@26031
+O-No.
+
+@26032
+...? I am not No. I am {v0234}.
+
+@26033
+That does not matter. You came from Mino, so O-No will do.
+
+@26034
+...More importantly, O-No, have you heard what people are saying about us?
+
+@26035
+Why, no...? What are they saying?
+
+@26036
+That the Viper of Mino's daughter has married the fool of Owari. A well-matched couple indeed...
+
+@26037
+The world calls me a fool. But as I see it, the world is the bigger fool by far.
+
+@26038
+Which of us is right, I shall prove with my own strength... O-No, lend me your aid.
+
+@26039
+...As you wish. My strength is small, but I shall help you, my lord...
+
+@26041
+Doku, what is it you wish to say?
+
+@26043
+What do you think... The season is fine. Why not meet Lord {v0334} and see for yourself whether he is truly a fool?
+
+@26044
+Propose a meeting with {v0332}?
+
+@26045
+Well now... Perhaps I should take a look at my son-in-law's foolery. Doku, make the arrangements.
+
+@26046
+Understood. I shall negotiate with the {v0333} at once.
+
+@26047
+...Meet my son-in-law? Nonsense. I am busy. I have no time to sit and watch his foolery.
+
+@26048
+Is that so. Now that you say it, that is true. Forgive me for speaking out of turn.
+
+@26049
+I hear my father has asked to meet you, my lord...
+
+@26050
+What... You know already? You hear everything.
+
+@26051
+What do you intend to do?
+
+@26052
+Accept {v0132}'s proposal of a meeting?
+
+@26053
+I have decided to meet him. The fool and the Viper face to face... Does that not sound amusing?
+
+@26054
+What!? You accepted!? It may be one of Father's schemes. Please, do not go!
+
+@26056
+I refused. The other side is the Viper, after all. I, {v0334}, am not so stupid as to walk into a trap.
+
+@26057
+I see... I am relieved to hear it...
+
+@26059
+Well then, let me take a look at my son-in-law before the others... Doku, come with me!
+
+@26060
+Yes, sir!
+
+@26062
+My lord, Lord {v0334}'s procession is coming.
+
+@26063
+Is it? Let me see... Hm!? What is this...
+
+@26064
+That {v0334}... When did he raise such an army... But what is that outfit my son-in-law wears... Are the rumours true after all?...
+
+@26065
+...Doku! I no longer wish to meet him. I am going back to {v0138}.
+
+@26066
+What are you saying now? It was our house that asked for the meeting. Why not simply meet him in plain dress, my lord?
+
+@26067
+True enough, but... I hardly feel like it... Poor {v0434}, married to that...
+
+@26069
+My son-in-law is slow... Hm? Doku, who is that?
+
+@26070
+...Hmm? That should be Lord {v0334}'s waiting room...
+
+@26071
+...Ah! That is my son-in-law!
+
+@26072
+What!?... Ah! It is indeed Lord {v0334}!
+
+@26073
+...To think one change of dress could alter a man so... He is no fool at all. ...Doku! Show my son-in-law to his seat.
+
+@26074
+...Lord {v0333}, Lord {v0134} is already here. This way, please.
+
+@26075
+Is that so. You have done well!
+
+@26076
+...I am {v0134}.
+
+@26077
+I am {v0332}.
+
+@26079
+Doku... What did you make of him?
+
+@26081
+Doku... You are the one with the happy head. When I die, {v0234} will surely end up tying his horse at my son-in-law's gate...
+
+@26082
+Wh-what did you say, my lord!?
+
+@26083
+I said {v0234} will one day become my son-in-law's vassal... Sad to say, {v0234} is no match for him in calibre...
+
+@26084
+...Perhaps entrusting my dream to my son-in-law would not be so bad...
+
+@26087
+...Father!? Father... Father said such a thing!?
+
+@26088
+Grrr... This mockery goes too far...
+
+@26091
+A rumour that "{v0234}'s father is not {v0134} but Toki Yoriaki, former Constable of Mino" made the feud between them still worse...
+
+@26092
+I am Isshiki Sakyo-no-daibu {v0234}! Now is the time to avenge my father, Toki Yoriaki! Everyone! Rally to me!
+
+@26093
+At last {v0234} took his mother's maiden name, Isshiki, and openly rose in revolt against his "father", {v0134}...
+
+@26094
+The purpose of this letter: Mino is hereby left wholly to {v0332} to dispose of as he sees fit; this deed of cession is sent to {v0334}...
+
+@26095
+My lord, you called for me?
+
+@26097
+!!... M-my lord... Wh-what do you intend by this...
+
+@26098
+...With this letter, my son-in-law can swallow up Mino openly.
+
+@26098.1
+After all, someone else is occupying the land that was ceded to him.
+
+@26099
+I see... Understood! I shall deliver it to Lord {v0334} even at the cost of my life. Then... my lord... f-farewell!
+
+@26100
+Yes... You have served me well all these years. You have my thanks...
+
+@26103
+...Hm! Who goes there!
+
+@26104
+Komaki Genta, retainer of {v0232}! Lord {v0132}, I claim your head!
+
+@26105
+Genta, is it! To fall by your hand would suit me. Come, be quick.
+
+@26106
+...
+
+@26107
+Hurry! I will not be killed by anyone else! Quickly!!
+
+@26108
+My lord! Forgive me!
+
+@26109
+Guhh!...
+
+@26110
+Thus the great schemer {v0132} fell to the army of his son {v0234}, ending a life full of turmoil...
+
+@26111
+It was the fifth month of {v65}... {v0232} set out from his seat, {v0238}, at the head of some 40,000 men.
+
+@26112
+bent on fulfilling the ambition to "march on Kyoto and command the realm"...
+
+@26113
+At {v0138}, news came that "{v0234} has set out westward", yet not one council of war was held as time slipped idly by...
+
+@26114
+Have you all heard? {v0234} has finally set out from {v0238}.
+
+@26116
+Rumour has it our lord means to hold the castle... We too must resolve to die fighting...
+
+@26117
+Hmm... Is this the end of the {v0133}...
+
+@26119
+I have news! {v0232} is to rest today at Dengaku-hazama!
+
+@26120
+The perfect chance to strike down {v0234} has come! My lord, your decision!
+
+@26121
+Sortie?
+
+@26122
+Man's fifty years, set against the world below the heavens, are but a dream, an illusion...
+
+@26123
+Bring my armour!! We march!! To Atsuta Shrine!! Follow me, men!!
+
+@26124
+Wh-what!? Our lord has already set out!? We must hurry!!
+
+@26125
+Where to!... Atsuta Shrine!? ...Very well, I go at once. Everyone, follow me!!
+
+@26128
+Hm! Listen, men!! I heard the clash of arms from deep within the shrine!
+
+@26128.1
+The god of Atsuta is on our side!!
+
+@26129
+Ohhh!!
+
+@26130
+Now we go to strike down {v0234}! Men! Entrust your lives to me! Fall behind me, and shame your line forever!
+
+@26131
+Meanwhile {v0234} had taken the forts of Marune and Washizu and was receiving farmers in high spirits.
+
+@26132
+We've brung victory sake for the {v0233} lord, an' we made plenty o' rice balls too. Please take 'em.
+
+@26133
+Oh, is that so? I accept them with thanks. This war is as good as won... Very well, we shall rest here!
+
+@26134
+A feast in camp has its own charm... No ranks today, drink, drink! Hey, someone fetch a hand drum... Hm? Is that rain?
+
+@26136
+I... have won... Listen, all of you! We are after one head only, {v0234}'s! Do not seek any other glory! Let's go!
+
+@26137
+...What is that racket? Have the foot soldiers got drunk and started brawling... How vulgar... Someone stop them...
+
+@26138
+Hm? Hm!? Wh-what, what is this!? ...Argh! Wh-who are you!
+
+@26139
+Hattori Koheita! {v0234}, prepare yourself!
+
+@26140
+Curse you, wretch! Take this!!
+
+@26141
+Ugh!
+
+@26142
+Koheita, I am here to help! {v0234}, prepare yourself!
+
+@26143
+...Gah! ...Y-you... Whose... men are you...
+
+@26144
+Mori Shinsuke Hidetaka, man of Kazusa-no-suke of the {v0133}! {v0234}, your head is mine!
+
+@26145
+Argh!... T-to think... I would die... in a place like this...
+
+@26146
+Mori Shinsuke Hidetaka has taken the head of Lord {v0232}!!
+
+@26147
+Well done, Shinsuke!! Men! Raise the victory cry!!
+
+@26148
+Ei, ei!!
+
+@26150
+The name of {v0134} spread across the land in no time. No one called {v0134} "the fool" any more...
+
+@26151
+...Wait a little longer. I have not yet reached a decision...
+
+@26152
+...Is that so. A pity.
+
+@26154
+Oh! Master Takugen! Welcome. I am glad to see you in good health.
+
+@26155
+I rejoice to see you so well, Lord {v0134}. And congratulations on your move to {v0138}.
+
+@26156
+Yes, thank you. I asked you here for one reason: I have a favour to ask, Master. First, look at this.
+
+@26157
+Tenka... Fu... Bu...? "Spread arms across the realm"... So, Lord {v0134}, you aim at last to take the realm?
+
+@26158
+Just as I would expect of you, Master. Exactly so. And so... I would ask you...
+
+@26159
+...to give a name worthy of the place where the master of the realm rises, is that it? Well then...
+
+@26161
+Hmm... The origin is good, but... using it as it is...
+
+@26162
+I see... Then how about "Giyo"?
+
+@26163
+Hmm... Not quite to my liking...
+
+@26165
+..."Gifu"...? ...That is it! That is the name! {v0132} rose at Gifu and settled the realm... Yes, a fine name!
+
+@26166
+Very well, from this moment this castle is "Gifu Castle"! Master, you have given it a fine name. My thanks!
+
+@26167
+Ho ho ho...
+
+@26168
+And so {v0132} renamed {v0138} Gifu Castle.
+
+@26170
+For {v0134} it was like a dagger held to the chest. To break the deadlock, {v0134} at once sent an envoy to Mt. Hiei.
+
+@26171
+Lord {v0134}, I have brought Gosei of Shokakuin and some ten other monks of Mt. Hiei.
+
+@26172
+Well done. Show them in at once.
+
+@26173
+Well, well, Lord {v0134}. What business have you with humble monks like us?
+
+@26175
+Lord {v0333} is a great patron of Enryakuji, and Lord {v0433} his closest ally. We cannot abandon them in their hour of need.
+
+@26177
+Hmph... How very generous of you.
+
+@26178
+Still, a monk has his principles, and the {v0433} are Hiei's great patrons. If siding with one party troubles you, then at least stay neutral. Understood?
+
+@26179
+Is that all you have to say? ...Then we will take our leave.
+
+@26180
+You there! Break your word, and I will burn the whole mountain, the Konponchudo and the 21 Sanno shrines with it! Mark that well!!
+
+@26183
+Mt. Hiei ignored the warning and went on aiding the {v0333} and {v0433}. {v0134} lost patience, and at last gave the order to burn it down.
+
+@26184
+My lord! There is a matter I must put before you. I beg you, please hear me...
+
+@26187
+Th-that may be true, but... Mt. Hiei holds three thousand Buddhas. Are the Buddhas guilty of anything?
+
+@26189
+...he would have punished those corrupt monks long ago. Yet they still live at their ease... Is that not sure proof that there is no Buddha?
+
+@26190
+B-but, my lord, even so... Burning Mt. Hiei will earn you an evil name for generations to come.
+
+@26192
+What destroys Mt. Hiei is Mt. Hiei itself!! Understood? If so, get back to your post!!
+
+@26194
+Show no mercy! Burn everything! Gods, Buddhas, monks, women, children: kill them all!!
+
+@26195
+{v0134}!!!
+
+@26196
+Hm!? Who are you!
+
+@26198
+Tch! It hit the horse!
+
+@26200
+Damn!
+
+@26202
+Every shrine, temple, hall and pagoda was burned, and everyone on the mountain, from high priests to small boys, was put to the sword...
+
+@26203
+I-I was brought here by force by wicked monks. I mean no defiance to you, my lord. I beg you, spare my life.
+
+@26205
+D-demon! Monster!! I will haunt you! I will curse you!! Gweh!...
+
+@26208
+Oh! If it isn't Mataemon! It has been a long time. Welcome.
+
+@26209
+It has been a long time, my lord. Today I have come with a request for you, Lord {v0134}.
+
+@26210
+This {v0138}, where you now reside, Lord {v0134}... In my humble view, it is ill suited to your rule of the realm by force.
+
+@26211
+If you would grant me 20,000 gold, I will build you a castle without equal in the land, worthy of you, Lord {v0134}.
+
+@26212
+Accept Okabe Mataemon's proposal and build a castle for 20,000 gold?
+
+@26213
+I see... Very well! I leave it all to you! Build me a castle worthy of ruling the realm by force!
+
+@26214
+I am most grateful. If you bear with me for a year, I will surely build a splendid castle that meets your wishes, Lord {v0134}.
+
+@26215
+A new castle?... Nonsense. I still have mountains of things to do. I have no gold for building castles.
+
+@26216
+I see... Forgive me for speaking out of turn.
+
+@26217
+It seems {v0132} has begun building a new castle.
+
+@26218
+Grr... So {v0b32} has fallen to the enemy... But I will not give up!
+
+@26219
+With Lord Nobunaga dead, there is nothing to be done... The castle building is cancelled...
+
+@26220
+With the Oda clan destroyed, there is nothing to be done... The castle building is cancelled...
+
+@26221
+Just a year had passed since {v0132} ordered Okabe Mataemon to build a new castle... Mataemon came to see {v0134}.
+
+@26223
+...
+
+@26224
+...Yes! This is a truly magnificent castle! Mataemon, splendid work! You have my praise.
+
+@26225
+Thank you, my lord. I am deeply honoured by your words.
+
+@26226
+Now... I must think of a name for the new castle... What I desire is to turn war-torn Japan into a land of peace and ease...
+
+@26228
+A truly fine name. Your aspirations will surely reach your retainers and all the people of the realm, Lord {v0134}.
+
+@26229
+Hahaha! Well said, Mataemon! Let us fight on to turn Japan into a land of peace and ease!!
+
+@26232
+Listen well, both of you. For reasons of my own, I have decided to strike down Lord {v0434}... You have no objection, I trust?
+
+@26234
+Besides, my lord, you rose in the world thanks to His Highness. Strike him, to whom you owe so much, and you will be called an ingrate.
+
+@26236
+...I understand your resolve, my lord. If you feel so strongly...
+
+@26237
+All of us will follow you, my lord... Do just as you see fit.
+
+@26238
+Oh!... {v0234}... {v0334}...
+
+@26239
+The next day, at the hour of the Cock... {v0134} set out from {v0138} at the head of 13,000 men.
+
+@26240
+Lord {v0334}...? Are we going to Kyoto? Weren't we going to help Lord {v0834}?
+
+@26241
+His Highness wishes to review the troops. That is why we are going to Kyoto. Do not worry.
+
+@26242
+Y-yes, sir. Understood, sir.
+
+@26244
+Come to think of it... I have bitter memories of this land of Tanba too...
+
+@26246
+I beg you. Please spare the lives of the Hatano clan. Otherwise my old mother will...
+
+@26247
+I said no and I mean no! The Hatano have tormented my house for years. They are my sworn enemies. Behead the whole clan!!
+
+@26248
+...After that, the castle's soldiers tortured Mother to death... I have never forgotten my hatred from that day...
+
+@26250
+By now Lord {v0934} should be in Sakai... Speaking of Lord {v0934}... there was that business too...
+
+@26251
+{v0134}! Just whom is this building meant to entertain!!
+
+@26252
+Pardon?... I was told it was Lord {v0934}. Is something amiss?
+
+@26254
+Idiot! Take this!!!
+
+@26255
+Gwah!...
+
+@26256
+...The hatred of being beaten before all the lords that day... I have not forgotten it even now.
+
+@26258
+{v0334}...
+
+@26259
+My lord?
+
+@26260
+No, I was just remembering the day we met...
+
+@26262
+{v0334} is a pillar of my house and a precious retainer... Even if it is your command, my lord, I cannot agree.
+
+@26263
+What!? I bow my head to ask you, and you refuse!?
+
+@26264
+...I could not bear to give you up, no matter what. So I had to suffer that humiliation...
+
+@26265
+No... That day I made up my mind: "I will die for Lord {v0134}."
+
+@26266
+Dying for one's lord... I used to think that way too, but not that time...
+
+@26268
+...And yet, on the other hand, I cannot help feeling that all my past toil has been rewarded... Do you not think so, {v0134}?
+
+@26269
+Just as you say, my lord. Our long years of toil in your service have been worthwhile.
+
+@26270
+...What did you say, {v0134}!! Say that again! When did you lot ever toil!? I am the one who has toiled!
+
+@26271
+...That time, I truly thought "one day I will kill this man"... And now I am about to do it...
+
+@26273
+So I have come this far at last... After all the times he humiliated me... and then, on top of it all...
+
+@26274
+Lord {v0134}, you are to be granted the two provinces of Izumo and Iwami. In exchange, your present Tanba and Omi will be taken back.
+
+@26275
+What!?... What does that mean!? If we lose the war, we will have lost our lands!
+
+@26276
+I am only a messenger and do not know His Highness's intentions. Now, by your leave.
+
+@26278
+{v0234}, {v0334}! Kyoto is right before us. We prepare for battle. Send the order to the whole army!
+
+@26279
+Hear me, all troops! Cut off the horses' shoes! Foot soldiers, put on new straw sandals or half-sandals!!
+
+@26280
+Huh? Why do we gotta throw away the horses' shoes here?
+
+@26281
+Gunners! Cut your fuses to a foot and a half and light them! Hang them upside down so they don't go out!
+
+@26282
+Huh? Light the fuses here? ...!? D-don't tell me our lord is...
+
+@26283
+Are you ready, men! Our enemy... is at Honnoji!!! From tomorrow the realm belongs to me, {v0134}! Don't fall behind and live to regret it!
+
+@26286
+Yes, my lord. What is the matter?
+
+@26287
+It seems some rogues have entered the temple grounds. Go and look.
+
+@26288
+At once!
+
+@26289
+My lord, what is happening?
+
+@26290
+...You can hear it too, can't you, No? That is clearly the sound of troops on the march.
+
+@26291
+...! I-I hear it... S-surely not...
+
+@26292
+Your Highness! Soldiers! Soldiers have entered the temple!
+
+@26293
+I see... And did you make out the crest on their banners?
+
+@26294
+I-it is the bellflower crest, my lord.
+
+@26295
+!?... J-Jubei... But why...
+
+@26297
+...Then there is nothing to be done. I will take everyone who opposes me to hell with me! No! Flee with your ladies-in-waiting.
+
+@26299
+Let me stay by your side, my lord! I... I want to follow you wherever you go!
+
+@26301
+Come, Ran!! Let us cut down {v0133}'s men, cut them down, and keep on cutting!
+
+@26302
+I, {v0734}, will follow you, my lord, to the very depths of hell!!
+
+@26303
+Only a few hundred men were stationed at Honnoji. {v0734} and Lady {v0634} soon fell in battle.
+
+@26305
+Meanwhile, {v0534}, who was lodging at Myokakuji...
+
+@26306
+What!?... {v0134}'s army attacked Honnoji!? And Father... took his own life!? ...Curse you, {v0134}!!
+
+@26310
+With which daimyo will you continue the game?
+
+@26311
+Continue with {v0632}?
+
+@26313
+Lord {v0134}, I am most honoured to meet you. I am a missionary of the Society of Jesus. My name is Luis Frois.
+
+@26314
+A missionary, what a rare guest. Frois, is it... What is it you want?
+
+@26315
+I wish to spread the teachings of Deus in your lands, Lord {v0134}. Please, grant me permission.
+
+@26316
+Grant Frois's request and allow Christian missionary work?
+
+@26317
+Very well! ...More to the point, what is that strange box beside you?
+
+@26318
+It is a machine for measuring time. I have brought it as a gift for you, Lord {v0134}. Please, have a look.
+
+@26319
+Let me see it... ...?...??...???
+
+@26319.1
+...Frois, how does this work?
+
+@26320
+On the back of the box there is a thing called a key. When you turn it...
+
+@26321
+Oh, it did start moving, but... I have no idea what it is... Frois, I am sorry, but please take it back.
+
+@26322
+Oh, but why? Is there something not to your liking...?
+
+@26323
+I cannot understand how the box works at all... I have no use for what I cannot understand, so take it back, I say.
+
+@26324
+Is that so... That is a great pity.
+
+@26326
+Yes. Thank you very much. Then I will take my leave for today.
+
+@26327
+I make it a rule not to trust the teachings of the Christians. Go away, go away.
+
+@26329
+Lord {v0134}, it has been a long time. It is I, Luis Frois.
+
+@26330
+Oh, Frois. It has been a long time. What brings you today?
+
+@26331
+Yes, I have brought this to present to you, Lord {v0134}.
+
+@26332
+?... What is this round thing? It is painted in all sorts of colours, blue and green...
+
+@26333
+This is called a globe. It is a map of the whole world.
+
+@26334
+Oh... a map of the whole world, you say? Then where is my {v0138}? Around here? Or around here?
+
+@26335
+Hehehe... Lord {v0134}, the country of Japan, where you live, is here.
+
+@26336
+Let me see... Hm!? Wh-what!? This tiny little thing!? You call this Japan!?
+
+@26337
+Yes... that is so. My homeland, Portugal, is on the other side... here.
+
+@26338
+Hm?... The other side?... Wait a moment. If the world is round like this, would you not fall off if you stood here?
+
+@26340
+Is that so... Then I can understand what you say. Hmm, there is so much in this world I do not know...
+
+@26341
+Yes! Today was most interesting. Tell me more interesting tales again! I gratefully accept the globe.
+
+@26342
+I am glad you are pleased. Then I will take my leave.
+
+@26343
+You again... What do you want today?
+
+@26344
+Very well! ...More to the point, what is that round thing beside you?
+

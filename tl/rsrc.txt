@@ -1,0 +1,611 @@
+# menus, dialogs, string tables of Nobu8.exe (tools/rsrc.py)
+D150.4	OK
+D150.5	Cancel
+D152.2	Quit
+D153.0	C-in-C
+D153.1	Staff
+D153.24	Unit Type
+D153.43	Cannon
+D153.48	Ironclad
+D153.59	Escort Troops
+D153.73	Go
+D156.11	Wait
+D156.12	Daimyo
+D156.51	Princess
+D156.52	Bio
+D160.1	Back
+D163.0	Attack
+D163.1	Organise
+D163.2	Transport
+D163.3	Move
+D163.4	Ofcrs.
+D163.5	Pursue
+D163.6	Split
+D163.9	Rice
+D163.10	Rice Months
+D163.11	Officers
+D163.13	Gold
+D163.14	Horses
+D163.15	Guns
+D163.16	Corps
+D163.18	Movement
+D163.19	Owner
+D163.20	Crest
+D163.22	Target
+D167.21	Join Up
+D168.4	Daimyo
+D168.15	Confusion
+D169.2	Castle
+D171.4	Load
+D171.5	Save
+D176.3	Flood Control
+D176.4	Build Road
+D176.5	Build Castle
+D176.6	Demolish
+D176.7	Castle
+D176.10	Repair
+D179.4	Town
+D179.5	Speciality
+D179.6	Vil
+D179.7	Cancel
+D179.11	Lead
+D179.12	Recall
+D179.21	Free Market
+D179.22	Build Smithy
+D179.25	Clear
+D190.23	Rider
+D190.24	Formation
+D190.25	Good
+D190.27	Poor
+D190.29	Policy
+D191.2	Oda
+D191.3	Name
+D191.4	Troops
+D191.12	Spirit
+D194.10	Strat.
+D194.12	Aide
+D206.5	Lord
+D206.6	Defence
+D206.7	Tower
+D206.29	Wounded
+D206.30	Recovered
+D206.34	Delegate
+D206.37	Switch
+D207.13	Troops
+D211.1	Province
+D211.10	Rice Price
+D211.11	Horse Price
+D211.12	Gun Price
+D211.13	Speciality
+D211.19	Castle
+D213.1	Treasure
+D213.2	Type
+D213.3	Grade
+D213.4	Stats
+D213.6	Calling
+D213.7	Skills
+D214.1	Name
+D226.10	Unit List
+D226.11	Corps Info
+D226.14	Effect
+D226.16	Height
+D228.0	Apply
+D248.5	Clan
+D256.9	War
+D256.14	Cmd.
+D281.2	Choose Officers
+D30721.t	New
+S59142	Hira.
+M128.0	&File
+M128.1	E&xit
+M128.2	&Help
+M128.3	&Help Topics
+M128.5	&About Nobu8...
+M147.1	Sett&ings
+M147.3	E&xit
+M147.4	De&legate
+M147.6	&End Delegation
+M147.7	&Info
+M147.8	Unit Info (&B)
+M147.9	Corps Info (&G)
+M147.10	Unit L&ist
+M147.11	&View
+M147.12	Small Map
+M147.13	Turn Map &Left
+M147.14	Turn Map &Right
+M147.15	Wait and See (&X)
+M148.1	Sett&ings
+M149.1	&Save...
+M149.2	&Load...
+M149.6	&Return to Title Setup
+M149.7	Func&tions
+M149.8	Leave Al&one
+M149.9	&All Leave
+M149.12	&Commands
+M149.13	Corps (&W)
+M149.14	D&evelop
+M149.15	&Build
+M149.16	Plo&ys
+M149.17	I&ncite
+M149.18	Rebellion (&M)
+M149.19	&Rumours
+M149.20	Sway (&H)
+M149.21	&Assassinate
+M149.22	Ploy (&K)
+M149.23	Diplomacy (&F)
+M149.24	Alliance (&D)
+M149.25	&Marriage
+M149.26	A&bsorb
+M149.27	Demand (&K)
+M149.28	Tribute (&S)
+M149.29	Break Pac&t
+M149.30	Aid (&E)
+M149.31	&Court
+M149.32	C&ourt Title
+M149.33	Imp. Permit (&C)
+M149.34	Punish (&T)
+M149.35	&Enemy of Court
+M149.36	Pardon (&K)
+M149.37	&Recommend
+M149.38	Pre&sent
+M149.39	Slander (&Z)
+M149.40	&Move
+M149.41	Send (&H)
+M149.42	&Summon
+M149.43	Ca&stle
+M149.44	Recruit (&P)
+M149.45	Trade (&S)
+M149.46	De&legate
+M149.47	&Daimyo
+M149.48	Ret&ire
+M149.49	B&etroth
+M149.50	Adopt (&Y)
+M149.51	Reward (&S)
+M149.52	Banish (&T)
+M149.54	&Daimyo Info
+M149.55	Provin&ce Info
+M149.56	Ca&stle Info
+M149.58	Officer Info (&B)
+M149.59	Princess Info (&H)
+M149.60	&Unit Info
+M149.62	Treasure &Info
+M149.63	Court Title Info (&K)
+M149.64	Shogunate Post Info (&Y)
+M149.66	&Home Castle
+M149.68	Doma&in
+M149.69	&Borders
+M149.71	&Medium Map
+M149.72	&Small Map
+M149.73	Offi&cers Not Acted
+M149.74	Chronicle (&T)
+M149.75	&Goals
+M149.77	&Editor
+M149.78	Officer Editor (&B)
+M149.79	&Daimyo Editor
+M149.80	Ca&stle Editor
+D100.1	Version
+D100.4	Home Page
+D139.t	Scenario Conversion
+D139.1	Cancel
+D139.2	Scenario 0
+D139.3	Scenario 1
+D139.4	Scenario 2
+D139.5	Scenario 3
+D139.6	Scenario 4
+D139.7	Scenario 5
+D139.8	Scenario 6
+D139.9	Scenario 7
+D139.10	Scenario 8
+D139.11	Scenario 9
+D150.2	Select All
+D150.3	Clear All
+D152.t	Dialog Display Test
+D152.1	Show
+D153.2	Max Troops
+D153.36	Unit Troops
+D153.42	Choose C-in-C
+D153.55	Gold Sent
+D153.56	Rice Sent
+D153.57	Horses Sent
+D153.58	Guns Sent
+D154.t	Enter a Number
+D154.2	Set the number with the slider and press OK.
+D156.t	Debug Message Test
+D156.0	Officer 1
+D156.2	Officer 2
+D156.4	Officer 3
+D156.6	Officer 4
+D156.8	Officer 5
+D156.10	Active
+D156.13	Castle 1
+D156.15	Castle 2
+D156.17	Castle 3
+D156.19	Castle 4
+D156.21	Castle 5
+D156.23	Daimyo 1
+D156.33	Section
+D156.36	Offset
+D156.39	Calls
+D156.41	Jumps
+D156.43	IFs
+D156.45	Make Message
+D156.46	Init Random
+D156.47	Check All Messages
+D156.48	Call Stack
+D156.50	Message Area
+D158.t	Dialog
+D159.8	Back to the play mode choice
+D160.0	Start the game
+D160.2	Click a crest to choose a daimyo
+D160.3	List of player daimyo
+D160.4	Information on the daimyo
+D160.5	Play at advanced level
+D160.6	Play at beginner level
+D160.7	Change the settings
+D161.0	Change the castle data
+D161.1	Cancel the change
+D162.42	Change the portrait
+D162.43	Change the year of birth
+D162.44	Choose the birth father
+D162.45	Write the biography
+D162.46	Clear the birth father
+D163.17	Object
+D163.21	Order
+D167.1	Gold 1
+D167.2	Rice 1
+D167.3	Horses 1
+D167.4	Guns 1
+D167.6	Officers 1
+D167.7	Escort 1
+D167.9	C-in-C 1
+D167.10	Gold 2
+D167.11	Rice 2
+D167.12	Horses 2
+D167.13	Guns 2
+D167.15	Officers 2
+D167.16	Escort 2
+D167.18	C-in-C 2
+D167.22	Choose C-in-C 2
+D167.25	Cannon 1
+D167.26	Ironclad 1
+D167.27	Cannon 2
+D167.28	Ironclad 2
+D167.29	Size
+D167.31	Initial State
+D167.32	Choose C-in-C 1
+D168.0	Close
+D168.1	Officer Info
+D168.14	Command Name
+D171.6	Officers Not Acted
+D171.7	Go to Main Castle
+D171.8	Small Map
+D171.9	Medium Map
+D171.10	Wait and See
+D171.11	Daimyo Info
+D171.12	Castle Info
+D172.t	Before Battle
+D172.4	Field Battle
+D172.5	Intercept
+D172.6	Siege
+D172.7	Attacking Troops
+D172.8	Defending Troops
+D172.9	Siege or Field Battle
+D172.10	Castle Level
+D176.1	Leader
+D176.2	Work Time
+D176.8	Castle Gold
+D176.15	All Officers
+D176.18	Clan
+D176.19	Builders
+D179.3	Paddy
+D179.13	Magistrate
+D179.14	Farming Skill
+D179.15	Commerce Skill
+D179.16	Building Skill
+D179.23	Castle Gold After
+D179.26	Castle Gold Before
+D182.0	It takes eighty-eight chores to grow tasty rice, it does.
+D183.0	Choose the data.
+D190.0	Show officer information (&B)
+D190.1	Rider background
+D190.2	Formation background
+D190.3	Good background
+D190.4	Poor background
+D190.5	Policy background
+D190.6	Joining officer background
+D190.9	Officer picture
+D191.0	Close the corps information
+D191.5	Rice
+D191.6	Units
+D191.14	Face
+D193.0	Set the formation's type and facing
+D193.1	Cancel the formation change
+D193.2	Change the formation type
+D193.6	Command range picture
+D193.21	Turn anticlockwise
+D193.22	Turn clockwise
+D204.0	Go ahead
+D204.1	Cancel
+D204.2	Choose the officer
+D204.3	Choose the other party
+D204.6	Show details
+D206.3	Province Info
+D206.8	Own Officers
+D206.9	Officers In
+D206.10	Officers Out
+D206.11	Officers Not Acted
+D206.12	Gold (now)
+D206.13	Gold (next month)
+D206.14	Gold (income)
+D206.15	Gold (expense)
+D206.16	Rice (now)
+D206.17	Rice (next month)
+D206.18	Rice (income)
+D206.19	Rice (expense)
+D206.20	Horses (now)
+D206.21	Horses (next month)
+D206.22	Horses (income)
+D206.23	Guns (now)
+D206.24	Guns (next month)
+D206.25	Guns (income)
+D206.26	Troops (now)
+D206.27	Troops (next month)
+D206.28	Troops (income)
+D206.31	Status 1
+D206.32	Status 2
+D206.33	Status 3
+D206.36	Edit
+D207.1	Clan Flag
+D207.4	Move Screen
+D207.5	Lord's Face
+D207.6	Castle Lord
+D207.19	Castle Status 1
+D207.20	Castle Status 2
+D207.21	Castle Status 3
+D207.22	Castle Status 4
+D207.43	Help
+D209.t	Choose Battle Map
+D211.4	Rice Supply
+D211.5	Horse Supply
+D211.6	Gun Supply
+D211.7	Rice Growth
+D211.8	Horse Growth
+D211.9	Gun Growth
+D211.14	Speciality Info
+D211.15	Heavy Snow Rate
+D211.16	Status 1
+D211.17	Status 2
+D213.8	Effect
+D213.9	Owner
+D214.5	Show the officer list
+D223.t	Tiles to DIB
+D223.9	Choose Source File
+D224.1	Description
+D226.7	Turn Map Right
+D226.8	Turn Map Left
+D226.9	Unit Info
+D227.3	Magistrate
+D227.4	Builders
+D232.4	Set the amount to present
+D245.t	Move to Coordinates (debug)
+D245.6	&X
+D245.7	&Y
+D245.8	Enter the coordinates to move to.
+D248.0	Change the daimyo data
+D249.t	Set / clear customise flags (debug)
+D255.0	Cancel the command
+D256.4	Max Troops
+D256.39	Type Level
+D256.45	Castle Troops
+D256.49	Total Troops
+D256.50	Total Cannon
+D256.51	Total Ironclads
+D261.2	Animation Area
+D281.t	Kinship Check
+D281.5	Chosen Officer
+D283.t	Search
+D283.1	Exact Match
+D283.2	Contains
+D283.6	Keep the last results
+D286.0	Change the biography
+D288.0	Back to the choice of period
+D288.1	Start after freely changing officers' places and castles' rulers
+D288.2	Start with the chosen officer as heir
+D288.3	Start with a rebellion by the chosen officer
+D289.0	Play the changed scenario
+D289.5	Make the chosen castle an independent power
+D289.6	Unify the province of the chosen castle
+D289.7	Make an officer of the chosen castle daimyo
+D289.8	Place new officers in the chosen castle
+D289.9	Change the daimyo who rules the chosen castle
+D289.10	Move the chosen officers
+D289.11	Show in castle mode
+D289.12	Show in crest mode
+D292.0	Add or change a new treasure
+D292.1	Cancel adding or changing
+D292.4	Choose the officer who owns it
+D292.5	Clear the owner
+D292.7	Change the treasure's picture
+D293.8	Previous Page
+D293.9	Next Page
+D294.0	Save the changes
+D294.3	Add or change new officers
+D294.5	Add a new entry
+D294.6	Change an entry
+D294.7	Delete an entry
+D296.0	Close the window
+D296.5	Write your chronicle to a text file
+D298.0	Start the short game
+D298.4	Cancel the short game
+D30721.0	&New 
+S128	Nobunaga no Yabou: Reppuuden with Power-Up Kit\n\n\n\n\n\n
+S32800	Form a corps and march out\nCorps
+S32810	Manage domestic affairs\nDomestic
+S32811	Develop the castle's land\nDevelop
+S32812	Carry out building works in the province\nBuild
+S32830	Carry out ploys\nPloys
+S32833	Lower an officer's sense of duty with rumours\nRumours
+S32840	Send a diplomatic envoy\nDiplomacy
+S32841	Form an alliance\nAlliance
+S32842	Arrange a marriage (you can borrow Prestige)\nMarriage
+S32843	Absorb an independent power\nAbsorb
+S32844	Make another daimyo surrender with all castles\nDemand
+S32845	Send tribute to raise friendship\nTribute
+S32846	Break a pact\nBreak Pact
+S32847	Ask for aid\nAid
+S32850	Send an envoy to the court\nCourt
+S32851	Receive a court title\nCourt Title
+S32852	Raise your Prestige for a time\nImp. Permit
+S32853	Lower another clan's Prestige for a time with a punitive order\nPunish
+S32854	Lower a clan's Prestige by making it an enemy of the court\nEnemy of Court
+S32855	Have an enemy of the court pardoned\nPardon
+S32857	Make a present to raise the court's friendship\nPresent
+S32858	Lower another clan's friendship with the court by slander\nSlander
+S32861	Recruit officers\nRecruit
+S32862	Buy and sell\nTrade
+S32863	Move officers\nMove
+S32865	Delegate the castle\nDelegate
+S32870	Use daimyo commands\nDaimyo
+S32901	Load a saved game\nLoad
+S32902	Save the game\nSave
+S32903	Change the settings\nChange the settings
+S32904	Return to the title setup\nTitle Setup
+S32905	End your commands and wait and see\nWait and See
+S32921	Show daimyo information\nDaimyo Info
+S32922	Show castle information\nCastle Info
+S32923	Show officer information\nOfficer Info
+S32924	Show princess information\nPrincess Info
+S32925	Show treasure information\nTreasure Info
+S32926	Show shogunate post information\nShogunate Post Info
+S32927	Show province information\nProvince Info
+S32928	Show unit information\nUnit Info
+S32929	Show court title information\nCourt Title Info
+S32941	Show the domain\nDomain
+S32943	Show the borders\nBorders
+S32944	Show the officers who can still act\nOfficers Not Acted
+S32945	Centre the view on your home castle\nHome Castle
+S32946	Show the small map\nSmall Map
+S32958	Show the chronicle\nChronicle
+S32960	Show the goals window\nGoals
+S32994	Set / clear customise flags (debug)
+S33021	Unit Info\nTurn the unit information on or off
+S33022	Corps Info\nTurn the corps information on or off
+S33030	Delegate\nDelegate the corps whose turn it is
+S33031	End Delegation\nTake back command
+S33041	End Turn\nEnd your turn
+S33051	Turn Right\nTurn the map clockwise
+S33052	Turn Left\nTurn the map anticlockwise
+S33053	Reset\nReset
+S33054	Small Map\nTurn the small map on or off
+S33903	Unit List\nShow the unit list
+S57344	Nobunaga no Yabou: Reppuuden with Power-Up Kit
+S57345	For Help, press [F1].
+S57346	Choose a help topic.
+S57600	Create a new file\nNew File
+S57601	Open an existing file\nOpen
+S57602	Close the active file\nClose
+S57603	Save the active file\nSave
+S57604	Save the active file with a new name\nSave As
+S57616	Open this file
+S57632	Erase the selection\nErase
+S57633	Erase everything\nErase All
+S57634	Copy the selection to the Clipboard\nCopy
+S57635	Cut the selection to the Clipboard\nCut
+S57636	Find the specified text\nFind
+S57637	Insert the Clipboard contents\nPaste
+S57640	Repeat the last action\nRepeat
+S57641	Replace specific text with different text\nReplace
+S57642	Select the entire file\nSelect All
+S57643	Undo the last action\nUndo
+S57644	Redo the last action\nRedo
+S57653	Split the active window\nSplit
+S57664	Show program information, version and copyright\nShow version information
+S57665	Quit the program\nQuit the game
+S57666	List help topics\nHelp Index
+S57667	Search for a topic\nSearch for a help topic
+S57668	Show how to use help\nHelp
+S57669	Show help for clicked buttons, menus and windows\nHelp
+S57670	Show help for the current task or command\nHelp
+S57680	Switch to the next window\nNext Page
+S57681	Switch to the previous window\nPrevious Page
+S59140	OVR
+S59141	REC
+S59392	Show or hide the toolbar\nToggle ToolBar
+S59393	Show or hide the status bar\nToggle StatusBar
+S61184	Change the window size
+S61185	Change the window position
+S61186	Reduce the window to an icon
+S61187	Enlarge the window to full size
+S61188	Switch to the next window
+S61189	Switch to the previous window
+S61190	Close the active window and offer to save the files
+S61202	Restore the window to normal size
+S61203	Switch between applications
+S61440	Open
+S61441	Save As
+S61442	All Files (*.*)
+S61443	Untitled
+S61446	Untitled file
+S61457	&Hide
+S61472	There is no error message.
+S61473	An unsupported operation was attempted.
+S61474	A required resource was unavailable.
+S61475	Out of memory.
+S61476	An unknown error has occurred.
+S61696	Invalid file name.
+S61697	Failed to open the document.
+S61698	Failed to save the document.
+S61699	Save changes to %1?
+S61700	Failed to create an empty document.
+S61701	The file is too large to open.
+S61702	Could not start printing.
+S61703	Failed to start help.
+S61704	Internal application error.
+S61705	Command failed.
+S61706	Not enough memory for this operation.
+S61707	The registry entries and any INI file have been removed.
+S61708	Not all of the registry entries (or the INI file) were removed.
+S61709	This program needs the file %s, which was not found on this system.
+S61710	This program is linked to the missing export %s in the file %s. This machine may have an incompatible version of %s.
+S61712	Please enter an integer.
+S61713	Please enter a number.
+S61714	Please enter an integer between %1 and %2.
+S61715	Please enter a number between %1 and %2.
+S61716	Please enter no more than %1 characters.
+S61717	Please select a button.
+S61718	Please enter an integer between 0 and 255.
+S61719	Please enter a positive integer.
+S61720	Please enter a date and/or time.
+S61721	Please enter a currency.
+S61728	Unexpected file format.
+S61729	%1\nCannot find this file.\nPlease check that the path and file name are correct.
+S61730	The destination disk drive is full.
+S61731	Cannot read from %1: it is opened by another program.
+S61732	Cannot write to %1: it is opened by another program.
+S61733	An unexpected error occurred while reading %1.
+S61734	An unexpected error occurred while writing %1.
+S61836	Cannot read a write-only property.
+S61837	Cannot write a read-only property.
+S61840	Cannot load mail system support.
+S61841	The mail system DLL is invalid.
+S61842	Failed to send mail.
+S61856	No error occurred.
+S61857	An unexpected error occurred while accessing %1.
+S61858	%1 was not found.
+S61859	%1 contains an invalid path.
+S61860	Cannot open %1: too many open files.
+S61861	Access to %1 was denied.
+S61862	An invalid file handle was associated with %1.
+S61864	Cannot create %1: the directory is full.
+S61865	Seek failed on %1.
+S61866	A hardware I/O error was reported while accessing %1.
+S61867	A sharing violation occurred while accessing %1.
+S61868	A locking violation occurred while accessing %1.
+S61869	The disk was full while accessing %1.
+S61870	Tried to access %1 past its end.
+S61874	Tried to write while reading %1.
+S61876	Tried to read while writing %1.
+S61877	%1 has a bad format.
+S61878	%1 contained an unexpected object.
+S61879	%1 contains an incorrect schema.
+S61888	pixels

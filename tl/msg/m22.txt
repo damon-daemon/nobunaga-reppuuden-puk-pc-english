@@ -1,0 +1,1269 @@
+@22000
+Month {v66}, {v65}. {v0132}, head of the {v0136} clan, gathered the vassals at {v0138}.
+
+@22001
+To end these endless wars, I mean to unify {v6f} within {v65} years from now. Will you follow me, {C183}?
+
+@22001.1
+Within {v65} years I shall unify {v6f}. Follow me, {C183}!
+
+@22001.2
+To claim mastery over {v6f}, I intend to unify it within {v65} years. Rise up, {C183}!
+
+@22002
+As you command!
+
+@22003
+And so the {v0136} clan set itself the goal of unifying {v6f} by month {v66} of {v65}.
+
+@22004
+My goal is to rule the realm. To that end, I shall unify {v6f} in {v65} years at the least.
+
+@22005
+And so the {v0136} clan set itself the goal of unifying {v6f} by month {v66} of {v65}.
+
+@22006
+Month {v66}, {v65}. {v0132}, head of the {v0136} clan, gathered the vassals at {v0138}.
+
+@22007
+What must the {v0136} clan do first to win mastery of the realm?
+
+@22008
+If I may humbly say so, the key is first to unify {v6f} and secure our footing.
+
+@22009
+Unify {v6f}... Yes, that is surely where we must begin.
+
+@22010
+Indeed. The people too must long to see this land united and the strife ended as soon as possible.
+
+@22011
+What you say is quite right.
+
+@22012
+I shall unify {v6f} within these {v65} years. I am counting on you all.
+
+@22012.1
+I shall unify {v6f} within these {v65} years. I count on you all.
+
+@22013
+As you command!
+
+@22014
+And so the {v0136} clan set itself the goal of unifying {v6f} by month {v66} of {v65}.
+
+@22015
+My goal is to rule the realm. To that end, I shall unify {v6f} in {v65} years at the least.
+
+@22016
+And so the {v0136} clan set itself the goal of unifying {v6f} by month {v66} of {v65}.
+
+@22017
+Month {v66}, {v65}. {v0132}, head of the {v0136} clan, gathered the vassals at {v0138}.
+
+@22018
+Everyone, listen well. As my first step to winning the realm, I mean to unify {v6f}.
+
+@22018.1
+Listen well, all of you. As a first step towards ruling the realm, I shall unify {v6f}.
+
+@22019
+If I may humbly say so, ours is a small domain. Perhaps we should avoid war and watch the other clans for now.
+
+@22020
+...True, the {v0136} clan has long been content to be a small domain.
+
+@22021
+But that ends today. I will make this clan a power renowned throughout the realm.
+
+@22021.1
+But that ends today. I shall make this clan a power renowned throughout the realm!
+
+@22022
+If {C14} shows such spirit, we cannot afford to lag behind.
+
+@22023
+We, your vassals, swear to spare no effort in aiding {C14} on the road to mastery.
+
+@22024
+Good. Everyone, I am counting on you.
+
+@22024.1
+Good. Men, I am counting on you.
+
+@22025
+And so the {v0136} clan set itself the goal of unifying {v6f} by month {v66} of {v65}.
+
+@22026
+My goal is to rule the realm. To that end, I shall unify {v6f} in {v65} years at the least.
+
+@22027
+And so the {v0136} clan set itself the goal of unifying {v6f} by month {v66} of {v65}.
+
+@22028
+Month {v66}, {v65}. {v0132}, head of the {v0136} clan, gathered the vassals at {v0138}.
+
+@22029
+To win mastery of the realm, we must take many castles and expand our lands.
+
+@22030
+Above all, I have long yearned to take {v0b32}.
+
+@22031
+{v0b32}, my lord!?
+
+@22032
+{v0b32} is famed throughout the realm. I want it for my own seat, whatever it takes.
+
+@22033
+If I may humbly say so, {v0b32} is among the strongest fortresses. Taking it will be extremely difficult.
+
+@22034
+True... and yet, by taking an impregnable castle, our clan's martial fame will ring throughout the realm.
+
+@22035
+I see. Yet as I said, {v0b32} is exceedingly strong.
+
+@22036
+A direct assault would cost us dearly.
+
+@22037
+Then a siege demands careful preparation. Do not neglect it.
+
+@22038
+Yes, my lord. We shall neglect nothing.
+
+@22039
+And so the {v0136} clan set itself the goal of taking {v0b32} by month {v66} of {v65}.
+
+@22040
+To win mastery of the realm, we must take many castles and expand our lands. We begin with {v0b32}.
+
+@22041
+And so the {v0136} clan set itself the goal of taking {v0b32} by month {v66} of {v65}.
+
+@22042
+Month {v66}, {v65}. {v0132}, head of the {v0136} clan, gathered the vassals at {v0138}.
+
+@22043
+Everyone, it goes without saying that my dearest wish is to unify the realm.
+
+@22043.1
+Men, it goes without saying that my dearest wish is to unify the realm.
+
+@22044
+But before that, there is something we must achieve at all costs. Do you know what it is?
+
+@22044.1
+But before that, there is something we must achieve at all costs. Do you know what it is?
+
+@22045
+To defeat our sworn enemy, the {v0336} clan?
+
+@22046
+Exactly. The {v0336} are a thorn in our side.
+
+@22047
+Indeed, our relations with the {v0336} could not be worse. Best to destroy them quickly.
+
+@22048
+I am resolved to settle our feud with the {v0336} once and for all. Please lend me your strength.
+
+@22048.1
+Yes, I mean to settle our feud with the {v0336} once and for all. Lend me your strength!
+
+@22049
+As you command!
+
+@22050
+And so the {v0136} clan set itself the goal of destroying the {v0236} clan by month {v66} of {v65}.
+
+@22051
+My dearest wish is to unify the realm. To that end, I must first destroy my sworn enemy, {v0232}.
+
+@22052
+And so the {v0136} clan set itself the goal of destroying the {v0236} clan by month {v66} of {v65}.
+
+@22053
+Month {v66}, {v65}. An envoy from the shogunate visited {v0132}, head of the {v0136} clan.
+
+@22054
+{C14}, I hear an envoy has come from the shogunate. What did he say?
+
+@22055
+It seems the Shogun wishes us to march on Kyoto.
+
+@22056
+What!? March on Kyoto? And what will you do?
+
+@22057
+It is an order from the shogunate. Naturally, I shall send our army up to Kyoto.
+
+@22058
+On the road to Kyoto, we may face all manner of hardships.
+
+@22059
+But if our army marches on Kyoto, the name of our house will ring out across the realm. It is worth braving any hardship.
+
+@22059.1
+But if our army marches on Kyoto, the name of our house will ring out across the realm. It is worth braving any hardship.
+
+@22060
+Quite so. Then let us do all in our power to see the march on Kyoto through.
+
+@22061
+Good. Everyone, I am counting on you.
+
+@22061.1
+Good. Men, I am counting on you.
+
+@22062
+And so the {v0136} clan set itself the goal of marching on Kyoto by month {v66} of {v65}.
+
+@22063
+Month {v66}, {v65}. An envoy from the shogunate visited {v0132}, head of the {v0136} clan.
+
+@22064
+You are Lord {v0232}, I take it. I have come from Kyoto as an envoy of the shogunate.
+
+@22065
+Ah, I am honoured that you have come so far. And what is your errand?
+
+@22066
+Well... The Shogun, Lord {v0332}, thinks highly of your loyalty to the shogunate.
+
+@22067
+And with that in mind, he has an order for you... He wishes you to march on Kyoto.
+
+@22068
+What...!? March on Kyoto?
+
+@22069
+Indeed. Advance your army to {v0b32} and lend your strength to Lord {v0334}.
+
+@22070
+That is a weighty charge.
+
+@22071
+Yet for a vassal of the shogunate, there could be no greater honour. You will do it, will you not?
+
+@22072
+Yes, sir! Unworthy as I, {v0132}, may be, I humbly accept the charge to march on Kyoto.
+
+@22073
+Good. The shogunate means to reward your loyalty richly. We count on you.
+
+@22074
+Yes, sir!
+
+@22075
+And so the {v0136} clan set itself the goal of marching on Kyoto by month {v66} of {v65}.
+
+@22076
+Month {v66}, {v65}. An envoy from the shogunate visited {v0132}, head of the {v0136} clan.
+
+@22077
+{C14}, an envoy from the shogunate has arrived.
+
+@22078
+So I have heard. Show him in.
+
+@22079
+You are Lord {v0132}, I take it. I have come from Kyoto as an envoy of the shogunate.
+
+@22080
+Ah, I am honoured that you have come so far. And what is your errand?
+
+@22081
+Well... The Shogun, Lord {v0332}, thinks highly of your loyalty to the shogunate.
+
+@22082
+And with that in mind, he has an order for you... He wishes you to march on Kyoto.
+
+@22083
+What...!? March on Kyoto?
+
+@22084
+Indeed. Go up to Kyoto and wipe out the bandits who infest the Kinai.
+
+@22085
+That is a weighty charge.
+
+@22086
+Yet for a vassal of the shogunate, there could be no greater honour. You will do it, will you not?
+
+@22087
+Yes, sir. Unworthy as I, {v0132}, may be, I humbly accept the charge to march on Kyoto.
+
+@22088
+Good. The shogunate means to reward your loyalty richly. We count on you.
+
+@22089
+Yes, sir!
+
+@22090
+And so the {v0136} set the goal of marching on Kyoto by month {v66} of {v65}, defeating the daimyo of the Kinai and supporting the Shogun's house.
+
+@22091
+Month {v66}, {v65}. An envoy from the shogunate visited {v0132}, head of the {v0136} clan.
+
+@22092
+You are Lord {v0232}, I take it. I have come from Kyoto as an envoy of the shogunate.
+
+@22093
+Ah, I am honoured that you have come so far. And what is your errand?
+
+@22094
+Well... The Shogun, Lord {v0332}, thinks highly of your loyalty to the shogunate.
+
+@22095
+And with that in mind, he has an order for you... He wishes you to march on Kyoto.
+
+@22096
+What...!? March on Kyoto?
+
+@22097
+Indeed. Go up to Kyoto and wipe out the bandits who infest the Kinai.
+
+@22098
+That is a weighty charge.
+
+@22099
+Yet for a vassal of the shogunate, there could be no greater honour. You will do it, will you not?
+
+@22100
+Yes, sir! Unworthy as I, {v0132}, may be, I humbly accept the charge to march on Kyoto.
+
+@22101
+Good. The shogunate means to reward your loyalty richly. We count on you.
+
+@22102
+Yes, sir!
+
+@22103
+And so the {v0136} set the goal of marching on Kyoto by month {v66} of {v65}, defeating the daimyo of the Kinai and supporting the Shogun's house.
+
+@22104
+Month {v66}, {v65}. {v0132}, head of the {v0136} clan, gathered the vassals at {v0138}.
+
+@22105
+For our clan to win mastery of the realm, the devotion of you, my vassals, is absolutely essential.
+
+@22106
+If {C14} commands it, we vassals will obey in all things.
+
+@22107
+Then hear my command. At last I intend to advance on Kyoto. You must all prepare for it.
+
+@22107.1
+Good, then I command it. At last I mean to advance on Kyoto. Make ready, all of you.
+
+@22108
+Oh! At last you will march on Kyoto!
+
+@22109
+Without going up to Kyoto, one cannot win the realm. Before long our army will sweep through the capital.
+
+@22109.1
+Without going up to Kyoto, one cannot win the realm. Before long our army will sweep through the capital.
+
+@22110
+And what of the shogunate?
+
+@22111
+The shogunate is now a mere name. We need only make it submit to our clan.
+
+@22112
+Then, once the Imperial Court grants me high rank, the whole realm will be mine.
+
+@22113
+To take part in so great an enterprise would be the greatest joy for us, your vassals.
+
+@22114
+This march on Kyoto must succeed at all costs. Everyone, I am counting on you.
+
+@22114.1
+Yes, this march on Kyoto must succeed at all costs. Men, I am counting on you.
+
+@22115
+Yes, sir!
+
+@22116
+And so the {v0136} clan set itself the goal of marching on Kyoto and destroying the shogunate by month {v66} of {v65}.
+
+@22117
+Without going up to Kyoto, one cannot win the realm. Before long our army will sweep through the capital, you will see.
+
+@22117.1
+Without taking Kyoto, one cannot win the realm. Before long my army will sweep through the capital, mark my words!
+
+@22118
+The shogunate is now a mere name. We need only make it submit to our clan.
+
+@22119
+Then, once the Imperial Court grants me high rank, the whole realm will be mine.
+
+@22120
+And so the {v0136} clan set itself the goal of marching on Kyoto and destroying the shogunate by month {v66} of {v65}.
+
+@22121
+Month {v66}, {v65}. {v0132}, head of the {v0136} clan, gathered the vassals at {v0138}.
+
+@22122
+Everyone, please listen well. I have resolved to go up to Kyoto.
+
+@22122.1
+Listen well, all of you. I have resolved to go up to Kyoto.
+
+@22123
+Hmm? I have not heard of any summons from Kyoto.
+
+@22124
+Of course not. I have decided of my own will to advance on Kyoto.
+
+@22125
+What! You would send the army to Kyoto without an imperial decree?
+
+@22126
+Yes. I will go up to Kyoto and give orders to the whole realm.
+
+@22126.1
+That I will. I will go up to Kyoto and lay down the law for the whole realm!
+
+@22127
+{C14}! Please reconsider. That is far too reckless.
+
+@22128
+Be silent. I have decided. I will go up to Kyoto, overthrow the shogunate and receive rank from the Imperial Court.
+
+@22128.1
+Silence! I have decided. I will go up to Kyoto, overthrow the shogunate and receive rank from the Imperial Court.
+
+@22129
+And I will show those who scorned us as a petty daimyo! {C184}
+
+@22130
+Alas, this will be the end of the {v0236}.
+
+@22131
+And so the {v0136} clan set itself the goal of marching on Kyoto and destroying the shogunate by month {v66} of {v65}.
+
+@22132
+Month {v66}, {v65}. An envoy from the shogunate visited {v0132}, head of the {v0136} clan.
+
+@22133
+Lord {v0132}, an envoy from the shogunate has arrived.
+
+@22134
+So I have heard. Show him in.
+
+@22135
+You are Lord {v0132}, I take it. I have come from Kyoto as an envoy of the shogunate.
+
+@22136
+Ah, I am honoured that you have come so far. And what is your errand?
+
+@22137
+Hmm. What I am about to tell you must stay strictly secret. The truth is...
+
+@22138
+You must know that the {v0336} clan has grown mighty of late.
+
+@22139
+Yes, indeed.
+
+@22140
+Their head, {v0332}, has grown utterly arrogant. His contempt for the shogunate is beyond bearing...
+
+@22141
+What is more, he seems to be plotting to take the shogunate's place himself.
+
+@22142
+What...
+
+@22143
+The Shogun, Lord {v0132}, is deeply troubled by this.
+
+@22144
+I see... So you wish me, {v0132}, to raise troops to overthrow the {v0336} clan... Is that it?
+
+@22145
+You are quick. Exactly so. And we want you to set His Highness's mind at rest as soon as possible.
+
+@22146
+Understood. Give me {v65} years and I will destroy {v0332}.
+
+@22147
+Oh! How very reassuring.
+
+@22148
+And so the {v0136} clan set itself the goal of destroying the {v0236} clan by month {v66} of {v65}.
+
+@22149
+Month {v66}, {v65}. An envoy from the shogunate visited {v0132}, head of the {v0136} clan.
+
+@22150
+You are Lord {v0132}, I take it. I have come from Kyoto as an envoy of the shogunate.
+
+@22151
+Ah, I am honoured that you have come so far. And what is your errand?
+
+@22152
+Hmm. What I am about to tell you must stay strictly secret. The truth is...
+
+@22153
+You must know that the {v0336} clan has grown mighty of late.
+
+@22154
+Yes, indeed.
+
+@22155
+Their head, {v0332}, has grown utterly arrogant. His contempt for the shogunate is beyond bearing...
+
+@22156
+What is more, he seems to be plotting to take the shogunate's place himself.
+
+@22157
+What...
+
+@22158
+The Shogun, Lord {v0132}, is deeply troubled by this.
+
+@22159
+I see... So you wish me, {v0132}, to raise troops to overthrow the {v0336} clan... Is that it?
+
+@22160
+You are quick. Exactly so. And we want you to set His Highness's mind at rest as soon as possible.
+
+@22161
+Understood. Give me {v65} years and I will destroy {v0332}.
+
+@22162
+Oh! How very reassuring.
+
+@22163
+And so the {v0136} clan set itself the goal of destroying the {v0236} clan by month {v66} of {v65}.
+
+@22164
+Month {v66}, {v65}. Fearing the rise of the {v0236}, the Shogun {v0132} sent secret letters to the daimyo.
+
+@22165
+They called for a campaign against the {v0136} clan.
+
+@22166
+The daimyo around the {v0136} answered the call, and so a coalition against the {v0136} was formed.
+
+@22167
+{C13}, what news from our spies?
+
+@22168
+My lord, through the shogunate's schemes, all the neighbouring daimyo seem to have turned against us.
+
+@22169
+{C191}... To think the shogunate hates us so.
+
+@22170
+{C14}, we are surrounded by enemies. What will you do?
+
+@22171
+It has come to this, and it cannot be helped. We will drive off our neighbours and destroy the shogunate.
+
+@22171.1
+It has come to this, so be it. We will drive off our neighbours and destroy the shogunate.
+
+@22172
+Destroy the shogunate, my lord?
+
+@22173
+In an age of war, it is eat or be eaten... Better to strike out than sit and wait for death.
+
+@22174
+Yes, my lord! Then we vassals will face this ordeal as one.
+
+@22175
+Good. Everyone, I am counting on you.
+
+@22175.1
+Good. Men, I am counting on you.
+
+@22176
+And so the {v0136} clan set itself the goal of destroying the shogunate by month {v66} of {v65}.
+
+@22177
+Month {v66}, {v65}. Fearing the rise of the {v0236}, the Shogun {v0132} sent secret letters to the daimyo.
+
+@22178
+They called for a campaign against the {v0136} clan.
+
+@22179
+The daimyo around the {v0136} answered the call, and so a coalition against the {v0136} was formed.
+
+@22180
+{C191}... To think the shogunate hates us so.
+
+@22181
+It has come to this, and it cannot be helped. We will drive off our neighbours and destroy the shogunate.
+
+@22181.1
+It has come to this, so be it. We will drive off our neighbours and destroy the shogunate.
+
+@22182
+And so the {v0136} clan set itself the goal of destroying the shogunate by month {v66} of {v65}.
+
+@22183
+Month {v66}, {v65}. {v0132}, head of the {v0136} clan, gathered the vassals at {v0138}.
+
+@22184
+In this age of war, we too would like to seize the initiative and attack other powers, but...
+
+@22185
+Strike first and win, as the art of war has it. {C14}, let us prepare for battle at once.
+
+@22186
+But... our clan lacks skilled warriors... I feel rather uneasy.
+
+@22186.1
+Yes, but... our clan lacks skilled warriors... It makes me uneasy.
+
+@22187
+I humbly beg your pardon.
+
+@22188
+We still lack brave generals in our ranks.
+
+@22188.1
+We still lack brave generals in our ranks!
+
+@22189
+Then let us first bring skilled warriors into our clan and prepare for the battles to come.
+
+@22190
+Yes. Our clan's prosperity rests on able vassals. I am counting on you.
+
+@22190.1
+Good. Our clan's prosperity rests on able vassals. I count on you.
+
+@22191
+Yes, sir!
+
+@22192
+And so the {v0136} clan set itself the goal of recruiting officers of fine War and Command by month {v66} of {v65}.
+
+@22193
+In this age of war, I too would like to seize the initiative and attack other powers, but...
+
+@22194
+But... our clan lacks skilled warriors... I feel uneasy...
+
+@22194.1
+But... our clan lacks skilled warriors... It makes me uneasy.
+
+@22195
+Then let us first bring skilled warriors into our clan and prepare for the battles to come.
+
+@22196
+And so the {v0136} clan set itself the goal of recruiting officers of fine War and Command by month {v66} of {v65}.
+
+@22197
+Month {v66}, {v65}. {v0132}, head of the {v0136} clan, gathered the vassals at {v0138}.
+
+@22198
+Age of chaos or not, I think one cannot win the realm by doing nothing but wage war. What do you all think?
+
+@22199
+Just as you say, my lord. I believe the key is first to build up the land and govern well.
+
+@22200
+No one has ever won the realm through tyranny, after all.
+
+@22201
+But our clan still seems to lack people skilled in government.
+
+@22202
+Then let us search far and wide for such people.
+
+@22203
+Yes, by all means bring in wise and able men. Go and find people who can be the bedrock of our clan.
+
+@22204
+Yes, sir!
+
+@22205
+And so the {v0136} clan set itself the goal of recruiting officers of fine Politics by month {v66} of {v65}.
+
+@22206
+Age of chaos or not, one cannot win the realm by doing nothing but wage war...
+
+@22207
+But our clan lacks people skilled in government. Then I shall search far and wide for such people.
+
+@22208
+And so the {v0136} clan set itself the goal of recruiting officers of fine Politics by month {v66} of {v65}.
+
+@22209
+Month {v66}, {v65}. {v0132}, head of the {v0136} clan, gathered the vassals at {v0138}.
+
+@22210
+You have all served the {v0136} clan well.
+
+@22211
+But for the {v0136} clan to win mastery of the realm, we still lack able people.
+
+@22212
+True... The more talent, the better, no doubt.
+
+@22213
+And so I wish to promote anyone, famed or unknown, who is worthy to support the {v0136} clan.
+
+@22214
+What kind of people does {C14} desire?
+
+@22215
+In a world of feints and ruses, men versed in intrigue and stratagem would serve best.
+
+@22215.1
+In a world of feints and ruses, men versed in intrigue and stratagem will serve best.
+
+@22216
+Then we shall see to it that men of keen intellect are taken into service.
+
+@22217
+Please see to it. I am counting on you.
+
+@22217.1
+Good. I count on you.
+
+@22218
+And so the {v0136} clan set itself the goal of recruiting officers of fine Intellect by month {v66} of {v65}.
+
+@22219
+At this rate the realm is far off... I need someone who can show me the path to take...
+
+@22220
+And so the {v0136} clan set itself the goal of recruiting officers of fine Intellect by month {v66} of {v65}.
+
+@22221
+Month {v66}, {v65}. {v0132}, head of the {v0136} clan, gathered the vassals at {v0138}.
+
+@22222
+{C14}, all your vassals are assembled. Has some grave matter arisen?
+
+@22223
+No... The truth is, I have been pondering a step on the road to unifying the realm.
+
+@22224
+I wanted to hear all your opinions on it.
+
+@22224.1
+I wanted to hear what you all think of it.
+
+@22225
+And what might that be?
+
+@22226
+To make our clan's name known throughout the land, I intend to hold a tea ceremony.
+
+@22227
+A tea ceremony...?
+
+@22228
+Yes, a tea ceremony. Force of arms is not the only path to mastery.
+
+@22229
+I see... In an age when the realm is in turmoil and hearts grow coarse, a tea ceremony has its meaning.
+
+@22230
+A splendid idea. None of us has any objection.
+
+@22231
+Then let us welcome tea masters far and wide, seek out the finest tea utensils, and hold the greatest tea ceremony of our age!
+
+@22232
+Yes, sir!
+
+@22233
+And so the {v0136} clan set itself the goal of holding a tea ceremony by month {v66} of {v65}.
+
+@22234
+True, this is an age of chaos. But force of arms is not the only path to mastery.
+
+@22235
+In an age when the realm is in turmoil and hearts grow coarse, a tea ceremony has its meaning.
+
+@22236
+And so the {v0136} clan set itself the goal of holding a tea ceremony by month {v66} of {v65}.
+
+@22237
+Month {v66}, {v65}. {v0132}, head of the {v0136} clan, gathered the vassals at {v0138}.
+
+@22238
+To win mastery of the realm, we must make our clan's glory known far and wide.
+
+@22239
+Has anyone a good idea for that?
+
+@22240
+{C14}, if I may humbly say so, I have an idea.
+
+@22241
+{C13}, is it... Do not hold back. Speak.
+
+@22241.1
+{C13}, is it... Go on, speak.
+
+@22242
+Why not hold a tournament at your castle, my lord?
+
+@22243
+A tournament...?
+
+@22244
+Gather the swordsmen of the land and have them match their skills... Our clan's martial fame would then ring throughout the realm.
+
+@22245
+I see, a fine idea. Well then, {C13}...
+
+@22246
+Yes, my lord.
+
+@22247
+Invite swordsmen to our clan and arrange a tournament as soon as possible.
+
+@22248
+Yes, my lord. Understood.
+
+@22249
+And so the {v0136} clan set itself the goal of holding a tournament by month {v66} of {v65}.
+
+@22250
+To win mastery of the realm, we must make our clan's glory known far and wide. Is there no good way...
+
+@22251
+Gather the swordsmen of the land and have them match their skills... Our martial fame might then ring throughout the realm.
+
+@22252
+And so the {v0136} clan set itself the goal of holding a tournament by month {v66} of {v65}.
+
+@22253
+Month {v66}, {v65}. {v0132}, head of the {v0136} clan, gathered the vassals at {v0138}.
+
+@22254
+What must the {v0136} clan do first to win mastery of the realm?
+
+@22255
+If I may humbly say so, to win the realm, building up the land is essential.
+
+@22256
+Building up the land... True, in a world where the strong eat the weak, we must store up as much strength as any other clan.
+
+@22257
+Yes, my lord. Not only in our domain, but all over {v6f}, there is land lying idle and wasted.
+
+@22258
+I think {C14} should take these lands and develop them to the full.
+
+@22259
+I see. If we develop every last piece of land in {v6f}, our clan's strength will match any power.
+
+@22260
+Then the road to ruling the realm will reveal itself.
+
+@22261
+And so the {v0136} clan set itself the goal of developing all its territory in {v6f} by month {v66} of {v65}.
+
+@22262
+Precisely because the strong eat the weak, we must store up as much strength as any other clan.
+
+@22263
+All over {v6f}, there is land lying idle and wasted.
+
+@22264
+If we develop every last piece of land in {v6f}, our clan's strength will match any power.
+
+@22265
+And so the {v0136} clan set itself the goal of developing all its territory in {v6f} by month {v66} of {v65}.
+
+@22266
+Month {v66}, {v65}. {v0132}, head of the {v0136} clan, gathered the vassals at {v0138}.
+
+@22267
+The realm is in chaos and rival warlords hold the land. In such an age, what must the {v0136} do now?
+
+@22268
+If I may humbly say so, precisely because this is an age of war, the key is to till the fields and secure rice.
+
+@22269
+Securing rice... I see.
+
+@22270
+Yes, my lord. We should store plenty of food against war and famine.
+
+@22271
+What you say is quite right. With ample food, we can deal with anything.
+
+@22272
+Just as you say. Defeating enemies in battle alone will not see us through this warring age.
+
+@22273
+Then let us till the fields of our domain and encourage new cultivation in the lands we gain.
+
+@22274
+Yes, my lord. Then we can build a rich land that knows no hunger.
+
+@22275
+And so the {v0136} clan set itself the goal of raising its rice output by month {v66} of {v65}.
+
+@22276
+Defeating enemies in battle alone will not see us through this warring age. But with ample food, we can deal with anything.
+
+@22277
+And so the {v0136} clan set itself the goal of raising its rice output by month {v66} of {v65}.
+
+@22278
+Month {v66}, {v65}. {v0132}, head of the {v0136} clan, gathered the vassals at {v0138}.
+
+@22279
+For our clan to win mastery of the realm, we must find a way forward at sea as well.
+
+@22280
+For that we must strengthen our navy. I would hear your thoughts.
+
+@22281
+If I may humbly say so...
+
+@22282
+{C13}, is it? Go ahead, speak.
+
+@22283
+With ships that carry cannon and are clad in iron, defeating the enemy navy would be easy, I believe.
+
+@22284
+What! Such ships exist?
+
+@22285
+Yes, my lord. They are called ironclads.
+
+@22286
+Ironclads, you say... I must have these ironclads, whatever it takes... Could our clan build them too?
+
+@22287
+Building ironclads is no easy matter, but if our clan needs them, we shall find a way.
+
+@22288
+Good. I am counting on you.
+
+@22288.1
+Good. I count on you.
+
+@22289
+And so the {v0136} clan set itself the goal of building ironclads by month {v66} of {v65}.
+
+@22290
+For our clan to win mastery of the realm, we must find a way forward at sea as well.
+
+@22291
+For that we must build the iron-clad ships with cannon that rumour speaks of.
+
+@22292
+And so the {v0136} clan set itself the goal of building ironclads by month {v66} of {v65}.
+
+@22293
+Month {v66}, {v65}. {v0132}, head of the {v0136} clan, gathered the vassals at {v0138}.
+
+@22294
+I would like to raise an army so that the {v0136} clan may win mastery of the realm, but...
+
+@22295
+If I may humbly say so, they say haste makes waste.
+
+@22296
+I believe the key is first to build up our forces and gather our strength.
+
+@22297
+You mean I should not be hasty, but build up the land for now?
+
+@22298
+Yes, my lord. I suggest we first build villages below our castles to ensure a steady supply of troops.
+
+@22299
+Then, if we wait a while, our clan's forces will be second to none.
+
+@22300
+And then we can overwhelm them with numbers and win as surely as we should, is that it?
+
+@22301
+Yes, my lord. Just as you say.
+
+@22302
+And so the {v0136} clan set itself the goal of increasing its troops by month {v66} of {v65}.
+
+@22303
+I would like to raise an army to win mastery of the realm, but...
+
+@22304
+Haste makes waste, they say. Perhaps the key is first to build up our forces and gather our strength...
+
+@22305
+And so the {v0136} clan set itself the goal of increasing its troops by month {v66} of {v65}.
+
+@22306
+Month {v66}, {v65}. {v0132}, head of the {v0136} clan, gathered the vassals at {v0138}.
+
+@22307
+This warring age rewards true strength, but one cannot neglect the good name of one's house either.
+
+@22308
+Just as you say, my lord. If our house has a poor name, our vassals' unity will slacken and other clans will scorn us.
+
+@22309
+Yet if our clan's fame resounds through the realm, it will sap the others' will to fight, and we may even make them submit.
+
+@22310
+The art of war speaks of "winning without fighting". If we can cow the enemy into surrender, there is no better plan.
+
+@22310.1
+The art of war speaks of "winning without fighting". If we can cow the enemy into surrender, there is no better plan!
+
+@22311
+Yes, my lord. Then we must raise our clan's name at all costs.
+
+@22312
+Then I too shall strive never to sully our house's name. You must all bear it firmly in mind.
+
+@22312.1
+Then I too shall strive never to sully our house's name. You must all bear it firmly in mind!
+
+@22313
+Yes, my lord!
+
+@22314
+And so the {v0136} clan set itself the goal of raising its Prestige by month {v66} of {v65}.
+
+@22315
+This warring age rewards true strength, but one cannot neglect the good name of one's house either.
+
+@22316
+The art of war speaks of "winning without fighting". If we can cow the enemy into surrender, there is no better plan...
+
+@22316.1
+The art of war speaks of "winning without fighting". If I can cow the enemy into surrender, there is no better plan...
+
+@22317
+Then we must raise our clan's name at all costs.
+
+@22318
+And so the {v0136} clan set itself the goal of raising its Prestige by month {v66} of {v65}.
+
+@22319
+Month {v66}, {v65}. {v0132}, head of the {v0136} clan, gathered the vassals at {v0138}.
+
+@22320
+What must the {v0136} clan do to win mastery of the realm?
+
+@22321
+If I may humbly say so, to win the realm we must first secure our own footing.
+
+@22322
+Our own footing?
+
+@22322.1
+Our footing, you say?
+
+@22323
+{v6f} is, of course, our clan's foothold. Yet other powers still nest here.
+
+@22324
+True, they are an eyesore.
+
+@22324.1
+True, they are an eyesore.
+
+@22325
+First let us drive them out and unify {v6f}. Ruling the realm comes after that.
+
+@22326
+I see. If our footing is swept from under us, the realm is out of the question. Let us first aim to unify {v6f}.
+
+@22326.1
+I see. If our footing is swept away, the realm is out of the question. We shall first aim to unify {v6f}.
+
+@22327
+And so the {v0136} clan set itself the goal of unifying {v6f} by month {v66} of {v65}.
+
+@22328
+To win the realm, we must first secure our own footing. Yet other powers still nest in {v6f}...
+
+@22329
+If our footing is swept from under us, the realm is out of the question. I shall first aim to unify {v6f}.
+
+@22329.1
+If my footing is swept away, the realm is out of the question. I shall first aim to unify {v6f}...
+
+@22330
+And so the {v0136} clan set itself the goal of unifying {v6f} by month {v66} of {v65}.
+
+@22331
+Month {v66}, {v65}. {v0132}, head of the {v0136} clan, gathered the vassals at {v0138}.
+
+@22332
+For the {v0136} clan to win mastery of the realm, the {v0333} power stands in our way.
+
+@22333
+The Ikko followers show every sign of defying us.
+
+@22334
+We cannot leave them be, but {v0332} is a formidable foe...
+
+@22334.1
+We cannot leave them be, but {v0333} is a formidable foe...
+
+@22335
+{C14}, news by fast horse!
+
+@22336
+What is it? Read it out.
+
+@22337
+Yes, my lord. Well... {v0333} has sent a call to arms to the Ikko followers everywhere, ordering them to crush our clan.
+
+@22338
+What!! Is that true?
+
+@22339
+At once!
+
+@22340
+Curse you, {v0333}! Striking first, the insolent wretch!
+
+@22341
+{C14}, what will you do?
+
+@22342
+Sparks that fall upon us must be brushed away.
+
+@22342.1
+Sparks that fall upon us must be brushed away!
+
+@22343
+{C13}, tell everyone. The {v0333} are our mortal enemies, and we will crush them utterly.
+
+@22344
+At once!
+
+@22345
+And so the {v0136} clan set itself the goal of destroying the {v0236} by month {v66} of {v65}.
+
+@22346
+For me to win mastery of the realm, the {v0233} power is truly in the way...
+
+@22347
+The Ikko followers show every sign of defying me.
+
+@22348
+I cannot leave them be, but {v0233} is a formidable foe...
+
+@22348.1
+I cannot leave them be, but {v0233} is a formidable foe...
+
+@22349
+But if {v0233} is sending a call to arms to Ikko followers everywhere, ordering them to crush us, that changes things.
+
+@22350
+Sparks that fall upon us must be brushed away.
+
+@22350.1
+Sparks that fall upon me must be brushed away!
+
+@22351
+{v0233} is my mortal enemy. I shall crush them utterly.
+
+@22352
+And so the {v0136} clan set itself the goal of destroying the {v0236} by month {v66} of {v65}.
+
+@22353
+Month {v66}, {v65}. {v0132}, head of the {v0136} clan, gathered the vassals at {v0138}.
+
+@22354
+It is a shameful thing, but our clan has yet to receive any court title from the Imperial Court.
+
+@22355
+The Court's authority is now a mere name. I think a court title would be of no use.
+
+@22356
+No, no. The Court's authority still has its uses.
+
+@22357
+Besides, it would be rather shameful to claim mastery of the realm without a single court title.
+
+@22357.1
+Besides, it would be a little shameful to claim mastery of the realm without a single court title.
+
+@22358
+I see. Then we shall cultivate the Court's favour and arrange for a court title to be granted.
+
+@22359
+Make sure His Majesty thinks well of us.
+
+@22359.1
+Yes. Make sure His Majesty thinks well of us.
+
+@22360
+And so the {v0136} clan set itself the goal of receiving the court title of {v6f} or higher by month {v66} of {v65}.
+
+@22361
+To claim mastery of the realm without a single court title might be rather shameful...
+
+@22361.1
+To claim mastery of the realm without a single court title would be a little shameful.
+
+@22362
+But I have yet to receive any court title from the Imperial Court.
+
+@22363
+Then I shall cultivate the Court's favour and arrange for a court title to be granted.
+
+@22364
+And so the {v0136} clan set itself the goal of receiving the court title of {v6f} or higher by month {v66} of {v65}.
+
+@22365
+Month {v66}, {v65}. {v0132}, head of the {v0136} clan, gathered the vassals at {v0138}.
+
+@22366
+I already hold the court title of {v6f} from the Imperial Court, but...
+
+@22367
+I feel that so low a rank is not enough to claim mastery of the realm.
+
+@22368
+If I may humbly say so, the Court's authority is now a mere name. I think a higher title would be of no use.
+
+@22369
+No, no. The Court's authority still has its uses.
+
+@22370
+Besides, with a high court title, other clans will treat us with respect. It will be by no means wasted.
+
+@22371
+I see. Then we shall cultivate the Court's favour and arrange for a new court title to be granted.
+
+@22372
+Make sure His Majesty thinks well of us.
+
+@22372.1
+Yes. Make sure His Majesty thinks well of us.
+
+@22373
+And so the {v0136} clan set itself the goal of receiving the court title of {v6f} or higher by month {v66} of {v65}.
+
+@22374
+I already hold the court title of {v6f} from the Imperial Court, but...
+
+@22375
+I feel that so low a rank is not enough to claim mastery of the realm.
+
+@22376
+With a high court title, other clans will treat me with respect. It will be by no means wasted.
+
+@22377
+And so the {v0136} clan set itself the goal of receiving the court title of {v6f} or higher by month {v66} of {v65}.
+

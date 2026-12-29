@@ -1,0 +1,909 @@
+@13000
+This happened one winter morning, not long after {v0232} had entered the service of {v0132}...
+
+@13001
+Monkey! Where is Monkey! I am going riding. Bring my sandals!
+
+@13002
+Yes, my lord!... Here you are, my lord.
+
+@13003
+Good work!! ...Hm? Monkey! These sandals are warm! You had them under your backside, didn't you!! I'll cut you down!
+
+@13004
+N-never, my lord! In this cold season I feared your feet would freeze, so I warmed them inside my robe.
+
+@13005
+Hmph... You talk an amusing tale. Very well, I praise you. You shall lead my horse on today's ride. Follow me!
+
+@13006
+A very famous tale, handed down since olden times. Whether it is true, no one knows...
+
+@13007
+{v0232}, who served {v0132} as sandal bearer, won {v0134}'s favour and rose smoothly through the ranks. Then one day...
+
+@13008
+You called for me? ...My lord? What is the matter? You look troubled.
+
+@13009
+The repairs to the broken wall of {v0138} drag on and on. A month has passed, and they are getting nowhere.
+
+@13010
+My lord!! Please give that task to me, {v0234}. Give me three days, and I shall have the wall repaired.
+
+@13011
+What!? ...Hahaha. Big words, Monkey! And what if you fail within three days?
+
+@13012
+I am a samurai, however lowly... I know the proper form of seppuku.
+
+@13013
+Very well! I leave it all to you. Finish it within three days without fail!
+
+@13014
+Yes, my lord! Then... I have a request. Please entrust me with all the labourers' wages in advance.
+
+@13015
+Very well. Do it however you like.
+
+@13016
+Everyone, listen! I am {v0232}, appointed magistrate of works from today! All foremen and above, gather here!
+
+@13017
+What's all this?
+
+@13018
+What's goin' on?
+
+@13019
+From today we do everything differently, so listen well! First, the men and the site are split into ten each. And wages will be paid by the day!
+
+@13020
+Any gang that does especially good work gets a reward on top of its wages. But a gang I catch cutting corners gets only half pay!
+
+@13021
+You all know how to mend a wall better than I do. Each gang, think it out and get to work. Now, start at once!
+
+@13022
+Oho, a reward if we do good work? Right then, let's get to it!
+
+@13023
+Oi, lads! That reward's ours! Get to work!!
+
+@13024
+Good, good. Everyone seems keen now.
+
+@13025
+The gangs raced each other at the work, and just as {v0234} had boasted, the repairs were done in three days.
+
+@13026
+It is one of the tales told of {v0234}, known to later ages as the "divided works" of {v0138}.
+
+@13027
+One day... {v0132} asked his wife Nene a question.
+
+@13028
+Say, Nene, who are the greatest retainers of our house? Name me two.
+
+@13029
+Hm?... Our house's greatest retainers? Why, surely Lord {v0233} and Lord {v0333}.
+
+@13030
+Hm... I thought as much. And if those two led armies against each other, who would win?
+
+@13031
+Well... Lord {v0333}, I should think. Lord {v0233} is hot-blooded by nature... But dear, why do you ask such a thing?
+
+@13032
+Hmm... I mean to change my name. I was torn between "Shibaha" and "Hashiba", but your words have settled it. From today I am "Hashiba"!
+
+@13033
+My... Whatever next... But why change your name?
+
+@13034
+I rose from sandal bearer to where I stand now. Many of the elders do not think well of me.
+
+@13035
+So if I take one character each from Lord {v0233} and Lord {v0333}, our greatest retainers, it will sound well to the whole house.
+
+@13036
+Hoho... What a fine excuse. You mean to say you are one man who does the work of two, Lord {v0233} and Lord {v0333}... Am I right, dear?
+
+@13037
+Don't say such things out loud! ...That's my wife for you. Exactly right. Now, never breathe a word to anyone of what you just said!
+
+@13038
+Yes, dear. I understand.
+
+@13039
+And so {v0132} changed his name to Hashiba {v0134}.
+
+@13040
+One day... On his way home from hawking, {v0132} stopped at a certain temple.
+
+@13041
+Why, Lord {v0134}, welcome. Please, come in.
+
+@13042
+No, I only stopped because the hunt made me thirsty. The veranda will do. More to the point, could I have a cup of tea?
+
+@13043
+Oh... how careless of me. Hey, Sakichi! Bring our lord some tea!
+
+@13044
+Yes! Right away... Here you are.
+
+@13045
+Ah, here it is. Gulp, gulp, gulp... Phew. I feel alive again. Sorry, but another cup.
+
+@13046
+Certainly. Please wait a moment... Here you are.
+
+@13047
+Good, good. Gulp... phew... gulp... Ah, that's better. Sakichi, was it? One more cup, if you would.
+
+@13048
+Hm... let's see... Sip... ahh... sip... Ah, fine tea... Abbot! Give me this boy.
+
+@13049
+What!? This is a sudden request. What is the matter?
+
+@13050
+For the first cup he served lukewarm tea, easy for me to gulp. For the second, slightly hotter tea, so I could taste it a little...
+
+@13051
+...And the third was hot tea, to be savoured at leisure... To be so thoughtful in the mere serving of tea is quite something!
+
+@13052
+This boy has the makings of one who could run the realm! He is wasted as a temple page! Well, will you come to me?
+
+@13053
+B-but... Abbot...
+
+@13054
+Go, Sakichi. This may be the Buddha's guidance. Follow our lord, and help rid this world of war as soon as you can.
+
+@13055
+Hahaha! I knew it, Abbot, you are a man of sense. Right, Sakichi! Let's go!
+
+@13056
+Y-yes! I am in your hands, my lord!
+
+@13057
+And so Sakichi the temple page... later known as {v0232}... came to serve {v0134}.
+
+@13058
+Some time after {v0132} had been proclaimed Regent... Kikutei Harusue, a court noble on close terms with {v0134}, came to see him.
+
+@13059
+Lord {v0134}, congratulations on becoming Regent.
+
+@13060
+Yes, you have been a great help. And there is one more thing I would have you help me with.
+
+@13061
+Hm...? What might that be?
+
+@13062
+Well... I mean to change my family name. I have thought of this one. Will you take a look?
+
+@13063
+"Toyotomi"...? But Lord {v0134}, do you not bear the Fujiwara name now...?
+
+@13064
+This name carries the wish "Heaven and earth eternal, joy for all the people". As Regent, I am master of the realm in name and in fact...
+
+@13065
+My wish is to make a world without war. If I bear an old name like Minamoto, Taira, Fujiwara or Tachibana, my purpose will not reach the people...
+
+@13066
+So through the name "Toyotomi", I want to tell everyone what I wish for. Do you understand?
+
+@13067
+I understand! I shall do what I can to obtain an imperial permit granting the name "Toyotomi".
+
+@13068
+Some time later an imperial permit granting the name "Toyotomi" was issued, and {v0132} became Toyotomi {v0134}.
+
+@13069
+Some time after {v0132} had come to live as a hostage of the {v0233}... one day {v0134} was summoned by {v0234}.
+
+@13070
+Ah, {v0134}. I have something to tell you today.
+
+@13071
+What might it be, my lord?
+
+@13072
+You are of an age to need a wife. My sister is married to Sekiguchi Chikanaga, and they have a daughter, {v0334}. I mean her to be your bride... Do you object?
+
+@13073
+...I gratefully accept your kindness, Lord {v0234}.
+
+@13074
+Good, hahaha! From now on you are my nephew. Keep that firmly in mind.
+
+@13075
+...Yes, my lord.
+
+@13076
+And so {v0334} was wed to {v0134}.
+
+@13077
+Hahaha, a fine pair! What a good day this is, hahaha.
+
+@13078
+...Why must I marry a homeless boy... What can Lord {v0234} be thinking...
+
+@13079
+...Now I am kin of the {v0233}... When Lord {v0234} marches on Kyoto, I must lead the vanguard... What on earth am I to do...
+
+@13080
+By marrying {v0334}, {v0134} joined the {v0233} family. It was a painful choice for {v0134}, who was seeking a way to stand alone.
+
+@13081
+Even after his father Yoshimoto was beaten and killed by {v0132}, {v0334} made no move to avenge him, but lived a life of elegant ease, playing kickball.
+
+@13082
+{v0234} gave up on such a lord, and resolved to break free of the {v0333}.
+
+@13083
+From now on I, {v0232}, shall make {v0238} my base and set my sights on the realm!
+
+@13084
+{v0234}! Y-you, you would b-betray me!?
+
+@13085
+Having declared independence, {v0234} took the name "Tokugawa Ieyasu", made clear his break with the {v0333}, and went to visit {v0134}.
+
+@13086
+Lord {v0134}, {v0232} has come to visit. Will you see him?
+
+@13087
+Oh, Takechiyo! Good of you to come! Come, come in quickly.
+
+@13088
+It has been so long, Lord Kipposhi... No, you are Lord {v0134} now.
+
+@13089
+Kipposhi will do, Kipposhi. After all we have been through? Don't be so formal! Hahaha.
+
+@13090
+...Lord Kipposhi, do you remember the promise we made as boys...?
+
+@13091
+Listen, Takechiyo! You and I will join forces, end this age of war as soon as we can, and bring the people happiness!
+
+@13092
+Yes!!
+
+@13093
+Yes, I remember. How could I forget?
+
+@13094
+Now is the time to keep that promise. I shall hold the east, so you, Lord {v0134}, must subdue the west.
+
+@13095
+Hahaha! Very well, I leave the east to you, Takechiyo! Then the alliance of the {v0133} and the {v0233} is sealed!
+
+@13096
+With Takechiyo and me together, there is nothing in Japan to fear! A truly good day! Is it not, Takechiyo!
+
+@13097
+A good day indeed, my lord.
+
+@13098
+So the Kiyosu Alliance was formed. From here on, {v0134} and {v0234} would strive hand in hand to unite the realm.
+
+@13099
+So Lord {v0134} would not see me... Very well. Then I shall end this age of war by my own strength!
+
+@13100
+Some years after {v0334} and {v0134} had sealed the Kiyosu Alliance... the day came for {v0334}'s daughter {v0434} to marry {v0134}'s son {v0234}.
+
+@13101
+Listen, {v0434}. Today you marry {v0234}, son of Lord {v0134}. Do not forget what your father tells you now.
+
+@13102
+Yes, Father. I understand.
+
+@13103
+We are now allied with Lord {v0134}. Know that your marriage is meant to strengthen that alliance. But in this age of war...
+
+@13104
+There is no knowing when this alliance may fail... If {v0134} or {v0234} should do anything suspicious, tell your father at once... Is that clear?
+
+@13105
+Yes, Father. I shall remember your words.
+
+@13106
+Good! {v0434} is a good girl, hahaha.
+
+@13107
+And so Princess {v0434} was wed to {v0234}.
+
+@13108
+Why, they are just like a pair of dolls! A perfect match indeed. ...You must both be tired. You may go and play.
+
+@13109
+Lord {v0234}.
+
+@13110
+What is it, Princess?
+
+@13111
+Shall we play house?
+
+@13112
+Yes, let's.
+
+@13113
+Such small children, married off for their parents' ends... What a sad thing this age of war is...
+
+@13114
+Some years after this wedding, a sad parting awaited the two... They were only {v023b} years old. They could not have known...
+
+@13115
+{v0132} was then in a tangled position. His wife {v0234} was the adopted daughter of Imagawa Yoshimoto, and his son's wife {v0434} the daughter of {v0732}.
+
+@13116
+{v0234} bitterly resented that her husband had allied with the enemy and wed the enemy's daughter to her son {v0334}, and was always cruel to {v0434}.
+
+@13117
+Why, my lady, I am glad to see you in good health.
+
+@13118
+I hear you are going to {v0738}... I have a favour to ask, {v0534}. Would you give this letter to my father at {v0738}?
+
+@13119
+Certainly! Leave it to me, {v0534}. I shall be on my way.
+
+@13120
+Take care on the road...
+
+@13121
+The letter that {v0434} had written would later put the {v0133} clan in danger.
+
+@13122
+Good work, {v0534}. How was Lord {v0734}?
+
+@13123
+My lord!! ...A-a grave matter! Lord {v0734} says... that the young lord and Lady Tsukiyama... that both must be put to death...
+
+@13124
+What!? ...What is the meaning of this!?
+
+@13125
+Before I set out, her ladyship gave me a letter for Lord {v0734}... It seems it listed the crimes of the young lord and Lady Tsukiyama...
+
+@13126
+...... Tell me these so-called crimes.
+
+@13127
+Pale-faced, {v0534} listed the crimes one by one. With each of them, {v0134} grew more dejected...
+
+@13128
+That Lady Tsukiyama is in secret league with the {v0833}, plotting to destroy both the {v0133} and the {v0733}...
+
+@13129
+...Enough. Did Lord {v0734} say anything else?
+
+@13130
+If Lady Tsukiyama's hatred of the {v0733} meets {v0334}'s wilful temper, it will surely harm the {v0133}... So kill them at once, for the sake of the future...
+
+@13131
+I see... So that is what Lord {v0734} said...
+
+@13132
+Obey {v0732}'s order and put {v0332} and {v0234} to death?
+
+@13133
+We have a mission to end this age of war. I will not forgive traitors, not even my wife and child! ...Ready the troops! We go to {v0334}!!
+
+@13134
+What is happening, Father? Why have you brought troops to {v0338}...
+
+@13135
+...You are under suspicion. I order you banished from {v0338}! Leave this castle at once and confine yourself. Is that clear!
+
+@13136
+B-but why!? What suspicion can there be of me, {v0334}... I beg you to tell me the reason.
+
+@13137
+Silence! Who was it that lost himself in sinful dances, and killed those who danced badly? Do you not recall killing a blameless monk on your way home from hawking?
+
+@13138
+B-but I have already made amends for all of that!
+
+@13139
+Do you not recall beating Princess {v0434}? Killing her lady-in-waiting? And worst of all...
+
+@13140
+...With your mother you conspired with the {v0833} to kill me, {v0134}... Do you still say there is no cause for suspicion? Someone take this wretch away!
+
+@13141
+P-please wait, Father! I am not in league with the {v0833}! It is a misunderstanding! Father! Fatheeer!
+
+@13142
+A few days later... Before the grieving {v0134}, {v0334}, who should have been in confinement, suddenly appeared.
+
+@13143
+!? ...Wh-why are you here!
+
+@13144
+Hear me, Father! At last I understand your pain. I, {v0334}, am ready to die.
+
+@13145
+But... hear just one thing. That I conspired with the {v0833} is a misunderstanding. Please believe that much, or else... I could not rest even in death...
+
+@13146
+...Unseemly, {v0334}! If you are a samurai, you know shame. Do you not see that this one plea is itself shameful? Go back!
+
+@13147
+Father! Do you believe I conspired with the {v0833}? Would you send me to my grandfather and great-grandfather as a son who betrayed his father!?
+
+@13148
+Enough!! Stay quietly in confinement!
+
+@13149
+Father... I understand. I shall go back...
+
+@13150
+Meanwhile, news of {v0334}'s banishment threw {v0234} into dismay. As she was seeking some way to plead for him, a messenger came from {v0134}...
+
+@13151
+The great lord wishes to speak with you about the young lord.
+
+@13152
+I see. I shall make ready at once. Please wait a moment...
+
+@13153
+Lady {v0234} timidly got into the palanquin. Not far from {v0138} the party stopped to rest. The moment Lady {v0234} stepped down!
+
+@13154
+My lady... forgive me!
+
+@13155
+Ah! I-is... this... Lord {v0134}'s order... or {v0434}'s...
+
+@13156
+It is for the {v0133} clan. My lady, forgive me!
+
+@13157
+Urgh!... As long as... the {v0133} house... endures... I shall... curse it...
+
+@13158
+And so Lady {v0234} departed this world. She too was a sad victim of an age of war.
+
+@13159
+{v0632} went as envoy to {v0334}, who was in confinement...
+
+@13160
+I see... Then I, {v0334}, must follow my mother... {v0634}, I shall now take my life. I ask you to be my second.
+
+@13161
+Young lord...
+
+@13162
+Tell my father just this: {v0334} never conspired with the {v0833}... No, that is mere regret... Father must know well that I am innocent.
+
+@13163
+...
+
+@13164
+{v0634}, tell him only that {v0334} died bravely by his own hand... Well then... are you ready? Do not miss and make me suffer...
+
+@13165
+!... Young lord!! Forgive me!!
+
+@13166
+Urgh!...
+
+@13167
+Young lord!! Why! Why did it have to come to this! Ohhh...
+
+@13168
+So the affair came to an end. {v0134} had proven his loyalty to {v0734}, even driving {v0334} and {v0234} to their deaths.
+
+@13169
+Even if {v0334} were at fault... I cannot put {v0334} to death. Everyone! We break with Lord {v0734}! Each of you, secure your lands!
+
+@13170
+A few days later... {v0134}, {v0234} and {v0334} gathered together for the first time in a long while...
+
+@13171
+I have endured until now, believing that Lord {v0734} would end this age of war... But this is the limit... {v0334}, my lady... I, {v0134}...
+
+@13172
+...mean to break with Lord {v0734} and do battle. Will you both lend me your strength?
+
+@13173
+Do not be so formal! I shall follow you, Father.
+
+@13174
+My dear... I have caused you nothing but hardship. Forgive me.
+
+@13175
+I am so happy... I feel as if all my hardships have blown away.
+
+@13176
+We shall send Princess {v0434} back to Lord {v0734}... I cannot bring myself to kill her.
+
+@13177
+I agree. It is best to shed no needless blood...
+
+@13178
+All shall be as you wish...
+
+@13179
+Until now I have spent my days watching Lord {v0734}'s every mood... From today, the {v0133} family shall fight on as one!
+
+@13180
+Yes, sir!
+
+@13181
+Yes!
+
+@13182
+{v0134} had at last broken with {v0734}, who meddled in the affairs of other houses. What would become of the {v0133}...?
+
+@13183
+One day... {v0232}, vassal of the {v0133}, called on his lord {v0134}.
+
+@13184
+My lord... I would like a word.
+
+@13185
+What is it, {v0234}? Has something happened?
+
+@13186
+Might you hold back a little on your donations to the temples? It would be wiser to keep the gold as war funds...
+
+@13187
+...Nonsense. I am a follower of every sect... Of course I make donations.
+
+@13188
+I know that well, but... to raise the {v0133} banner over the realm, we shall need war funds. And so...
+
+@13189
+{v0234}... listen well. I give to the temples precisely because I wish to raise the {v0133} banner over the realm.
+
+@13190
+To govern the realm, I need the cooperation of the monks... Without donations I cannot win their hearts... unless I were to become a monk myself...
+
+@13191
+......! {v0234}! Bring my horse! I am going to see Abbot Gishu at Chozenji!
+
+@13192
+Oh, Lord {v0134}! Please, come in. What brings you here so suddenly?
+
+@13193
+Abbot... I would like you to preside over my tonsure.
+
+@13194
+M-my lord! Why take holy vows...? It is far too soon for you to retire!
+
+@13195
+Abbot, {v0234}, hear me. I, {v0134}, wish to become a disciple of the Buddha and face this age of war with a fresh heart.
+
+@13196
+It is a tonsure to be born anew, so to speak... It is no retirement. Rest easy, {v0234}.
+
+@13197
+I understand your feelings, Lord {v0134}. Let us prepare at once. ... Now, are you ready...?
+
+@13198
+...Then from this day, {v0132} shall be no more... I grant you the Buddhist name "Tokueiken Shingen".
+
+@13199
+{v0133} Shingen... Everyone! From this day I am {v0133} Shingen!
+
+@13200
+And so {v0132} took holy vows and changed his name to "Shingen".
+
+@13201
+One day... a messenger came to {v0132}. This messenger was to set off an affair that would shake the {v0133} clan...
+
+@13202
+There is something I must tell you all today. My father Nobutora, who was staying with the {v0633}, has been banished from {v0638}.
+
+@13203
+It seems {v0634} does nothing to avenge his father Yoshimoto and spends his days playing kickball... My father tried to win over vassals who had given up on him.
+
+@13204
+The {v0633} clan seems on the verge of collapse. So I mean to beat the other provinces to it and take {v0638}. What say you all?
+
+@13205
+I am against it! The {v0633} are my wife's family. Are they not our kin by marriage? Such an act goes against all good faith!
+
+@13206
+{v0234}! This is an age of war. To survive, there are times one must cast good faith aside. Your attachment to it is naive!
+
+@13207
+Father! Is it not because this is an age of war that we must honour good faith! I am firmly against it!
+
+@13208
+...If you still insist on sending troops to {v0638}... then you will have to cut me, {v0234}, down first!
+
+@13209
+!!... Do not talk nonsense! Enough! Leave!
+
+@13210
+A few days later... saying he was going to watch the lantern floating, {v0234} left his house and went to the house of his guardian {v0332}...
+
+@13211
+{v0334}... Nothing Father does of late makes sense to me... Does he mean to leave the clan to {v0534} instead of me...?
+
+@13212
+Lord {v0234}! What are you saying! You are Lord {v0134}'s eldest son. There is no way that could be...
+
+@13213
+...Yes! It must be so! To attack my wife's own family... it is as if I did not exist. That is the sure proof of it!
+
+@13214
+With Father's ways, who knows what will become of the {v0133} clan... So why not... Father... {v0334}, will you help me?
+
+@13215
+!... Please wait, Lord {v0234}!
+
+@13216
+Do not stop me, {v0334}! Did Father not banish Grandfather? Are you saying I may not do what Father did!?
+
+@13217
+Besides, when Grandfather was banished, they say you helped Father along with Lord Itagaki and the others! Will you not help me!?
+
+@13218
+!!...
+
+@13219
+Father could only banish Grandfather because the Senior Elder Itagaki helped him... You are the only one I can rely on. Please, lend me your strength!
+
+@13220
+...I understand your resolve, Lord {v0234}... I will help you...
+
+@13221
+{v0234} and {v0334} began to plot the banishment of {v0134}. And yet...
+
+@13222
+My lord, there is something I must tell you at once...
+
+@13223
+...What is it, at this hour of the night?
+
+@13224
+...It seems Lord {v0234} and my brother are plotting rebellion against you, my lord. This letter is the proof...
+
+@13225
+This is without doubt {v0234}'s hand! It sets out the steps for banishing me from {v0138}... So {v0334} is part of the plan as well.
+
+@13226
+Rebellion cannot be forgiven, even in my own brother. But all the blame is my brother's, so please, forgive Lord {v0234}...
+
+@13227
+{v0134} had learned of {v0234}'s rebellion. A few days later...
+
+@13228
+Hm! Who goes there!!
+
+@13229
+{v0332}! Forgetting all our lord has done for you and plotting rebellion is an outrage! I, {v0432}, have come to punish you!
+
+@13230
+I see... So it was hopeless from the start. Saburohyoe! Is Lord {v0234} safe? If I die, will Lord {v0234} be forgiven!?
+
+@13231
+B-brother!... Do not worry. Our lord has said he will forgive Lord {v0234}...
+
+@13232
+I see... That sets my mind at ease. Then, Saburohyoe, I will take the blame and cut my belly. Be my second. And beg our lord's pardon for me...
+
+@13233
+Brother... ...! Forgive me!!
+
+@13234
+Guh!!...
+
+@13235
+{v0334} took all the blame for the rebellion and killed himself. And then...
+
+@13236
+Father... Why, Father... Why do you shun me so...?
+
+@13237
+...Why...
+
+@13238
+{v0234} was confined at Tokoji and died before long, by his own hand or of illness. The affair was settled, but bad blood remained among the vassals...
+
+@13239
+Ever since acting as second when his brother Obu Toramasa took his own life, {v0232} had spent his days in torment.
+
+@13240
+His own brother had joined the rebellion of Yoshinobu, heir of his lord {v0132}, and so he had been forced to kill his brother with his own hands...
+
+@13241
+My lord... I have a request. I beg you, grant me, {v0234}, death...
+
+@13242
+What are you saying? ...! What is wrong, {v0234}? You look so worn... What has happened?
+
+@13243
+Last year my brother plotted rebellion against you, my lord... For me, {v0234}, his brother, to go on living on {v0133} pay is harder than death...
+
+@13244
+Stop, {v0234}! The true ringleader of your brother's rebellion was my own son Yoshinobu! If you are to atone for your brother's crime...
+
+@13245
+...then of course I must die too. And then what would become of the {v0133} clan? You are guilty of nothing!
+
+@13246
+M-my lord... You think so highly of me...
+
+@13247
+...But I understand your anguish. Why not change your family name? There is a name in the {v0133} family, now without heirs: "Yamagata".
+
+@13248
+Will you take the new name "Yamagata" and go on serving me as a man reborn? What do you say?
+
+@13249
+I-I am deeply grateful! From now on I will call myself Yamagata {v0234} and serve you with a fresh heart, my lord!
+
+@13250
+And so {v0232} took the name Yamagata {v0234}. He would go on to be counted among the Four Great Generals of the {v0133}.
+
+@13251
+This is {v0138}, the seat of {v0132}... {v0134} had a grave worry. On the surface the province was at peace, but...
+
+@13252
+...in truth the vassals were at odds, quarrelling daily over trifles. Then one day a letter reached Tenshitsu Koiku, who had raised {v0134}.
+
+@13253
+What? A letter from Lord {v0134}? Let me see... "Since I became lord of the province at a young age, I have worked as hard as I could..."
+
+@13254
+"...I have worked as hard as I could until now. However, my vassals will not truly submit to me. If this goes on..."
+
+@13255
+"...I cannot fulfil my duties as lord, so I have decided to retire. Happily, I have restored the {v0133} clan and been received at court..."
+
+@13256
+"...I wish to follow the old saying, 'withdraw once your work is done and your name made'. There are many able hereditary vassals, so there is no need to worry."
+
+@13257
+"I will take the tonsure and watch over the future of the {v0133} clan from afar. I pray you understand my feelings..."
+
+@13258
+Hmm... This will not do. I must go to {v0138} at once...
+
+@13259
+A few days later... Koiku went to {v0138} at once.
+
+@13260
+Why, Master Koiku, welcome. Lord {v0134} is attending to affairs of state in his chambers. Please wait a moment...
+
+@13261
+Do not lie to me. Has Lord {v0134} not fled from {v0138}?
+
+@13262
+!?... How do you know that...
+
+@13263
+I received this letter from Lord {v0134}.
+
+@13264
+!!... Allow me to read it...
+
+@13264.1
+...This is...
+
+@13265
+Will you leave it so? Can all be well without Lord {v0134}? The {v0133} clan stands only by Lord {v0134}. If this goes on...
+
+@13266
+...I understand! I will find our lord without fail and bring him back to {v0138}!
+
+@13267
+Counselled by Master Tenshitsu, {v0234} went after {v0134}, and soon found him.
+
+@13268
+At last... I have found you...
+
+@13269
+Whatever you may say, Lord {v0234}, I have no intention of going back.
+
+@13270
+That will not do... My lord, the {v0133} clan cannot do without you...
+
+@13271
+{v0234} pleaded desperately with {v0134}. And several hours went by...
+
+@13272
+...Very well! If you insist so strongly, Lord {v0234}, I will return to {v0138}.
+
+@13273
+Truly! You will reconsider! Then the {v0133} clan is safe.
+
+@13274
+But I want every vassal to submit a sworn oath of loyalty to me.
+
+@13275
+That is no trouble at all. Leave it to me.
+
+@13276
+In the end {v0134} stayed on as lord of the province. After this the vassals swore even greater loyalty to {v0134} than before...
+
+@13277
+One day... {v0232}, the Kanto Kanrei, who had taken refuge with {v0132}, visited {v0134}'s residence...
+
+@13278
+Lord {v0134}... In truth, there is something I must ask of you.
+
+@13279
+?... What might that be?
+
+@13280
+I want you to become my adopted son and inherit the {v0233} name and the post of Kanto Kanrei.
+
+@13281
+What!? B-but why...
+
+@13282
+Of course you would not know, but some time ago, this happened...
+
+@13283
+{v0334}, your ancestors came from the {v0233} family... In other words, the same {v0233} blood flows in you as in me.
+
+@13284
+So there is nothing to stop you taking the post of Kanto Kanrei and the {v0233} name, is there?
+
+@13285
+I cannot accept that offer. I understand what you say, Lord {v0234}... but I am now head of the {v0333} clan.
+
+@13286
+The noble name of {v0333} comes down to us from Shinra Saburo Yoshimitsu. I cannot cast it aside so lightly. I am sorry, but please leave.
+
+@13287
+...I see. So that is what happened...
+
+@13288
+...There is no one but you I can rely on. I beg you to inherit the {v0233} name and the post of Kanto Kanrei. What do you say?
+
+@13289
+Such words are more than someone like me deserves. I accept with pleasure!
+
+@13290
+{v0132} became Kanto Kanrei, and changed his name to Uesugi Kenshin.
+
+@13291
+One day... a messenger came to {v0138}, the seat of {v0132}.
+
+@13292
+Forgive me for interrupting your meal, my lord. Word has come that Takeda Shingen has died.
+
+@13293
+What!? Lord Shingen is dead!... ...Ugh... He was my rival for many years, but...
+
+@13294
+He was truly a great general... A great loss... Ugh... Listen, {v0234}. Tell every commander this.
+
+@13295
+Lord Shingen was a hero, one of the greatest in the realm. For three days from today, forbid all music in the samurai houses. The common people are exempt.
+
+@13296
+This is to honour Lord Shingen and also to pay respect to the god of war, so see that it is strictly obeyed... Understood?
+
+@13297
+My lord... forgive me, but now that Lord Shingen is gone, is this not the perfect chance to conquer the {v0333} clan?
+
+@13298
+Do not talk nonsense! Taking advantage of another's weakness is not my way!
+
+@13299
+Say such a thing again and I will have your head!! Now stop dawdling and take my orders to the commanders!!
+
+@13300
+...Yes, my lord! Forgive me for speaking out of turn. I go at once.
+
+@13301
+Shingen and {v0134} fought five times to the death at Kawanakajima in Shinano... Between them, it seems, something like friendship had been born...
+

@@ -1,0 +1,66 @@
+@18000
+Has her father's statecraft and valour.
+
+@18000.1
+Has her father's cunning and valour.
+
+@18000.2
+A keen politician who runs the clan's affairs.
+
+@18000.3
+Braver than most men; often leads an army into battle.
+
+@18000.4
+Supports her father with boundless wit.
+
+@18000.5
+Has the makings of a general; a fine archer too.
+
+@18000.6
+Among the finest riders in the clan.
+
+@18000.7
+Skilled with guns; said to be the best shot in the clan.
+
+@18000.8
+A woman captain who rules a crew of rough sailors.
+
+@18000.9
+Her father's right hand, active far and wide.
+
+@18001
+{v0134} {v65}-?
+
+@18002
+Adopted daughter of {v0232}; leads an army at his request. {C18000}
+
+@18002.1
+Daughter of {v0232}; leads an army at her father's request. {C18000}
+
+@18003
+{v0134} ?-?
+
+@18004
+Peasant revolt leader. Angered by the rule of {v0b35}, lord of {v0b32}, rallied local farmers to rise up.
+
+@18005
+{v0134} ?-?
+
+@18006
+Peasant revolt leader. Angered by the age of war, rallied local farmers to rise up.
+
+@18007
+One of the finest gunners among Honganji's temple officials.
+
+@18008
+{v0134} ?-?
+
+@18009
+Honganji temple official. At the call of Abbot {v0234}, raised an Ikko uprising near {v0b32}. {C18007}
+
+@18010
+{v0134} ?-?
+
+@18011
+Honganji temple official. At the call of Abbot {v0234}, raised an Ikko uprising. {C18007}
+

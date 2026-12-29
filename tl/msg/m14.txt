@@ -1,0 +1,807 @@
+@14000
+This is the house of {v0133}... Its head {v0134} shunned his eccentric heir {v0234}, and wished his second son Shioichimaru to succeed him.
+
+@14001
+But that this wish would lead to a bloodbath, {v0134} himself did not realise...
+
+@14002
+...Well? How is {v0234} doing at the retreat?
+
+@14003
+...He is beyond all help. I am at a loss. If you leave the clan to Lord {v0234}, what will become of the {v0133}...?
+
+@14004
+...I see. It has come to this, then; it cannot be helped. I shall disinherit {v0234} and make Shioichimaru my heir.
+
+@14005
+A wise decision indeed. But I believe many will oppose it. First we must win over your close retainers...
+
+@14006
+Yes. If I tell them myself, they will not object. Summon them at once.
+
+@14007
+...All four of you are here. I have something to announce. I have decided to disinherit {v0234} and make Shioichimaru my heir.
+
+@14008
+Wh-what is the reason for this!?
+
+@14009
+{v0234} has long behaved strangely and is unfit to head the {v0133}, a noble house since the Kamakura age... That is why.
+
+@14010
+A strange thing to say. To my eyes, Lord {v0234} seems rather to have a lively spirit.
+
+@14011
+Moreover, your predecessor Lord Yoshinaga decreed that the {v0133} must pass to the eldest son. Is it right to break that...?
+
+@14012
+Enough! Silence, silence! Whatever anyone says, Shioichimaru shall inherit our {v0133} house! Leave, leave at once!
+
+@14013
+...By your leave. Come, everyone.
+
+@14014
+{v0334}! Kill those four! Mind you, do not fail!
+
+@14015
+A few days later, Saito Harima-no-kami and Kosai Yamato-no-kami were killed by persons unknown. It was plain that {v0134} had ordered it...
+
+@14016
+I hear Saito and Kosai have been cut down... We are sure to be next... Taguchi... it seems we too must prepare ourselves.
+
+@14017
+So it seems... Rather than sit here waiting to die... we might as well...
+
+@14018
+That night...
+
+@14019
+Wh-what is this! Hm! Taguchi and Tsukumi, is it! Have you gone mad!?
+
+@14020
+This is not madness! It is for the house! My lord, your life is ours!
+
+@14021
+Guards! Assassins!!
+
+@14022
+My lord, forgive me!
+
+@14023
+Gahh!...
+
+@14024
+{v0134}'s attendants heard and cut the two down, but Shioichimaru and his mother had died at once, and {v0134} lay mortally wounded.
+
+@14025
+Called back by the news from where he was resting, {v0234} quickly calmed the turmoil in {v0138} and hurried to {v0134}'s side.
+
+@14026
+Father! Why... why has it come to this?
+
+@14027
+{v0234}... Is that you, {v0234}... I heard... You calmed the castle superbly...
+
+@14028
+I-it seems... I was wrong... The headship of the {v0133}... I leave to you...
+
+@14029
+...Rest easy. I shall make the {v0133} name known across the four seas. Father, hold on!
+
+@14030
+Ugh... {v0234}... F-forgive... your... father...
+
+@14031
+Father!...
+
+@14032
+So {v0234} became the 21st head of the {v0133}. {v0332}, leader of Shioichimaru's faction, is said to have fled and been beheaded...
+
+@14033
+From the first, {v0132} had sought closer ties with the {v0333}. The year before, his son {v0234} had married the daughter of a {v0333} chief vassal.
+
+@14034
+But many vassals disliked this policy of {v0134}'s, and the {v0133} were in danger of splitting apart. It was then that...
+
+@14035
+{v0534}... What do you think of our lord's recent conduct?
+
+@14036
+Content to take the daughter of a {v0333} vassal as Lord {v0234}'s wife... At this rate the {v0133} will end up beneath the {v0333}.
+
+@14037
+Hmm... That worries me too. It seems there is nothing for it but to have Lord {v0234} take the lead...
+
+@14038
+A few days later... {v0434} and {v0534} went to see {v0234}.
+
+@14039
+...That is how it stands. The {v0133} are as good as vassals of the {v0333}. We cannot bear it!
+
+@14040
+Lord {v0234}! You are the only one we can rely on now! Please, for the sake of the {v0133}...
+
+@14041
+Hmm... I understand what you are saying. I do not think things as they stand are good for the {v0133} either.
+
+@14042
+Rather than let time drift... It cannot be helped; I shall ask Father to retire. I shall persuade him myself, so do nothing rash. Understood?
+
+@14043
+Yes, sir!
+
+@14044
+Now... before I persuade Father, there is something I must do.
+
+@14045
+Ah, welcome home.
+
+@14046
+My wife... I have a favour to ask. Will you return to the {v0333} without a word?
+
+@14047
+What!? ...B-but why? Have I done something wrong... If so, I shall mend my ways. Please do not speak of parting.
+
+@14048
+No, it is not that... You have done nothing wrong. I think you a good wife, and meant to spend my whole life with you. ...But...
+
+@14049
+I am going to ask Father to retire, and then break with the {v0333}. Otherwise I cannot contain the discontent of our vassals.
+
+@14050
+If you were here when that happens, there is no telling what might befall you... I do not want you to die. Please understand how I feel.
+
+@14051
+Lord {v0234}!... Oh, ohh...
+
+@14052
+Forgive me...
+
+@14053
+So {v0234}'s wife was divorced and went back to her family. When his father {v0134} heard of it, he summoned {v0234} at once.
+
+@14054
+{v0234}, what is the meaning of this? If we offend the {v0333}, what then...
+
+@14055
+Father... I ask you to retire. This is the wish of all the vassals. I beg you to grant it.
+
+@14056
+Wh-what are you saying, {v0234}! Why should I retire!?
+
+@14057
+All the vassals are unhappy with your attitude toward the {v0333}. There is no way out of this but your retirement, Father.
+
+@14058
+Grrr... Then what will you do if I flatly refuse to retire?
+
+@14059
+All is for the sake of the house... Please understand.
+
+@14060
+...V-very well. I shall retire and hand the headship to you... Do as you please.
+
+@14061
+{v0234} succeeded as head of the {v0233}. As soon as he did, he gave notice to the {v0333} that all ties were cut.
+
+@14062
+{v0132} had succeeded his father {v0234} as head of the {v0133}, but in his youth he often acted on hot blood, and was a constant trial to the old vassals.
+
+@14063
+The chief elder {v0332} above all, fearing for the clan's future, remonstrated with him time and again, and the rift with {v0134} grew ever deeper...
+
+@14064
+Father?... Why are you in such a hurry?
+
+@14065
+Yes... Lord {v0134} says there is an urgent matter to discuss and I must come to {v0138} at once.
+
+@14066
+Father, there is a rumour of late that Lord {v0134} is after your life. You had better stay away from the castle for a while...
+
+@14067
+Nonsense. If I did that, Lord {v0134} would only suspect me more. Well, I am off. Look after the house.
+
+@14068
+I am {v0332}. I am glad to see you looking as well as ever...
+
+@14069
+...No need for stiff greetings. Come closer. There is something I want to tell you in private. It is about the danger that surrounds you.
+
+@14070
+Hm... And what is this danger close at hand, my lord?
+
+@14071
+This!
+
+@14072
+Argh!... M-my lord... Do you think the house will stand by in silence... at such an outrage...
+
+@14073
+Enough, be quiet! I am sick of your nagging! Die!!!
+
+@14074
+Ugh!... Is this the end of the {v0133} clan...
+
+@14075
+So {v0334} was killed by his lord {v0134}. The news that {v0334} had been murdered raced through {v0134}'s lands at once...
+
+@14076
+What!? ...Father killed by {v0134}!? That is why I urged him not to go to the castle... Father!
+
+@14077
+...I can bear it no longer! My bond of service to {v0134} ends today! I shall avenge my father!!
+
+@14078
+Enraged at this deed of {v0134}, the vassals, led by {v0334}'s son {v0434}, rose in protest and began to gather troops everywhere.
+
+@14079
+The fury of the vassals was far beyond all expectation. In panic, {v0134} fled to {v0532}, lord of {v0538}...
+
+@14080
+...{v0534}... P-please... Will you not make peace between me and my vassals...
+
+@14081
+...There are limits to selfishness. And what would you do, my lord, if I refused?
+
+@14082
+Don't be so cruel! Please, I beg you! I'll do anything you say, anything at all!
+
+@14083
+...Very well. Since it is my lord who asks... I shall mediate.
+
+@14084
+Oh, you will! Thank you! I am grateful, {v0534}!
+
+@14085
+...From now on, Lord {v0134}'s power will only wane... Perhaps the {v0133} clan is finished...
+
+@14086
+Through the efforts of {v0534}, {v0134} and the vassals made peace. But after this affair the power of the {v0133} declined sharply.
+
+@14087
+The "{v0133} House Code" of later years bound lord and vassals alike to keep it: a clear sign of how far the {v0133} had fallen.
+
+@14088
+{v0132}, who served {v0232}, had a face as gentle as a woman's. For this {v0234} looked down on him.
+
+@14089
+Following their master, even {v0234}'s attendants mocked and laughed at {v0134}.
+
+@14089.1
+At last, unable to bear it any longer, {v0134} went to see father-in-law {v0332}...
+
+@14090
+Lord {v0334}... This time I have truly had enough. The truth is...
+
+@14091
+...Hmm... Lord {v0234} does do cruel things.
+
+@14092
+That is no way for a master of men to act. I want to bring Lord {v0234} to his senses. Will you help me?
+
+@14093
+What do you mean to do? I understand how you feel, but... rashness will be your ruin.
+
+@14094
+Oh, my lord! There you are. A grave matter: Lord Kyusaku has fallen ill, it seems...
+
+@14095
+What!? Kyusaku... You mean {v0134}'s younger brother Kyusaku, a hostage at {v0238}?
+
+@14096
+That is right.
+
+@14097
+{v0134}? What is it? You look troubled.
+
+@14098
+...!! I have thought of the perfect plan to bring our lord to his senses. If you will excuse me...
+
+@14099
+Ah, hey, wait, {v0134}!
+
+@14100
+Back at his own castle, {v0134} had his vassals carry a long chest and set out for {v0238}. They reached {v0238} in the dead of night.
+
+@14101
+Open the gate, open up! {v0132} is here to visit my sick brother Kyusaku! Please let us through!
+
+@14102
+Oh, how good of you to come so late at night. I will open it now.
+
+@14103
+Thank you for your trouble!
+
+@14104
+...Urgh!...
+
+@14105
+Heh heh... it worked. Right, take the arms out of the chests. Then all of you run about everywhere and raise war cries.
+
+@14106
+I shall go straight to Lord {v0234}. Now, scatter!
+
+@14107
+We're under attack!!
+
+@14107.1
+The enemy is attacking!!
+
+@14107.2
+Night raid!!
+
+@14108
+Meanwhile {v0234} had fallen into a deep sleep, perhaps from the drink. Then all at once {v0132}, clad in armour, burst into the room.
+
+@14109
+Wh-whoa! Wh-wh-who are you!
+
+@14110
+It is {v0132}. I have come uninvited to offer you advice, my lord...
+
+@14111
+G-guards! Treason! Assassins! Wh-whoa...! Hm? Y-Y-Yukimaru! Eeeek!!
+
+@14112
+How does it feel to have your castle seized by the vassal you mocked so much?
+
+@14113
+Y-Y-Yukimaru is... d-d-dead...
+
+@14114
+My lord! This is an age of war. There is no time to amuse yourself by mocking your vassals!
+
+@14115
+F-f-forgive me... S-spare my life...
+
+@14116
+Enemies are not only outside! Never forget that your careless words and deeds can make enemies within too!
+
+@14117
+...I-I understand... Y-you are right. F-forgive me.
+
+@14118
+{v0238}, called "the strongest castle in the realm", was taken by {v0134} with little more than ten men.
+
+@14119
+It was the affair that first showed the world the genius of {v0134}, later called "the new Zhuge Liang"...
+
+@14120
+With {v0138} as his seat, {v0134} set his next goal: to march on Kyoto. For that he needed ties with {v0332}, who held {v0338}.
+
+@14121
+One day... {v0134} called for his sister {v0234}.
+
+@14122
+Brother... What is it you wished to speak of?
+
+@14123
+{v0234}, as one of the {v0133}, you know your brother's lifelong wish.
+
+@14124
+To end this age of strife and make a world without war... Is that not so?
+
+@14125
+Yes. If you know that, this will be quick. You are to be married. The man is {v0332} of {v0338}.
+
+@14126
+Young as he is, I hear he is full of spirit and shows promise. He would understand my ambition. What do you say, {v0234}?
+
+@14127
+I understand. I, {v0234}, shall marry Lord {v0334}, and I shall tell him of your aims, Brother.
+
+@14128
+Hahaha, well said! There is nothing more I need say. You are truly my sister.
+
+@14129
+{v0434}, what did the {v0133} envoy want?
+
+@14130
+They wish to make a pact with us. As proof, they want to marry {v0134}'s sister, Princess {v0234}, to you, Lord {v0334}... You will refuse, of course?
+
+@14131
+Marry Princess {v0234} and ally with {v0132}?
+
+@14132
+{v0434}, tell the envoy: "All is understood."
+
+@14133
+My lord! What are you thinking? You cannot be unaware that our ally, Lord {v0533}, loathes the {v0133}.
+
+@14134
+I know that well... but still. Lord {v0134} is a rare talent. I hear he has long wished to rid Japan of war.
+
+@14135
+That is my wish too. What harm is there in those of like mind joining hands to pursue their goal?
+
+@14136
+If you understand, {v0434}, go and give the envoy our answer. And I leave the wedding arrangements to you. See that nothing goes amiss.
+
+@14137
+...Yes, my lord. If that is what you think, there is nothing more to say...
+
+@14138
+Hahaha, is that so! {v0334} has seen right through to my aims. This promises to be a fine match.
+
+@14139
+And so Princess {v0234} went to be the bride of {v0332}.
+
+@14140
+{v0434}, tell the envoy: "We decline."
+
+@14141
+Our {v0333} house owes Lord {v0533} a great debt. And the present Lord {v0534} loathes the {v0133}...
+
+@14142
+If we offend Lord {v0534}, our {v0333} house cannot stand. Give the envoy that answer... But! Do not be discourteous.
+
+@14143
+Yes, my lord! Understood. I shall answer them tactfully.
+
+@14144
+Hmph... Keeping faith with the likes of the {v0533}... So {v0334} is another who cannot see where the times are heading...
+
+@14145
+And so the talk of Princess {v0234}'s marriage came to nothing.
+
+@14146
+When {v0132} was sixteen, bandits attacked him and his father {v0234} at a hot spring. He cut their chief in two with one stroke and won fame far and wide.
+
+@14147
+But {v0234} shunned {v0134}, doted on his second son Yoshitoki, and made no secret of wishing to leave him the clan. {v0134}'s position was in danger.
+
+@14148
+Then one day... {v0134} went to worship at a mountain temple in the domain.
+
+@14149
+Why... why does Father hate me...? What is it about me he dislikes...? ...I am the heir of the {v0233}! I will not let the likes of Yoshitoki have the clan!
+
+@14150
+Namu... Hachiman Daibosatsu! I beg you, let me inherit the headship of the {v0233} clan!! This I pray!
+
+@14151
+His prayers done, {v0134} returned at once to {v0138} and ordered his vassals to muster the army...
+
+@14152
+...Lord {v0134}...
+
+@14153
+...Old Man! Why are you here! You are gravely ill... Go home at once and rest!!
+
+@14154
+Next to the dying {v0233} clan, my illness is nothing much... *cough* *cough* More to the point... what are these troops for?
+
+@14155
+Hmph, is it not obvious! To open the eyes of Father, who shuns me and plans to set up Yoshitoki. We march as soon as we are ready.
+
+@14156
+Stop this folly... If father and son fight here and now, the {v0233} will lose most of their strength, and our neighbours will not sit idle.
+
+@14157
+...Then what am I to do!!
+
+@14158
+Leave it to me, {v0334}. My life is but a candle in the wind... Let my last service be to make you, Lord {v0134}, head of the {v0233}...
+
+@14159
+...Very well, Old Man! I will hold the army back for now. I leave it all to you. See to it that I inherit the headship!
+
+@14160
+Despite his illness, {v0334} set out at once for {v0238}...
+
+@14161
+What brings you, {v0334}? Were you not resting? Go home and rest at once.
+
+@14162
+...I cannot. With danger hanging over my lord's house, how could I lie in bed?
+
+@14163
+...Is this about {v0134} and Yoshitoki? If so, there is nothing to discuss. I have already chosen Yoshitoki as my heir. Leave me.
+
+@14164
+No, I will not leave. Passing over the eldest son is the seed of family strife. Look at the past...
+
+@14165
+Otomo Yoshiaki tried to put forward his youngest, Shioichimaru, and was killed by his vassals. Takeda Nobutora was banished by Shingen, in part for favouring Nobushige...
+
+@14166
+...There are many such cases. Leave the clan to Lord {v0134}. Lord {v0134} is wise... and will surely make the {v0233} prosper.
+
+@14167
+Mmmmm... V-very well... It is as you say. Then I will have Yoshitoki inherit my old family, the Nakano...
+
+@14168
+{v0334}'s plea, made at the cost of his life, succeeded, and {v0134} became head of the {v0233}. Under {v0134} the power of the {v0133} would grow and grow.
+
+@14169
+When {v0532}, a local lord who had followed {v0432}, went back on his submission, {v0232} was furious and at once invaded the {v0533} lands.
+
+@14170
+There {v0234} put everyone to the sword. {v0534} fled to {v0434}. This was to grow into an affair that would shake the {v0233} clan...
+
+@14171
+My lord, Lord {v0432} has offered peace. What will you do?
+
+@14172
+There will be no peace! I will crush the castles of the {v0433}!
+
+@14173
+But... if you take a hard line with those who want peace, they may come to bear you a grudge later on.
+
+@14174
+Enough! I will not forgive them for sheltering {v0534}, who mocked me! I will destroy the {v0433} without fail!
+
+@14175
+{v0234}... Will you not accept Lord {v0434}'s offer of peace?
+
+@14176
+But, Father... If I do, the other lords will think me weak.
+
+@14177
+Once, in a war, I borrowed troops from Lord {v0434}. I owe him a debt... Please, forgive him for my sake.
+
+@14178
+...Very well. If you insist so strongly, Father, I have no choice...
+
+@14179
+A few days later... {v0434} called at the retreat of {v0134} to give thanks for arranging the peace.
+
+@14180
+I, {v0434}, cannot thank you enough for your trouble this time.
+
+@14181
+Welcome. Come, come in.
+
+@14182
+The talks went on in a friendly mood. And yet...
+
+@14183
+My lord, my lord...
+
+@14184
+What is it? You are pale as a ghost. Has something happened?
+
+@14185
+The {v0233} mean to kill us! Behind the residence, drunken soldiers were sharpening their swords.
+
+@14186
+What!... So that is their game. If {v0234} means to act like that, I have my own ideas...
+
+@14187
+The talks ended and it was time for {v0434} to leave. {v0134} and {v0434} walked side by side to the entrance. At that moment!
+
+@14188
+Lord {v0134}! I hear you were plotting to murder me by treachery...!
+
+@14189
+What?... What are you saying... Wh-what! What are you doing!!
+
+@14190
+Hahaha! {v0234}, this is your reward for your petty tricks! Men! Back to the {v0433} lands at once!!
+
+@14191
+{v0434} took {v0134} hostage and fled towards the {v0433} lands. {v0234} heard the news while out hawking, and at once gave chase with his troops.
+
+@14192
+Good, just a little further to my {v0433} lands... Hm? What is that...
+
+@14193
+Father!!
+
+@14194
+{v0234}! Oh, you have brought gunners! Never mind me! Have the soldiers fire!
+
+@14195
+Father...
+
+@14196
+My lord, there is no time to hesitate. Decide at once!
+
+@14197
+Open fire on {v0132} and {v0432}?
+
+@14198
+{v0234}, what are you doing! Do not hesitate! Hesitate now and you will leave trouble for the future!
+
+@14199
+Silence! Be quiet!
+
+@14200
+Father... forgive me... Gunners, forward!!
+
+@14201
+Fire!!!
+
+@14202
+...Ugh, so this is the end... Then I will take {v0134} to hell with me. Die!!
+
+@14203
+Gwah!...
+
+@14204
+Fatheeer!!
+
+@14205
+{v0434} stabbed {v0134} to death, then took his own life. {v0134} had given his life to teach his son {v0234} how harsh this age of war is...
+
+@14206
+Tch...
+
+@14207
+My lord! Are you going to let {v0434} escape!?
+
+@14208
+...I cannot!! I cannot shoot my own father!
+
+@14209
+{v0234}!!!
+
+@14210
+Wahahaha! Now you know, you {v0233} whelp! If you must blame someone, blame yourself! Farewell!!
+
+@14211
+{v0434} escaped into the {v0433} lands with {v0134}. It is said that {v0134} was later cruelly killed by {v0434}...
+
+@14212
+Cold today... Hm? Isn't that {v0134}? What do you want?
+
+@14213
+You must be tired, my lord. Why not soothe your weariness in my bath?
+
+@14214
+Accept {v0132}'s offer?
+
+@14215
+Hmm... Your bath is the talk of the household, I recall. Very well, I will take you up on it.
+
+@14216
+Then, to my house at once...
+
+@14217
+Oh! A splendid bath! Now then...
+
+@14218
+A moment, please. First, let me check the water.
+
+@14219
+Ugh... Hurry up.
+
+@14220
+Hmmm...
+
+@14221
+Hey! {v0134}! Hurry up!
+
+@14222
+Hmm... That should do. Just the right temperature. Enjoy yourself. I will be by the stove.
+
+@14223
+Right, in I go!!
+
+@14224
+!......!?...... C-c-c-cold!!! {v0134}!!
+
+@14225
+Wahahaha! How do you like a cold bath? Now, by your leave.
+
+@14226
+woman
+
+@14226.1
+man
+
+@14227
+...And so {v0132} ran away from the {v0233}. What a {C14226} for mischief!
+
+@14228
+Oh, quite right... Wait, I won't fall for your pranks again!!
+
+@14229
+Tch, found out!
+
+@14230
+{v0134}, what do you want?
+
+@14231
+You must be weary from your daily duties. How about a game for a change of mood?
+
+@14232
+Oh, I was just itching for a game. Bring the go board, quickly.
+
+@14233
+Before that! Just playing is no fun. How about the winner gives the loser one flick on the wrist?
+
+@14234
+Fine! Fine, I said, now bring the go board!
+
+@14235
+As you wish... ... Thank you for waiting. Well, shall we begin...
+
+@14236
+...I yield. You are strong indeed, my lord. Go ahead, then.
+
+@14237
+Right, here it comes.
+
+@14238
+Ow, ow, ow... My lord, how about another game?
+
+@14239
+Oh, I will play you as often as you like.
+
+@14240
+...Hmm, I yield. {v0134}, you are quite good. Go ahead, then.
+
+@14241
+Heaven forbid! To flick my own lord would be the height of disloyalty!
+
+@14242
+What are you saying! Even in play, a promise must be kept! Come on, quickly.
+
+@14243
+Is that so... Then, by your leave...
+
+@14244
+Gwah!... ...{v0134}!
+
+@14245
+Wahahaha! How did you like my flick? Now, by your leave.
+
+@14246
+One New Year... a feast was held at {v0238}, the seat of {v0232}, to celebrate the new year.
+
+@14247
+Whew... hic... {v0134}! Where is {v0134}!
+
+@14248
+You called, my lord?
+
+@14249
+...Whew... Th-there was a big cup somewhere. Bring it here.
+
+@14250
+As you command. ... Thank you for waiting.
+
+@14251
+Good, good! Well done! Now, is there anyone who will drink sake from this cup? ...
+
+@14252
+... Wh-what's this! Is there no one!? You're spoiling the fun! ...{v0134}! Do you want to try?
+
+@14253
+...My lord, there are limits even to jests.
+
+@14254
+Wh-what!? ...hic... {v0134}! You d-dare... whew... refuse my order!?
+
+@14255
+N-no... it is not that, my lord.
+
+@14256
+Right, I've got it! ...hic... If you can drain this cup, I will give you anything you want!
+
+@14257
+My lord, a samurai does not go back on his word, does he? Then I would like the famous spear Nomitori, which you treasure. May I?
+
+@14258
+Nomitori! Come to think of it, you have long wanted it. Whew... It's yours! Now... hic... drink!
+
+@14259
+Then... here I go. Gulp, gulp... gulp... gulp... gulp... gulp...
+
+@14260
+......... ...... ... Phew...
+
+@14261
+Oh! Splendid, {v0134}!! As promised, Nomitori is yours!
+
+@14262
+Thank you, my lord! I am most grateful!
+
+@14263
+And so {v0134} won the famous spear Nomitori.
+
+@14264
+{v0134}'s feat of drinking was handed down to later ages in the folk song "Kuroda-bushi"...
+

@@ -1,0 +1,984 @@
+@24000
+Month {v66}, {v65}: the {v3d32} clan achieved its goal of taking on men of military talent.
+
+@24001
+Congratulations. The talent you sought has finally gathered!
+
+@24002
+Mm, at last my wish has come true.
+
+@24003
+It was in month {v66} of {v65} that our clan resolved to recruit men of military talent...
+
+@24004
+At the time our house already had fine soldiers, but to save our men's lives and widen the war, I wanted still better commanders.
+
+@24005
+In those days our house had too few who could be trusted with a battle... I thought we could never survive this age of war like that.
+
+@24006
+In those days our house had no one at all who could be trusted with a battle. I thought we could never aim for the realm like that.
+
+@24007
+It was a fine idea. However many soldiers we have, without someone to lead them they are only a rabble.
+
+@24008
+But now things are different. With {v0334}, {v0434} and others, we have more men we can trust with troops.
+
+@24008.1
+Mm... but now things are different. With {v0334}, {v0434} and others, we have more men we can trust with troops!
+
+@24009
+We too look forward to their feats with the spear.
+
+@24010
+Then call the two of them.
+
+@24012
+I have come as summoned.
+
+@24013
+I am here.
+
+@24014
+Our clan has many obstacles to remove. I will entrust troops to you both, and I want you to fight like raging lions.
+
+@24015
+That is why I serve you. Leave it to me. I shall live up to your hopes without fail.
+
+@24016
+You need not worry. I shall win the greatest reward in all the {v0136}.
+
+@24017
+How very reassuring. I expect great things!
+
+@24020
+It was in month {v66} of {v65} that I resolved to recruit men of military talent...
+
+@24021
+At last my wish has come true. {v0234}, let us summon {v0334}.
+
+@24022
+Month {v66}, {v65}: the {v3d32} clan achieved its goal of taking on men skilled in governance.
+
+@24023
+Congratulations. The talent you sought has finally gathered.
+
+@24024
+Mm, at last my wish has come true.
+
+@24025
+It was in month {v66} of {v65} that our clan resolved to recruit men skilled in governance...
+
+@24026
+At the time our house already had fine administrators, but thinking of the days when our lands had grown, I felt we needed many more.
+
+@24027
+In those days our house had too few fine administrators. I thought we could never govern a province like that.
+
+@24028
+In those days our house had no fine administrators at all. I thought we could never govern a province like that.
+
+@24029
+Just so. Whether to run our lands or to deal with other houses, we need people skilled in governance.
+
+@24030
+With {v0334}, {v0434} and others, our house now has people we can trust with governance. You have searched well. Now, call the two of them.
+
+@24032
+I have come as summoned.
+
+@24033
+I am here.
+
+@24034
+Mm. From now on I need you not only to run our lands, but also to deal with other houses and the Court, and much more besides.
+
+@24035
+At times you may have to go alone into an enemy castle, but do your utmost for the {v0136}. You are the ones I rely on.
+
+@24036
+Such gracious words. I will work myself to the bone.
+
+@24037
+You need not worry. Leave it to us. We shall live up to your hopes without fail.
+
+@24038
+How very reassuring. I expect great things!
+
+@24041
+It was in month {v66} of {v65} that I resolved to recruit men skilled in governance...
+
+@24042
+At last my wish has come true. {v0234}, let us summon {v0334}.
+
+@24043
+Month {v66}, {v65}: the {v3d32} clan achieved its goal of taking on men of keen intellect.
+
+@24044
+Congratulations. The talent you sought has finally gathered.
+
+@24045
+Mm, at last my wish has come true. {C184}, it is as if I had gained Zhang Liang on top of Taigong Wang!
+
+@24046
+It was in month {v66} of {v65} that our clan resolved to recruit men of keen intellect...
+
+@24047
+At the time our house already had clever minds. But from now on wars will be won by scheming, and we still need more talent.
+
+@24048
+In those days our house had too few clever minds. I thought we could never survive this age of trickery like that.
+
+@24049
+In those days our house had no clever minds at all. I thought we could never survive this age of trickery like that.
+
+@24050
+Just so. In times when one cannot blink without being robbed, no one will win the realm by strength alone.
+
+@24051
+With {v0334}, {v0434} and others, our house now has people we can trust with scheming. You have searched well. Now, call the two of them.
+
+@24053
+I have come as summoned.
+
+@24054
+I am here.
+
+@24055
+Mm. From now on I need you to work as the two wheels of the {v0136}. I am counting on you!
+
+@24056
+Such gracious words. I will work myself to the bone.
+
+@24057
+Leave it to us. We shall live up to your hopes without fail.
+
+@24058
+How very reassuring. I expect great things!
+
+@24061
+It was in month {v66} of {v65} that I resolved to recruit men of keen intellect...
+
+@24062
+At last my wish has come true. {v0234}, let us summon {v0334}.
+
+@24063
+Month {v66}, {v65}: the {v3d32} clan held a grand tea ceremony.
+
+@24064
+Congratulations, {C14}. The day has come at last. Looking back, so much has happened...
+
+@24064.1
+Congratulations, {C14}. At last we have been able to greet this day. Looking back, so much has happened...
+
+@24065
+It was in month {v66} of {v65} that our clan set the goal of holding a tea ceremony...
+
+@24066
+At the time our house already had many tea masters and all manner of tea utensils, and the tea ceremony was close at hand.
+
+@24067
+In those days our house had few who loved tea and few tea utensils. But now...
+
+@24068
+In those days the love of tea had not spread in our house, and we had no time to spare. But I always thought, one day...
+
+@24069
+Your wishes were understood, {C14}, and at last, in month {v66} of {v65}, as many as 10 tea masters had gathered around you.
+
+@24070
+...So they had. You have searched well, {C183}. Thanks to you we can hold a grand tea ceremony.
+
+@24070.1
+Mm... So they had. You have done well to find so many tea masters, {C183}. You have my thanks.
+
+@24071
+Gracious words. But this is thanks to the virtue of {C14}, who cherished the heart even in this age of chaos.
+
+@24072
+So you understood. In an age like this, brute force alone will not do. Now, let us begin at once.
+
+@24072.1
+So you understood. In an age like this, brute force alone will not do. Now, let us begin at once.
+
+@24073
+...\nYes...\n...Please.
+
+@24073.1
+...\nMm...\n...Please.
+
+@24074
+Ah, delicious... Just what one would expect of {C13}.
+
+@24074.1
+Ah, good... Just what one would expect of {C13}.
+
+@24075
+Quite so... It enriches the spirit. Now, my turn.
+
+@24076
+Yes. Then I shall partake.
+
+@24076.1
+Mm. Then I shall have some.
+
+@24077
+And so time flowed gently by at the tea ceremony held by the {v0136}.
+
+@24078
+That must have been a welcome change. Keep serving the {v0136} clan well! Next time, I count on you on the battlefield.
+
+@24078.1
+That was a fine change of air. Keep serving the {v0136} clan well! Next time, I count on you on the battlefield!
+
+@24080
+Month {v66}, {v65}: the {v3d32} clan held a tournament.
+
+@24081
+Congratulations, {C14}. The day has come at last. Looking back, so much has happened...
+
+@24081.1
+Congratulations, {C14}. At last we have been able to greet this day. Looking back, so much has happened...
+
+@24082
+It was in month {v66} of {v65} that our house set the goal of holding a tournament...
+
+@24083
+At the time our house already had many swordsmen, and the tournament was close at hand.
+
+@24084
+In those days our house had few who could be called masters of the sword. But now...
+
+@24085
+In those days our house had as many swordsmen as any other house.
+
+@24086
+And at last, in month {v66} of {v65}, as many as 5 swordsmen had gathered around {C14}.
+
+@24087
+...So they had. You have searched well, {C183}. Thanks to you we can hold a grand tournament.
+
+@24087.1
+Mm... So they had. You have done well to find so many masters of the sword, {C183}. You have my thanks.
+
+@24088
+Gracious words. But this too is owed entirely to the virtue of {C14}.
+
+@24089
+{C184}, I shall try not to betray your trust. Now, let the bouts begin at once.
+
+@24089.1
+{C184}, I must not betray that trust. Now, let the bouts begin at once.
+
+@24090
+Here I come!
+
+@24090.1
+I come...
+
+@24090.2
+Have at you! Hah! Take that!
+
+@24091
+Come at me! Yes!!
+
+@24091.1
+Hmph...
+
+@24091.2
+Right, come at me! Hmph! Hyah!
+
+@24092
+Oh, just what I would expect of {C15}...
+
+@24092.1
+Ohh, just what I would expect of {C15}...
+
+@24093
+Mm, splendid...
+
+@24094
+And so the tournament held by the {v0136} came to a rousing end.
+
+@24095
+Now our clan's martial might will be known. Keep serving the {v0136} clan well! I am counting on you.
+
+@24095.1
+Now our clan's martial might will be known. Keep serving the {v0136} clan well! I am counting on you!
+
+@24097
+Month {v66}, {v65}: the {v0136} clan finished developing all the land it holds in {v6f}.
+
+@24098
+Congratulations, {C14}. You have finally achieved your goal.
+
+@24099
+For some time now I have put all my effort into developing our lands, and it has been worth it.
+
+@24100
+It was in month {v66} of {v65} that our house set itself the goal of developing {v6f}...
+
+@24101
+So it was. Rather than invade other houses, we were to build up our own lands first.
+
+@24102
+In those days our lands still had much ground left untouched.
+
+@24103
+But we tilled the fields and built up the towns, and now the land has grown rich indeed.
+
+@24104
+Indeed. Thanks to your hard work, {v6f} Province is now hardly recognisable.
+
+@24104.1
+Just so. Thanks to your hard work, {v6f} Province is now hardly recognisable.
+
+@24105
+Surely no other province is as prosperous as this.
+
+@24106
+Still, I cannot be content with making only {v6f} prosperous.
+
+@24106.1
+But making {v6f} alone prosperous is not enough for me.
+
+@24107
+I want to rule many more provinces and build them up so the people may live in ease.
+
+@24108
+Just as you say, my lord. For the sake of a people worn out by war, someone like {C14} must rule Japan.
+
+@24109
+So it is. To that end I too mean to work as hard as I can. I am counting on you all.
+
+@24109.1
+Just so. To that end I mean to do my utmost. I am counting on you all.
+
+@24110
+For some time now I have put all my effort into developing our lands, and it has been worth it.
+
+@24111
+Month {v66}, {v65}: the {v3d32} clan's rice stores passed {v67}.
+
+@24112
+{C14}, our clan's stores of provisions have grown quite plentiful.
+
+@24113
+The storehouses are overflowing with rice!
+
+@24114
+This too is thanks to the hard work of you, my vassals.
+
+@24115
+You are too kind. It is entirely the fruit of your wise rule, {C14}.
+
+@24116
+We first made it our goal to store up ample rice.
+
+@24117
+A wise decision indeed. Thanks to it, our people can now live without fear of hunger.
+
+@24118
+Besides the harvest from the fields, we bought rice from merchants, and our stores grew richer and richer.
+
+@24119
+Be prepared and have no regrets. No one who neglects the rice stores can survive this age of war.
+
+@24119.1
+Be prepared and have no regrets, they say. No one who neglects the rice stores can survive this age of war.
+
+@24120
+It is just as you say. Those who make war day after day with nothing in store will bring about their own ruin.
+
+@24121
+As they say, no one fights well on an empty stomach.
+
+@24122
+At any rate, we need not worry about rice for a while. We may march out, or build up our lands further.
+
+@24122.1
+Mm, at any rate, we need not worry about rice for a while. We may march out, or build up our lands further.
+
+@24123
+Yes, sir! We vassals too mean to work ever harder for the {v0236}.
+
+@24124
+I am counting on you from here on too, {C183}.
+
+@24124.1
+I am counting on you from here on, {C183}!
+
+@24125
+Goal achieved! Be prepared and have no regrets. No one who neglects the rice stores can survive this age of war.
+
+@24125.1
+Goal achieved! Be prepared and have no regrets, they say. No one who neglects the rice stores can survive this age of war.
+
+@24126
+At any rate, no worries about rice for a while. We may march out, or build up our lands further.
+
+@24126.1
+At any rate, no worries about rice for a while. We may march out, or build up our lands further.
+
+@24127
+Month {v66}, {v65}: the {v3d32} clan's troops passed {v67}.
+
+@24128
+Congratulations, {C14}. You have finally achieved your goal.
+
+@24129
+All this time spent building up our forces has been worth it.
+
+@24130
+Our house first made it a goal to raise ample troops.
+
+@24131
+So we did. The plan was to build up our forces until the right time came.
+
+@24132
+To that end we built many villages around our castle towns, so that as many people as possible would come.
+
+@24133
+Once we had built free markets in our lands, even more people gathered here.
+
+@24134
+So they did... Thanks to that, we were able to raise many troops.
+
+@24134.1
+Mm, so they did... Thanks to that, we were able to raise many troops.
+
+@24135
+With forces like these, we shall not easily be beaten. Is it not time to march out?
+
+@24136
+I was thinking the same thing.
+
+@24136.1
+Mm, I was thinking the same.
+
+@24137
+Now that all is ready, I mean to send out our army at last and claim mastery of the realm.
+
+@24137.1
+Now that all is ready, I mean to send out our army at last and claim mastery of the realm.
+
+@24138
+Yes, my lord! We vassals too mean to fight with all our might for {C14}'s conquest.
+
+@24139
+I am relying on you, {C183}.
+
+@24139.1
+Mm, {C183}, I am relying on you!
+
+@24140
+Goal achieved! All this time spent building up our forces has been worth it.
+
+@24141
+Now that all is ready, shall I send out our army at last and claim mastery of the realm?
+
+@24141.1
+Now that all is ready, shall I send out our army at last and claim mastery of the realm?
+
+@24142
+Month {v66}, {v65}: the {v3d32} clan at last built an ironclad.
+
+@24143
+Congratulations, {C14}. At last we have an ironclad of our own.
+
+@24144
+At last I can behold this ironclad in all its glory.
+
+@24145
+It was in month {v66} of {v65} that our clan set the goal of building ironclads to strengthen its navy...
+
+@24146
+Looking back like this, a great deal happened before we had our ironclad.
+
+@24147
+So it did. We had our share of troubles.
+
+@24148
+Indeed. Ironclads need both naval skill and guns... If either is lacking, they cannot be built.
+
+@24149
+Yes... {v0232}, the master of the navy, and {v0332}, so skilled with guns...
+
+@24149.1
+Mm. {v0232}, the master of the navy, and {v0332}, so skilled with guns...
+
+@24150
+Without those two, we could never have built an ironclad.
+
+@24151
+Just so.
+
+@24152
+But now that our toil has won us an ironclad, I can hardly wait for the next sea battle.
+
+@24152.1
+But now that our toil has won us an ironclad, I can hardly wait for the next sea battle!
+
+@24153
+The castle town of {v0b32} has a port as well, so all is ready for the ironclads to sail.
+
+@24154
+Is that so? Then let us use the full power of our ironclads and advance with irresistible force.
+
+@24154.1
+Good, good. Then let us use the full power of our ironclads and advance with irresistible force.
+
+@24155
+I expect great deeds from you all.
+
+@24155.1
+I expect great deeds from you all!
+
+@24157
+From now on I want to use the full power of these ironclads and advance with irresistible force. {v0234}, I am counting on you.
+
+@24157.1
+From now on I want to use the full power of these ironclads and advance with irresistible force. {v0234}, I am counting on you!
+
+@24159
+Month {v66}, {v65}: the {v3d32} clan raised its prestige to {v6f}, achieving its goal.
+
+@24160
+Congratulations, {C14}. You have finally achieved your goal. Looking back, so much has happened...
+
+@24161
+It was in month {v66} of {v65} that our house set the goal of making the name of the {v0136} known to all Japan...
+
+@24162
+So it was. Back in those days...
+
+@24163
+At the time our house already had the strength to overwhelm all around it.
+
+@24164
+In those days our house was so weak that it could not be compared with those around it.
+
+@24165
+In those days our house was about as strong as those around it... Nothing was certain.
+
+@24166
+From there we went on to fight a great many battles.
+
+@24167
+In war we spread our power smoothly, without losing a single castle.
+
+@24168
+We did slip up once, but apart from that we widened our lands more or less smoothly.
+
+@24169
+At times we were painfully reminded that we are not the only ones who aim for the realm.
+
+@24170
+Yes, so it was.
+
+@24170.1
+Mm, mm.
+
+@24171
+When we were named an enemy of the Court, I wondered what would become of us...
+
+@24172
+Indeed.
+
+@24173
+Still, I never dreamed that ending the alliance with {v6f} would affect us so much.
+
+@24173.1
+Still, I never dreamed that ending the alliance with {v6f} would affect us so much.
+
+@24174
+Indeed... But there is no need for two suns in the sky. Looking back, it was a wise choice...
+
+@24175
+True enough...
+
+@24175.1
+True enough.
+
+@24176
+Being appointed {v6f} did us good as well.
+
+@24177
+I had thought the authority of the Court an empty name by now. How shallow of me.
+
+@24178
+I thought so too. Just what one would expect of {C14}.
+
+@24179
+Our house has already begun to overwhelm all around it.
+
+@24180
+But our house is still weak compared with those around it.
+
+@24181
+At last our clan has grown to stand as an equal of the other clans.
+
+@24182
+...So it is. True indeed. You have worked hard, {C183}.
+
+@24182.1
+Mm... So it is. True indeed. You have followed me well all this way, {C183}.
+
+@24183
+You are too kind.
+
+@24184
+But the fight starts now. Keep serving the {v0136} clan well! I am counting on you.
+
+@24184.1
+But the true fight starts now. Keep serving the {v0136} clan well! I am counting on you!
+
+@24187
+Goal achieved! Now the {v0136} name must be known far and wide.
+
+@24188
+Month {v66}, {v65}: the {v3d32} clan unified {v6f}, achieving its goal.
+
+@24189
+Congratulations, {C14}. You have finally achieved your goal. Looking back, so much has happened...
+
+@24189.1
+Congratulations, {C14}. You have finally achieved your goal. Looking back, so much has happened...
+
+@24190
+It was in month {v66} of {v65} that our house set itself the goal of unifying {v6f}...
+
+@24191
+At the time our house already ruled much of {v6f}, with the strength to overwhelm the other houses.
+
+@24192
+In those days our house held a main castle, but it was still weak.
+
+@24193
+In those days our house did not stand out, but vied fiercely with the others.
+
+@24194
+Just so. I could never have foreseen that things would turn out like this.
+
+@24195
+In this age of war, it is splendid that we achieved our goal without any great struggle.
+
+@24196
+We did slip up once, but we wiped out that shame, and looking back, it was a good lesson.
+
+@24197
+They were tough opponents, and we had some close calls. But we overcame those too.
+
+@24198
+Quite so. I believe it is because each of us fulfilled the task we were given.
+
+@24199
+And at last, in month {v66} of {v65}, we were able to unify {v6f}.
+
+@24200.1
+Mm... So we were. It is all thanks to the work of {C13} and the others.
+
+@24201
+Gracious words, my lord.
+
+@24202
+But we have only just secured our footing. The real contest starts now!
+
+@24203
+With {v6f} as our foothold, let us claim mastery of the realm!
+
+@24204
+Yes, please leave it to us.
+
+@24205
+Yes! That is the spirit. Keep doing your utmost for the {v0136}! I am counting on you.
+
+@24205.1
+Good! That is the spirit. Keep serving the {v0136} clan well! I expect great things!
+
+@24208
+Good! Goal achieved. With {v6f} as my foothold, I shall claim mastery of the realm!
+
+@24209
+Month {v66}, {v65}: the {v3d32} clan destroyed {v6f}.
+
+@24210
+Congratulations, {C14}. You have finally destroyed {v6f}. Looking back, so much has happened...
+
+@24210.1
+Congratulations, {C14}. We have finally been able to destroy {v6f}. Looking back, so much has happened...
+
+@24211
+In month {v66} of {v65}, {v6f}, of all things, issued an order to punish us.
+
+@24212
+So they did. But {C14} did not flinch, and resolved to meet them head on.
+
+@24213
+Well, at that time even I had to steel myself.
+
+@24213.1
+Indeed, at that time even I had to steel myself.
+
+@24214
+In those days {v6f} was more powerful than we were.
+
+@24215
+At the thought of fighting {v6f}, some of our men lost their nerve.
+
+@24216
+In those days our clan was about as strong as {v6f}... Neither side had the advantage.
+
+@24217
+There was no telling which way the contest would go.
+
+@24218
+Though weaker than us, {v6f} dared to defy us.
+
+@24219
+But for all that, the power of the Ikko was still not to be taken lightly.
+
+@24220
+So it was... And then it came to all-out war with {v6f}.
+
+@24220.1
+Hmm... And then it came to all-out war with {v6f}.
+
+@24221
+Once we began to attack their castles, our army was unstoppable.
+
+@24222
+Every castle that we attacked, we took.
+
+@24224
+So {v6f} was never a match for us after all.
+
+@24224.1
+So {v6f} was never a match for us after all.
+
+@24225
+At times we struggled too. The attack on {v6f} gave us some trouble...
+
+@24226
+That was a bitter time. To have to withdraw with {v6f} right before our eyes...
+
+@24227
+It taught us painfully how hard it is to attack a castle.
+
+@24228
+In the end, though, we took {v6f}, and victory was ours.
+
+@24229
+And in the battles with the Ikko uprising we slipped up once, but the rest were complete victories.
+
+@24230
+The Ikko uprising was not much of an opponent either.
+
+@24231
+No, no. It must be that our army was too strong.
+
+@24232
+But there were also times we were beaten by the Ikko uprising...
+
+@24233
+It is hard indeed to go on winning every battle.
+
+@24234
+In the end, though, our army overwhelmed the enemy, and victory was ours.
+
+@24235
+So even {v6f} was no match for us.
+
+@24235.1
+So even {v6f} was no match for us.
+
+@24236
+The attacks of {v6f} were fierce. They even took {v70} from us.
+
+@24237
+A chill ran down my spine then. To think that {v6f} would fall...
+
+@24238
+I still cannot forget the humiliation of that day.
+
+@24239
+But in the end even {v6f} went down on its knees before us.
+
+@24240
+It was certainly no easy war. But whoever the enemy may be, those who block my road to mastery must be destroyed.
+
+@24240.1
+It was certainly no easy war. But whoever the enemy may be, those who block my road to mastery must be destroyed!
+
+@24241
+In any case, we have succeeded in destroying {v6f}.
+
+@24242
+With one hard foe destroyed, our clan has gained momentum.
+
+@24243
+I too mean to strive for still greater advances. I count on you, {C183}.
+
+@24243.1
+I too mean to strive for still greater advances. I count on you, {C183}!
+
+@24245
+With one hard foe destroyed, our clan has gained momentum. Let us keep going at this pace.
+
+@24246
+Month {v66}, {v65}: the {v3d32} clan brought the whole land under its rule and unified Japan.
+
+@24247
+Congratulations. The day we have waited for has come at last.
+
+@24248
+Yes, at last we have been able to end the wars.
+
+@24248.1
+Mm, we have put an end to this long, long age of war!
+
+@24249
+Please look. The people of the castle town are celebrating too!
+
+@24250
+{C192}, so they are. ...It is a fine thing... I will never let that age return!
+
+@24251
+Of course. What comes next is what matters.
+
+@24252
+Of course. What comes next is what matters. Still, so much has happened.
+
+@24253
+So it has.
+
+@24254
+The great battle with {v6f}... That was a great victory.
+
+@24255
+Both armies thrown together in the fight... It was truly the battle that decided the realm.
+
+@24256
+It is all thanks to the work of everyone.
+
+@24257
+Your words are more than I deserve.
+
+@24258
+The great battle with {v6f}... I never thought it would end like that.
+
+@24259
+We were certainly uneasy then, but we recovered well. Our constant preparation bore fruit.
+
+@24260
+Indeed.
+
+@24261
+There were battles at sea as well.
+
+@24262
+I was glad that we fought them so well.
+
+@24262.1
+It was good that we fought them so well.
+
+@24263
+I was never good at fighting on the water...
+
+@24264
+So it was.
+
+@24265
+Our last siege was that of {v6f}.
+
+@24266
+The fate of the realm was already settled, but they resisted fiercely to the end.
+
+@24266.1
+The fate of the realm was already settled, but they resisted fiercely to the end.
+
+@24267
+Yes. The sieges cost many lives, and they were hard to bear...
+
+@24268
+Speaking of fierce resistance, we fought many houses for the realm, but the fight at {v6f} was a real struggle.
+
+@24269
+It was a hard fight indeed. But thanks to everyone we broke them!
+
+@24269.1
+They were a tough enemy indeed. But the harder the struggle, the greater the joy when it fell.
+
+@24270
+{v70}, who gave us so much trouble, came to understand my ambition too, and aimed for the realm with us as one of the {v0136}.
+
+@24272
+Now it all seems so very long ago.
+
+@24273
+Speaking of things I cannot forget, there was that day. The day {C14} became leader of all the warrior houses.
+
+@24274
+So it was. It was the moment our work was recognised. I will build a fine shogunate and not betray their hopes!
+
+@24275
+Let us build an age of peace.
+
+@24276
+But we must not forget that there were those, like {v6f}, who gave their lives on the way here...
+
+@24277
+Quite so. They always fought like raging lions. Surely they are rejoicing in the next world to see this day.
+
+@24278
+I hope so.
+
+@24278.1
+I hope so.
+
+@24279
+But I did a cruel thing to {v0234}, even if it was for the good of our house. Forgive me...
+
+@24280
+{C14}, what are you saying? I am happy to have been of even a little use to our house and to the peace of Japan.
+
+@24281
+I see...
+
+@24281.1
+Mm, I see...
+
+@24282
+{C14}, {v0332} has come to offer congratulations.
+
+@24283
+This is a truly joyous occasion. All of the {v0136} clan offer you our heartfelt congratulations.
+
+@24284
+You have come a long way. I entrust {v6f} to {C15}, so I count on you from now on too.
+
+@24284.1
+Mm, you have come a long way. I entrust {v6f} to {C15}, so I count on you from now on too!
+
+@24285
+{C189} Leave it to us. For {C14}, all of us in the {v0136} shall work together as one.
+
+@24286
+{C14}, an envoy has arrived from the Imperial Palace with congratulations.
+
+@24287
+You have done well to bring peace to Japan. His Majesty too is pleased.
+
+@24288
+Gracious words.
+
+@24289
+Never forget His Majesty, and keep doing your utmost for the peace of the Empire.
+
+@24290
+As His Majesty commands!
+
+@24291
+And so the age of war, which had seemed to go on for ever, was brought to a close by the hand of {v0132}.
+

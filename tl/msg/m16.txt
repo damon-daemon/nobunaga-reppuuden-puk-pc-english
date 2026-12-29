@@ -1,0 +1,267 @@
+@16000
+{v6f} is born
+
+@16001
+{v6f} comes of age
+
+@16002
+A son, {v6f}, is born
+
+@16003
+Princess {v6f} is born
+
+@16004
+Princess {v6f} becomes an officer
+
+@16005
+Princess {v6f} comes of age
+
+@16006
+{v6f} comes of age
+
+@16007
+Adopted son {v6f} comes of age
+
+@16008
+{v70} of the {v6f} dies of illness
+
+@16009
+Princess {v6f} dies of illness
+
+@16010
+{v70}, head of the {v6f}, dies of illness
+
+@16011
+{v6f} becomes head of the clan
+
+@16012
+Ronin {v6f} raises a banner at {v70}
+
+@16013
+The {v6f} are restored at {v70}
+
+@16014
+{v6f} goes over to {v70}
+
+@16015
+{v6f} flees
+
+@16016
+{v6f} goes over to {v70} with a corps
+
+@16017
+{v6f} turns independent power at {v70}
+
+@16018
+{v6f} becomes independent at {v70}
+
+@16019
+{v6f} goes over to {v70} with a castle
+
+@16020
+{v6f} comes over from {v70}
+
+@16021
+{v70} of the {v6f} comes over with a corps
+
+@16022
+{v6f} comes over from {v70} with a castle
+
+@16023
+The Court withdraws its order to punish
+
+@16024
+The Court withdraws its order to punish from {v6f}
+
+@16025
+The Court withdraws its imperial permit
+
+@16026
+The Court withdraws its imperial permit from {v6f}
+
+@16027
+{v6f} goes over to {v70}
+
+@16028
+{v6f} comes over from {v70}
+
+@16029
+The independent power led by {v6f} submits
+
+@16030
+{v6f} unifies Japan
+
+@16031
+{v6f} brings every daimyo under its banner
+
+@16032
+An Ikko uprising breaks out in {v6f}
+
+@16033
+{v6f} is destroyed
+
+@16034
+{v70} becomes a daimyo at {v6f}
+
+@16035
+{v70} turns independent power at {v6f}
+
+@16036
+{v70}, head of the {v6f}, falls in battle
+
+@16037
+{v6f} falls in battle
+
+@16038
+{v6f} comes over to us in battle
+
+@16039
+{v6f} goes over to the enemy in battle
+
+@16040
+Victory over {v6f} at sea
+
+@16041
+Victory over {v70} in a great battle at {v6f}
+
+@16042
+Defeat by {v6f} at sea
+
+@16043
+Defeat by {v70} in a great battle at {v6f}
+
+@16044
+Victory over the Ikko uprising in a great battle at {v6f}
+
+@16045
+Defeat by the Ikko uprising in a great battle at {v6f}
+
+@16046
+Took {v70}, branch castle of {v6f}
+
+@16047
+Took {v6f} from an independent power
+
+@16048
+Took {v70}, main castle of {v6f}
+
+@16049
+Withdrew for now from branch castle {v6f}
+
+@16050
+Withdrew for now from main castle {v6f}
+
+@16051
+Failed to take {v70}, branch castle of {v6f}
+
+@16052
+Failed to take {v6f} from an independent power
+
+@16053
+Failed to take {v70}, main castle of {v6f}
+
+@16054
+Branch castle {v70} falls to {v6f}
+
+@16055
+Main castle {v70} falls to {v6f}
+
+@16056
+Branch castle {v70} held against {v6f}
+
+@16057
+Main castle {v70} held against {v6f}
+
+@16058
+{v70}, head of the {v6f}, is beheaded
+
+@16059
+{v6f} is beheaded
+
+@16060
+Alliance made with {v6f}
+
+@16061
+Alliance offered by {v6f} accepted
+
+@16062
+Princess {v70} marries into {v6f}
+
+@16063
+Princess {v70} comes as a bride from {v6f}
+
+@16064
+Alliance with {v6f} broken
+
+@16065
+{v6f} breaks the alliance
+
+@16066
+{v6f} submits when urged to
+
+@16067
+{v6f} forces {v70} to submit
+
+@16068
+Forced by threats to submit to {v6f}
+
+@16069
+The independent power led by {v6f} is won over
+
+@16070
+{v70} of the {v6f} is assassinated
+
+@16071
+{v6f} is assassinated by an unknown hand
+
+@16072
+{v70} of the {v6f} promises to turn for us
+
+@16073
+{v70} of the {v6f} promises to rebel
+
+@16074
+The Court issues an order to punish
+
+@16075
+The Court issues an order to punish {v6f}
+
+@16076
+Declared an enemy of the Court
+
+@16077
+{v6f} is declared an enemy of the Court
+
+@16078
+No longer an enemy of the Court
+
+@16079
+{v6f} is no longer an enemy of the Court
+
+@16080
+{v6f} becomes Regent
+
+@16081
+Appointed {v6f}
+
+@16082
+Princess {v70} marries {v6f}
+
+@16083
+{v70}, head of the {v6f}, retires
+
+@16084
+{v6f} is adopted
+
+@16085
+Fall of the Muromachi shogunate
+
+@16086
+{v6f} builds {v71} in {v70}
+
+@16087
+{v70} is built in {v6f}
+
+@16088
+The age of war goes on in the Power-Up Kit
+

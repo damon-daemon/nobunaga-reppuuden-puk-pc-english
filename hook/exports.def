@@ -1,0 +1,5 @@
+LIBRARY koeidev.dll
+EXPORTS
+CheckMemory = koeidevj.CheckMemory @1
+GetStdStatus = koeidevj.GetStdStatus @2
+SetStdStatus = koeidevj.SetStdStatus @3

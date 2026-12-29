@@ -1,0 +1,813 @@
+@20000
+Month {v66}, {v65}: the {v3d32} clan unified {v6f}.
+
+@20001
+Good! Goal achieved. Now, what shall the next goal be?
+
+@20002
+Month {v66}, {v65}: the {v3d32} clan unified {v6f}.
+
+@20003
+Congratulations, {C14}. You have finally achieved your goal. Looking back, so much has happened...
+
+@20003.1
+Congratulations, {C14}. You have finally achieved your goal. Looking back, so much has happened...
+
+@20004
+So it has, {C13}. I have given you a great deal of trouble too...
+
+@20004.1
+So it has, {C13}. I have given you a great deal of trouble too...
+
+@20005
+In month {v66} of {v65}, our clan set itself the goal of unifying {v6f}.
+
+@20006
+Yes.
+
+@20006.1
+Mm.
+
+@20007
+By then the {v0236} clan was already a house of renown in {v6f}, and it set out to take the {v70} remaining castles.
+
+@20008
+And then you took {v70}, the only place in {v6f} not yet ours, from {v71}, and so we come to this day.
+
+@20009
+{v6f} was already in the hands of us, the {v0136}... but now it is unified completely.
+
+@20009.1
+No power in {v6f} could stand against us, the {v0136}, any more... but now {v6f} is unified completely.
+
+@20010
+And of all the castles we attacked, we took every one without a single defeat...
+
+@20011
+In those days our army truly had no equal.
+
+@20011.1
+In those days our army did not know defeat.
+
+@20012
+And there was the time {v70} was taken from us for a while by {v71}...
+
+@20013
+That battle was a truly bitter one for us.
+
+@20014
+And there were times when other provinces took castles such as {v6f} from us...
+
+@20015
+The humiliation of that day... I have not forgotten it even now...
+
+@20016
+And there were castles such as {v6f} that we could not take for so long...
+
+@20017
+But when {v70} was taken before we could spread our power in {v6f}, we could not help but feel a touch of unease.
+
+@20018
+That time, it seems, many cried that our house was finished...
+
+@20019
+So they did... I too had a hard time calming my men.
+
+@20020
+But after that we knew no defeat, and took one castle after another...
+
+@20021
+After that, too, we lost a siege now and then...
+
+@20021.1
+On the way here we lost several other sieges as well...
+
+@20022
+And as the first step, in month {v66} of {v65}, we took {v6f}.
+
+@20023
+Looking back, that was the start of our army's great advance...
+
+@20024
+After that we lost no castles, and our power grew with irresistible force...
+
+@20025
+And one after another we took the castles of {v6f}...
+
+@20026
+...We lost some battles, but our own lands were always safe.
+
+@20027
+We had castles taken from us, but somehow we kept on spreading our power...
+
+@20028
+Attacking and being attacked... those were hard days...
+
+@20029
+At the last we took {v70} from {v71} and were able to unify {v6f}...
+
+@20030
+...So it was. You have all worked hard, {C183}.
+
+@20030.1
+Mm... So it was. You have followed me well all this way, {C183}. You have my thanks.
+
+@20031
+Gracious words, my lord.
+
+@20032
+Keep doing your utmost for the {v0136}! I am counting on you.
+
+@20032.1
+Keep doing your utmost for the {v0136}! I am counting on you!
+
+@20033
+Month {v66}, {v65}: the {v3d32} clan unified {v6f}.
+
+@20034
+Congratulations, {C14}. Looking back, much has happened, but at last the goal is achieved.
+
+@20034.1
+Congratulations, {C14}. Looking back, there was much along the way, but at last you have achieved the goal.
+
+@20035
+It was in month {v66} of {v65}, I believe, that our clan set itself the goal of unifying {v6f}.
+
+@20036
+{v65} months to achieve the goal... I think I acted swiftly, if I say so myself.
+
+@20037
+But when {v6f} was taken from us on the way, to be honest, I wondered what would become of us...
+
+@20038
+{C184}, so it was. But we soon recovered, and after that we spread our power smoothly without losing a castle.
+
+@20039
+Just what one would expect of {C14}.
+
+@20040
+Just so. Starting with {v70}, we had such force that no one in {v6f} could stand against us.
+
+@20041
+No, it is all thanks to {C13} and the others.
+
+@20042
+Gracious words, my lord.
+
+@20043
+Keep doing your utmost for the {v0136}! I am counting on you.
+
+@20043.1
+Keep doing your utmost for the {v0136}! I am counting on you!
+
+@20044
+It took {v65} months to achieve the goal... One could call it long, yet it also seems short.
+
+@20045
+I believe one could say it went smoothly.
+
+@20046
+It is true that {v6f} was taken from us for a while, but victory and defeat are part of war.
+
+@20047
+Mm. I shall take {v6f} as a lesson and pay more heed to the defence of our castles.
+
+@20048
+A fine idea, I believe. Please command me as you wish.
+
+@20049
+Since taking {v70}, you have unified {v6f} without once losing a main castle. Just what one would expect of {C14}.
+
+@20050
+So it is. You have followed me well all this way, {C183}. I count on you from now on too.
+
+@20050.1
+Mm... So it is. You have followed me well all this way, {C183}. I count on you from now on too.
+
+@20052
+{v65} months to achieve the goal... That took a good long while.
+
+@20053
+That is true, but {v6f} did give us a great deal of trouble.
+
+@20054
+It did indeed. It was month {v66} of {v65} when we took {v6f} at last. What a struggle that was.
+
+@20055
+But the struggle was worth it, and we achieved our goal. You have worked hard, {C183}. Let me thank you.
+
+@20055.1
+But the struggle was worth it, and we achieved our goal. You have worked hard, {C183}. My thanks to you.
+
+@20056
+Just so. Haste is dangerous, but they also say speed is precious in war. Caution is all very well, and yet...
+
+@20057
+It is as {C13} says. Time has its limits. We must be a little quicker to seize our chances...
+
+@20057.1
+It is as {C13} says. Time has its limits. We must be a little quicker to seize our chances.
+
+@20058
+There is still much ahead of us.
+
+@20059
+That is certainly true. Then keep doing your utmost for the {v0136}! I am counting on you.
+
+@20059.1
+That is certainly true. Then keep doing your utmost for the {v0136}! I am counting on you!
+
+@20061
+Month {v66}, {v65}: the {v3d32} clan unified {v6f}, the last region still remaining.
+
+@20062
+{C14}, first of all, congratulations on achieving your goal.
+
+@20063
+It was in month {v66} of {v65} that our clan set itself the goal of unifying {v6f}.
+
+@20064
+By then {v6f} was the only land left for our house to take...
+
+@20065
+So it was. And then at last...
+
+@20066
+At the time there were still lands other than {v6f} left for us to take...
+
+@20067
+So there were. But you took all the other lands before reaching the goal, and then at last...
+
+@20068
+Month {v66}, {v65}: the {v3d32} clan drove the {v6f} to ruin.
+
+@20069
+Congratulations, {C14}. You have finally achieved your goal. Looking back, so much has happened...
+
+@20069.1
+Congratulations, {C14}. You have finally achieved your goal. Looking back, so much has happened...
+
+@20070
+It was in month {v66} of {v65} that our house set itself the goal of defeating the {v6f}...
+
+@20071
+So it was. Back in those days...
+
+@20072
+At the time, our clan already had the strength to overwhelm the {v6f}.
+
+@20073
+In those days our house was so weak that it could not be compared with the {v6f}.
+
+@20074
+In those days our house was about as strong as the {v6f}... Nothing was certain.
+
+@20075
+But the force of the times is a fearsome thing... Strange to say, whenever we fought the {v6f}, victory was always ours.
+
+@20076
+We did slip up once, but apart from that, whenever we fought the {v6f}, victory was always ours.
+
+@20077
+They were tough opponents, and we were beaten many times.
+
+@20078
+And at last, in month {v66} of {v65}, we took {v70}, the last stronghold of the {v6f}, and destroyed them.
+
+@20079
+And at last, in month {v66} of {v65}, we destroyed the {v6f}.
+
+@20080
+But at last, in month {v66} of {v65}, we took {v70}, the last stronghold of the {v6f}, and destroyed them.
+
+@20081
+Our struggles were rewarded.
+
+@20082
+{v70}, who gave us so much trouble, is no longer of this world...
+
+@20083
+{v70}, who gave us so much trouble... where might that one be wandering now...?
+
+@20084
+{v70}, who gave us so much trouble, was moved by your ambition, my lord, and is now one of us in the {v0136}.
+
+@20085
+...So it was. You have all worked hard, {C183}.
+
+@20085.1
+Mm... So it was. You have followed me well all this way, {C183}. You have my thanks.
+
+@20086
+Gracious words, my lord.
+
+@20087
+Keep doing your utmost for the {v0136}! I am counting on you.
+
+@20087.1
+Keep doing your utmost for the {v0136}! I am counting on you!
+
+@20089
+Leave it to us.
+
+@20090
+Good! A tough enemy destroyed and our goal achieved. Let us meet the next one with the same force.
+
+@20091
+Month {v66}, {v65}: the {v3d32} clan succeeded in taking {v70} in {v6f}.
+
+@20092
+Congratulations, {C14}. You have finally achieved your goal. Looking back, so much has happened...
+
+@20092.1
+Congratulations, {C14}. You have finally achieved your goal. Looking back, so much has happened...
+
+@20093
+It was in month {v66} of {v65} that our house set itself the goal of taking {v70} in {v6f}...
+
+@20094
+{v70} in {v6f} was a stronghold famed far and wide... The road to taking it looked steep.
+
+@20095
+{v70} in {v6f} was known as a stronghold, but by then its glory had faded, and it seemed that taking it would not need much time.
+
+@20096
+{v70} in {v6f} was known as a stronghold, but by then its walls had crumbled and it was said to be easy prey. It seemed we would soon take it.
+
+@20097
+When {v6f} was taken by {v70}, I feared that our dearest wish had been stolen from us.
+
+@20098
+We had to take many castles to reach our goal... but strange to say, we never knew defeat.
+
+@20099
+We had to take many castles to reach our goal... We slipped up once, but the rest went more or less smoothly.
+
+@20100
+We had to take many castles to reach our goal... In our many defeats, I wondered if we would perish halfway...
+
+@20101
+Taking {v70} in {v6f} was hard indeed. Once I all but gave up.
+
+@20102
+Taking {v70} in {v6f} took longer than I expected. At times I grew a little uneasy.
+
+@20103
+We had completely underestimated {v70} in {v6f}. When the enemy resisted so stubbornly, I thought it was all over.
+
+@20104
+It truly was a struggle...
+
+@20105
+And at last, in month {v66} of {v65}, {v6f} was finally in our hands...
+
+@20106
+...So it was. You have all worked hard, {C183}.
+
+@20106.1
+Mm... So it was. You have followed me well all this way, {C183}. You have my thanks.
+
+@20107
+Gracious words, my lord.
+
+@20108
+Keep doing your utmost for the {v0136}! I am counting on you.
+
+@20108.1
+Keep doing your utmost for the {v0136}! I am counting on you!
+
+@20110
+Leave it to us.
+
+@20111
+At last {v6f} has fallen! Goal achieved.
+
+@20112
+Month {v66}, {v65}: the {v3d32} clan entered Kyoto and was granted an audience with the {v3e32} Shogun.
+
+@20113
+It is almost time for the audience.
+
+@20114
+I have waited for this. Well then, I go.
+
+@20114.1
+Mm... I have waited for this. Well then, I go.
+
+@20115
+Take care.
+
+@20116
+So you are {v0232}? I am glad that you heard my request.
+
+@20117
+I am {v0132}, my liege. It is a great joy to find you in good health.
+
+@20118
+As you surely know, Japan is in utter turmoil. This is due to my own lack of virtue.
+
+@20119
+I wish to calm this troubled age and bring back the peace of old. {v0234}, will you lend me your strength?
+
+@20120
+Such gracious words! I, {v0134}, am overjoyed. Humble as my strength is, I wish to be of service to you, my liege.
+
+@20121
+Good. I am counting on you!
+
+@20122
+Welcome back. How did the Shogun seem?
+
+@20123
+His Highness grieves over this turmoil, and he seemed somewhat weary.
+
+@20124
+As I feared...
+
+@20125
+To set the Shogun's mind at ease, we must all strive our hardest. Lend me your strength, {C218}.
+
+@20125.1
+We must all strive our utmost to set the Shogun's mind at ease. Lend me your strength, {C218}!
+
+@20126
+Yes, Father!!
+
+@20128
+Month {v66}, {v65}: the {v3d32} clan unified the Kinai.
+
+@20129
+It is almost time for the audience.
+
+@20130
+I have waited for this. Well then, I go.
+
+@20130.1
+Mm... I have waited for this. Well then, I go.
+
+@20131
+Take care.
+
+@20132
+I am {v0132}, my liege. It is a great joy to find you in good health.
+
+@20133
+So you are {v0232}? I am glad that you heard my request.
+
+@20134
+I believed the {v0236} would grant my wish, but I never thought you would know no defeat... Your vassals are mighty warriors all.
+
+@20135
+Your praise is a great honour. My men too will be overjoyed to hear those words, my liege.
+
+@20136
+You must have gone through all manner of hardships to get here... You have done well to come. I, {v0134}, thank you from my heart.
+
+@20137
+Your words are most gracious. There could be no better offering to the many soldiers who fell on the battlefield.
+
+@20138
+I must reward you all for your service. ...{v0234}, is there anything you wish for?
+
+@20139
+Carrying out your orders is no more than our duty as your vassals, my liege. We would not dare to ask for a reward.
+
+@20140
+Do not say such a thing. I want you to go on helping me from now on too.
+
+@20141
+...Then I shall think of a reward myself within a few days. Do not dare refuse it. That is an order, understood?
+
+@20142
+...I understand. If you go so far as to say that, I shall gladly accept the reward.
+
+@20143
+...Good! Keep helping me from now on.
+
+@20145
+Welcome back. How did the Shogun seem?
+
+@20146
+He was most delighted with what we have done!
+
+@20147
+From now on we must be the Shogun's support. We will be busier than ever, so lend me your strength, {v0234}.
+
+@20147.1
+From now on we must back the Shogun. We will be busier than ever, so lend me your strength, {v0234}.
+
+@20148
+Yes, my lord!!
+
+@20150
+Month {v66}, {v65}: the {v3d32} clan marched on Kyoto and overthrew the shogunate.
+
+@20151
+Congratulations, {C14}. You have finally achieved your goal. Looking back, so much has happened...
+
+@20151.1
+Congratulations, {C14}. You have finally achieved your goal. Looking back, so much has happened...
+
+@20152
+It was in month {v66} of {v65} that our house set itself the goal of overthrowing the Shogun's house...
+
+@20153
+In those days the Shogun's house relied on us. It pained me somewhat to betray His Highness's trust.
+
+@20154
+In those days our house and the Shogun's house were on more or less good terms.
+
+@20155
+In those days the Shogun's house saw us as an enemy. One false step and we might have been at war at once.
+
+@20156
+That is certainly true.
+
+@20157
+But the force of the times is a fearsome thing... Strange to say, whenever we fought the Shogun's house, victory was always ours.
+
+@20158
+We did slip up once, but apart from that, whenever we fought the Shogun's house, victory was always ours.
+
+@20159
+They were tough opponents, and we were beaten many times.
+
+@20160
+In month {v66} of {v65} we took {v6f}, the last stronghold of the Shogun's house, and brought it to ruin.
+
+@20161
+{v6f}, who gave us so much trouble, is no longer of this world...
+
+@20162
+{v6f}, who gave us so much trouble... where might that one be wandering now...?
+
+@20163
+{v6f}, who gave us so much trouble, came to understand your ambition, my lord, and is now one of us in the {v0136}.
+
+@20164
+In month {v66} of {v65} we took {v0b32}, and Kyoto was in our hands.
+
+@20165
+And in month {v66} of {v65}... we took {v6f}, the last stronghold of the Shogun's house, and finally destroyed it.
+
+@20166
+{v6f}, who gave us so much trouble, is no longer of this world...
+
+@20167
+{v6f}, who gave us so much trouble... where might that one be wandering now...?
+
+@20168
+{v6f}, who gave us so much trouble, came to understand your ambition, my lord, and is now one of us in the {v0136}.
+
+@20169
+And in month {v66} of {v65}... we took {v0b32}, and Kyoto was finally in our hands.
+
+@20170
+...So it was. You have all worked hard, {C183}.
+
+@20170.1
+Mm... So it was. You have followed me well all this way, {C183}. You have my thanks.
+
+@20171
+Gracious words, my lord.
+
+@20172
+Keep doing your utmost for the {v0136}! I am counting on you.
+
+@20172.1
+Keep doing your utmost for the {v0136}! I am counting on you!
+
+@20175
+Goal achieved! We hold the heart of Japan!
+
+@20176
+Month {v66}, {v65}: at the shogunate's request, the {v3d32} clan drove {v6f} to ruin.
+
+@20177
+{C14}!... Th-the Shogun has come to {v0138} in secret!...
+
+@20178
+Wh-what! What are you dawdling for? Show the Shogun in, quickly!
+
+@20178.1
+Wh-what! What are you dawdling for? Show the Shogun in, now!
+
+@20179
+That you should visit so humble a place... I, {v0132}, am truly honoured.
+
+@20180
+{v0234}, do not trouble yourself. I came today to talk of old times. More to the point, you did well to punish {v6f}.
+
+@20181
+Words of thanks from the Shogun himself... I, {v0132}, am deeply moved.
+
+@20182
+It was in month {v66} of {v65}, I believe, that I gave you the secret order to defeat {v6f}...
+
+@20183
+At the time your strength already overwhelmed {v6f}. I thought my wish would soon be granted.
+
+@20184
+At the time you were clearly weaker than {v6f}. Would my wish ever be granted...? To be honest, I was full of worry.
+
+@20185
+At the time you were about as strong as {v6f}... I thought that, as things went, anything might happen.
+
+@20186
+Heaven was on our side. Not once did you fall behind {v6f}. Truly the undefeated corps of the {v0233}.
+
+@20187
+When I was told that you had lost {v6f}... that the great corps of the {v0233} had been beaten... a chill ran down my spine.
+
+@20188
+The one time you slipped up against {v6f}... that the great corps of the {v0233} had been beaten... a chill ran down my spine.
+
+@20189
+When you were beaten by {v6f} again and again, I could not help but wonder if I had misjudged you...
+
+@20190
+Even so, when I was told in month {v66} of {v65} that {v70} had fallen and {v6f} was destroyed, I was glad indeed.
+
+@20191
+But when I was told in month {v66} of {v65} that {v70} had fallen and {v6f} was destroyed, my heart was at ease.
+
+@20192
+But when I was told in month {v66} of {v65} that {v70} had fallen and {v6f} was destroyed, my heart was at ease.
+
+@20193
+When I was told at last, in month {v66} of {v65}, that {v70} had fallen and {v6f} was destroyed, I was beside myself with joy.
+
+@20194
+{v6f}, who gave me so much pain, is no longer of this world... A just reward for tormenting me so.
+
+@20195
+{v6f}, who gave me so much pain, has fled somewhere, I hear. Where might that one be wandering now...?
+
+@20196
+{v6f}, who gave me so much pain, is now one of the {v0236}. It seems the error of those ways was understood at last.
+
+@20197
+Everyone truly worked hard. Surely it is because your will reached them all, my liege.
+
+@20198
+Mm... It is a happy thing. But the wars have not ended. There are still troublemakers everywhere.
+
+@20199
+I may need your strength again. When that time comes, I am counting on you. You alone are my support.
+
+@20200
+Yes, sir! I shall go on working my fingers to the bone for you, my liege.
+
+@20201
+Month {v66}, {v65}: the {v3d32} clan destroyed the shogunate and broke the {v6f} encirclement.
+
+@20202
+Congratulations, {C14}. You have finally achieved your goal. Looking back, so much has happened...
+
+@20202.1
+Congratulations, {C14}. You have finally achieved your goal. Looking back, so much has happened...
+
+@20203
+So many memories come back.
+
+@20204
+It was in month {v66} of {v65} that our house set itself the goal of overthrowing the Shogun's house to break the encirclement...
+
+@20205
+An encirclement it was, but not so many daimyo had answered the call of the Shogun's house. It seemed easy to break.
+
+@20206
+A good many daimyo answered the Shogun's house and became our enemies. I felt I had been taught its power anew.
+
+@20207
+All the daimyo around us had become our enemies... When I heard it, a chill ran down my spine. What would become of us?
+
+@20208
+Indeed, at the time one could not help but feel uneasy.
+
+@20209
+But the force of the times is a fearsome thing... In battle with the Shogun's house and {v6f}, victory was always ours.
+
+@20210
+In battle with the Shogun's house and {v6f} we slipped up only once. Apart from that, victory was always ours.
+
+@20211
+They were tough opponents, and we were beaten many times.
+
+@20212
+Above all, when {v6f} fell to the fierce attack of the Shogun's house in month {v66} of {v65}, I thought it was all over... and yet...
+
+@20213
+In month {v66} of {v65} we took {v6f} from {v70} and showed them what we are made of.
+
+@20214
+In month {v66} of {v65} we took {v6f} from {v70} and broke one corner of the encirclement.
+
+@20215
+In month {v66} of {v65} we took {v6f} from {v70} and broke one corner of the encirclement.
+
+@20216
+That was a great victory.
+
+@20217
+And in month {v66} of {v65}... we took {v6f} and brought down the Shogun's house, the root of the encirclement.
+
+@20218
+And in month {v66} of {v65}... we at last brought down the Shogun's house, the root of the encirclement.
+
+@20219
+And in month {v66} of {v65}... we at last took {v6f} and brought down the Shogun's house, the root of the encirclement.
+
+@20220
+{v70}, who tormented us with secret letters sent to every province, is no longer of this world...
+
+@20221
+{v70}, who tormented us with secret letters sent to every province, has now fled we know not where...
+
+@20222
+{v70}, who tormented us with secret letters sent to every province, is now one of the {v0236}.
+
+@20223
+...So it was. You have all worked hard, {C183}.
+
+@20223.1
+Mm... So it was. You have followed me well all this way, {C183}. You have my thanks.
+
+@20224
+Gracious words, my lord.
+
+@20225
+Keep doing your utmost for the {v0136}! I am counting on you.
+
+@20225.1
+Keep doing your utmost for the {v0136}! I am counting on you!
+
+@20228
+At last the root of the encirclement is cut off. For the {v0136}, it all begins now.
+
+@20229
+Month {v66}, {v65}: {v0132} was appointed {v6f}, {v70}, by the Imperial Court.
+
+@20230
+I am {v0132}. I am most grateful for all your efforts in having me appointed {v6f}.
+
+@20231
+Oh, the lord of the {v0233}? How kind of you to visit so soon. I am glad to see you well.
+
+@20232
+Now that you have come all this way, let us talk of old times. When was it, I wonder...?
+
+@20233
+It was in month {v66} of {v65} that I was asked to recommend you for a title worthy of {v6f}...
+
+@20234
+At the time the Palace already trusted you deeply. I thought your wish would be granted at once.
+
+@20235
+At the time you were not unknown at the Palace. I thought that with a little effort your wish would be heard.
+
+@20236
+At the time your name was hardly known at the Palace. To be honest, I thought you were asking rather too much...
+
+@20237
+Yet I never imagined I would be appointed so soon, only {v65} months later.
+
+@20238
+{v65} months since then. It was worth the wait.
+
+@20239
+{v65} months since then... Once two years had gone by, I did grow uneasy.
+
+@20240
+In any case, to be appointed {v6f} means that you have His Majesty's trust.
+
+@20241
+You must never betray that trust. Continue your loyal service.
+
+@20242
+Yes, sir! From now on I shall serve so as not to shame the name of {v6f}.
+
+@20243
+Welcome back. How did the Shogun seem?
+
+@20244
+His Highness grieves over this turmoil, and he seemed somewhat weary.
+
+@20245
+To set the Shogun's mind at ease, we must all strive our hardest. {v0234}, lend me your strength.
+
+@20245.1
+We must all strive our utmost to set the Shogun's mind at ease. {v0234}, lend me your strength!
+
+@20246
+Yes, my lord!!
+
+@20247
+And at last you destroyed the Shogun's house and took {v0b32}.
+
+@20248
+And at last you were able to unify {v6f}.
+
+@20249
+When I was told at last, in month {v66} of {v65}, that {v6f} was destroyed, my heart was at ease.
+

@@ -1,0 +1,1119 @@
+@4000
+Congratulations, {C14}. Word has just come that your lady has given birth to a girl.
+
+@4000.1
+{C14}! It is born! A healthy boy!
+
+@4000.2
+Good news, {C14}! Your lady has given birth. It is a boy!
+
+@4000.3
+Congratulations, {C14}. Word has just come that your lady has given birth to a boy.
+
+@4001
+Good news, {v0134}! A baby girl is born!
+
+@4001.1
+Good news, {v0134}! A baby boy is born!
+
+@4002
+{C192}, a son is born!
+
+@4002.1
+A son! Nothing could be better.
+
+@4002.2
+A son! Well done!
+
+@4002.3
+{C192}, what joyous news.
+
+@4003
+When he comes of age, he shall take the name {v0234}.
+
+@4003.1
+When he is grown... I shall name him {v0234}.
+
+@4003.2
+His adult name shall be {v0234}.
+
+@4004
+{C4002} His childhood name... Yes, Bontenmaru! {C4003}
+
+@4004.1
+{C4002} His childhood name... Yes, Tokujumaru! The same as mine. {C4003}
+
+@4004.2
+{C4002} His childhood name... Yes, Fujimasa! When he takes holy orders, he shall be called {v0234}.
+
+@4004.3
+{C4002} His childhood name... Yes, Tokujumaru! The same as mine. {C4003}
+
+@4004.4
+{C4002} His childhood name... Yes, Kokuomaru! {C4003}
+
+@4004.5
+{C4002} His childhood name... Yes, Kotsurumaru! {C4003}
+
+@4004.6
+{C4002} His childhood name... Yes, Senkumamaru! {C4003}
+
+@4004.7
+{C4002} His childhood name... Yes, Yonekikumaru! {C4003}
+
+@4004.8
+{C4002} Hmm... What a strange face. Right! His name is Kimyomaru, "Strange One"! {C4003}
+
+@4004.9
+{C4002} Hmm... Hair fit to tie like a tea whisk. Right! His name is Chasenmaru, "Tea Whisk"! {C4003}
+
+@4004.10
+{C4002} What day is it? The 7th of the 3rd month? Right! His name is Sanshichimaru, "Three-Seven"! {C4003}
+
+@4004.11
+{C4002} The last child was Sute, "Foundling"... Right! This one I will call Hiroi, "Found"! {C4003}
+
+@4004.12
+{C4002} This child is the precious heir of the {v0133}, so his name is Takechiyo, the same as mine! {C4003}
+
+@4004.13
+{C4002} His childhood name... Yes, Ogimaru! {C4003}
+
+@4004.14
+{C4002} His childhood name... Yes, Choshomaru! {C4003}
+
+@4004.15
+{C4002} His childhood name... Yes, Tensaimaru! {C4003}
+
+@4004.16
+{C4002} His childhood name... Yes, Senyumaru! {C4003}
+
+@4004.17
+{C4002} His childhood name... Yes, Fukumatsumaru! {C4003}
+
+@4004.18
+{C4002} His childhood name... Yes, Tatsuchiyo! {C4003}
+
+@4004.19
+{C4002} His childhood name... Yes, Chojumaru! {C4003}
+
+@4004.20
+{C4002} His childhood name... Yes, Torakumamaru! {C4003}
+
+@4004.21
+{C4002} His childhood name... Yes, Chojumaru! {C4003}
+
+@4004.22
+{C4002} His childhood name... Yes, Sanboshi! {C4003}
+
+@4004.23
+{C4002} His childhood name... Yes, Nokemaru! {C4003}
+
+@4004.24
+{C4002} His childhood name... Yes, Umetsurumaru! {C4003}
+
+@4004.25
+{C4002} His childhood name... Yes, Umetsurumaru! The same as mine. {C4003}
+
+@4004.26
+{C4002} I will give him Magoichi, the name every head of our house has borne. {C4003}
+
+@4004.27
+{C4002} His childhood name... Yes, Saikikumaru! {C4003}
+
+@4004.28
+{C4002} His childhood name... Yes, Senzurumaru! {C4003}
+
+@4004.29
+{C4002} His childhood name... Yes, Komatsumaru! {C4003}
+
+@4004.30
+{C4002} His childhood name... Yes, Somyomaru! {C4003}
+
+@4004.31
+{C4002} His childhood name... Yes, Iwamaru! {C4003}
+
+@4004.32
+{C4002} His childhood name... Yes, Isejumaru! {C4003}
+
+@4004.33
+Really! What joyous news! When he comes of age, I shall name him {v0234}. Let us celebrate!
+
+@4005
+A daughter, Princess {v0234}, was born to {v0132}.
+
+@4005.1
+A son, {v0234}, was born to {v0132}.
+
+@4006
+Lord {v0232}, {v0132} has newly joined us at {v0138}.
+
+@4007
+I, {v0134}, have come of age at last. I will follow your brave example, {C14}, and not shame you.
+
+@4007.1
+I, {v0134}, have come of age at last. I am glad to serve under you, {C14}, whom I revere.
+
+@4007.2
+{C14}, I have just come from my coming-of-age ceremony. From now on I will work with all my heart to help you.
+
+@4008
+I, {v0134}, have come of age. Now I too am truly one of the {v0236} family.
+
+@4008.1
+I am {v0132}. I mean to serve the {v0236} to my last breath.
+
+@4008.2
+I am {v0132} of {v0138}. I will surely be of use.
+
+@4008.3
+I am {v0132}. I have come to serve the {v0236}.
+
+@4008.4
+I am {v0132} of {v0138}. I mean to give my all for the {v0136}.
+
+@4009
+Lord {v0132}, the princess's hair-tying ceremony is over.
+
+@4010
+Raise this princess as a warrior?
+
+@4011
+{v0234}, I am glad your hair-tying ceremony went well.
+
+@4012
+Foster father, from this day I too will strive as a warrior's daughter to bring no shame to the {v0236} name.
+
+@4012.1
+Father, from now on I too will strive as a warrior's daughter to bring no shame to the {v0236} name.
+
+@4013
+{C7}, I see our house is short of hands, and you are troubled...
+
+@4014
+...You must give up a woman's happiness... This too is for the {v0136}.
+
+@4015
+I have long wished to be of some use to you, Lord {v0234}...
+
+@4015.1
+I have long wished to be of some use to you, {C7}...
+
+@4015.2
+I have wished to see this age of war ended as soon as possible...
+
+@4015.3
+I have been looking forward to this day...
+
+@4016
+{v0132}, retired officer of the {v0152}, has died.
+
+@4016.1
+{v0132}, officer of {v0138}, has died.
+
+@4017
+To meet this day without seeing the realm united...
+
+@4018
+Forgive me, {C14}... I go to the next world ahead of you. Forgive me for dying first...
+
+@4018.1
+Man's fifty years, beside the heavens, are but a dream, an illusion... My life was truly a dream...
+
+@4018.2
+Fallen like dew, vanished like dew, such is my life... Like dew on the grass, my life fades. How bitter...
+
+@4018.3
+Life is like walking a long road with a heavy load... At last the time has come to set it down...
+
+@4018.4
+Forgive me, {C14}... I, {v0132}... can no longer be of use to you...
+
+@4018.5
+{C14}... It seems the time has come to part. I will watch over your deeds from the grave...
+
+@4018.6
+{C14}... my life seems to be at its end. That I can serve you no more is my deepest regret...
+
+@4018.7
+{C14}... You must not weep. Everyone has their allotted span, and mine has simply run out. Please, see me off with a smile...
+
+@4019
+{v0134}, wife of {v0232} of the {v0236}, has died.
+
+@4020
+With the death of the princess given in marriage, the marriage tie between the {v3d32} and the {v3e32} has ended.
+
+@4021
+{v0132}, princess of the {v3d32}, has died.
+
+@4022
+It has been a long time, {C14}! It is I, {v0132}! I have come to serve {C14} once again!
+
+@4023
+Your words are more than I deserve! I, {v0132}, will serve you with my very life!
+
+@4024
+...Is that so... Then the bond between {C14} and me ends here... Farewell!
+
+@4025
+I am {v0132}, once in the service of {C23}. I have come to serve {C14}!
+
+@4026
+Yes! I am most grateful! I will serve {C14} with the same loyalty I gave {C23}!
+
+@4027
+So {C14} is not {C23} after all... A bitter pity... Farewell!
+
+@4028
+{C192}, to meet {C20} in a place like this! Shall I invite them to join our clan?
+
+@4028.1
+{C192}, to meet {C20} in a place like this! Shall I invite them to join our clan?
+
+@4028.2
+{C192}, to run into {C20} here! Shall I ask them to join our clan?
+
+@4028.3
+Here is a ronin of real promise. Shall I ask them to join our clan?
+
+@4029
+{C14}, I hear your kinsman {v0332} is nearby, living as a ronin. Shall we persuade them to serve us?
+
+@4029.1
+{C14}, one of my kin, {v0332}, is here. Shall we invite them to serve?
+
+@4029.2
+{C14}, I hear a promising ronin named {v0332} is nearby. Shall we invite them to serve?
+
+@4029.3
+{C14}, I would like to persuade a ronin named {v0332} to serve our clan.
+
+@4029.4
+{C14}, I have found a ronin named {v0332}. I should like to win them over before another clan does...
+
+@4030
+Lord {v0234}
+
+@4030.1
+Lord {v0234}
+
+@4030.2
+Lord {v0234}
+
+@4031
+There are no ronin in the castle town.
+
+@4032
+No ronin has been chosen.
+
+@4033
+Recruit them as an officer of our clan?
+
+@4034
+My name is {v0132}! From now on, {v0b32} is mine to rule!
+
+@4034.1
+I am sick of a wanderer's life. I, {v0132}, have taken {v0b32}.
+
+@4034.2
+How lucky, an empty castle. From {v0b32}, I, {v0132}, will aim for the realm!
+
+@4035
+{C14}! {v0b32} has been seized by a ronin named {v0332}!
+
+@4036
+What! {v0b32} has been taken!? Who is this {v0232}!? The impudence...
+
+@4037
+{C7}, {v0b32} has been seized by a ronin named {v0332}, it seems!
+
+@4038
+Oho, so {v0b32} was taken. {v0332} grew careless, it seems. But who is this {v0232}...
+
+@4039
+Heaven has seen me through my seven troubles and eight hardships... I will welcome Lord {v0234} to {v0b32} and restore the {v0233}!
+
+@4039.1
+I have waited for this moment. We welcome Lord {v0234} to {v0b32}, and here the {v0233} clan is restored!
+
+@4039.2
+The {v0233} name shall not die. From {v0b32}, the {v0233} clan rides out for the realm once more!
+
+@4040
+{C14}! {v0332} has raised troops at {v0b32} under the banner of restoring the {v0433} clan!
+
+@4040.1
+{C14}! {v0332} has raised a banner at {v0b32} with {v0432}, and calls on all to restore the {v0433} clan!
+
+@4041
+Restoring the {v0333} clan at {v0b32}, is it... That {C19}, the impudence...
+
+@4041.1
+Is {v0234} possessed by a demon?... Dragging out a ghost like the {v0333} clan...
+
+@4041.2
+That {C19}, playing the loyal retainer... If dying for the old house is the wish, I will grant it!
+
+@4042
+{C14}, word is that {v0332} has raised a banner at {v0b32} with {v0432} and restored the {v0433} clan.
+
+@4042.1
+{C14}, with the help of {v0332}, remnants of the {v0433} clan have seized {v0b32}, it seems!
+
+@4043
+{v0232} is loyal indeed. Keeping faith with the {v0333} clan and restoring it at last...
+
+@4043.1
+{C184}, the {v0333}, you say? Must we fight ghosts now? What a bother, {C184}.
+
+@4043.2
+Dragging out an antique like the {v0333} clan... {v0232} is an odd one.
+
+@4044
+{C184}, you were careless, {C7}. From this moment {v0138} belongs to {v0332}!
+
+@4044.1
+I am done with {C14}! I will bring {v0138} as a gift and go to {C20}!
+
+@4044.2
+I have waited for this moment! From now on, we and {v0138} belong to Lord {v0332}!
+
+@4044.3
+The chance to leave the {v0236} has come! From now on, the lord of {v0138} is Lord {v0332}!
+
+@4044.4
+The time to settle old scores has come! We and {v0138} now join Lord {v0332}!
+
+@4045
+{C14}, {v0332} of {v0338} has come over to our side!
+
+@4045.1
+{C14}, good news! {v0332} of {v0338} has rebelled and left the {v0336} for our side!
+
+@4045.2
+{C14}, a letter from {v0332} of {v0338}... "For good reason I leave the {v0336} and side with the {v0136}."
+
+@4046
+What, {C7}, you join me with {v0238} as a gift? {C184}, just like you!
+
+@4046.1
+{C184}, I can just picture {v0332} in a panic.
+
+@4046.2
+Thanks to {v0232}, we have gained {v0238} without losing a single soldier!
+
+@4046.3
+Betrayed by {v0232}... The {v0336} clan's luck has run out.
+
+@4047
+{C14}, a rebellion! {v0432} of {v0438} has defected to {v0332}!
+
+@4047.1
+{C14}! A rider from {v0438}! {v0432} has rebelled and gone over to the {v0336}!
+
+@4047.2
+Grave news. {v0432} of {v0438} has rebelled and gone over to the {v0336}.
+
+@4048
+What, {C13}?... There must be some mistake. I cannot believe it.
+
+@4048.1
+What! {v0238} has gone to {v0332}!? Grrr... Curse you, {v0232}... You will pay for this...
+
+@4048.2
+Damn you, {C19}... damn you, {v0332}... Making a fool of me...
+
+@4048.3
+That {C19}, that idiot... Taken in so easily by {v0332}'s shallow scheme...
+
+@4049
+{v0138} of the {v0236} has defected to the {v0336}.
+
+@4050
+For good reason, I, {v0132}, now side with the {v0236}!
+
+@4050.1
+With this many troops, I have a fine gift for {v0232}! Hear me, all! From now on I, {v0132}, belong to the {v0236}!
+
+@4050.2
+The time has come to give {v0332} a shock. From now on the master of {v0132}'s army is {v0232}!
+
+@4051
+{C14}, {v0332} of the {v0336} has rebelled! They have come over to us, bringing their troops as a gift!
+
+@4051.1
+Good news, {C14}! The army led by {v0332} of the {v0336} has come over to us!
+
+@4051.2
+{C14}, part of the {v0336}'s army seems to have come over to us. It may be the troops led by {v0332}.
+
+@4052
+As expected of {C7}. I thought you would not come empty-handed, but bringing troops...
+
+@4052.1
+{C192}, {v0232}'s corps has joined us! I can just picture {v0332} in a panic. {C184}
+
+@4052.2
+Leaving the {v0336} for us with troops in tow... {v0232}, what a fine fellow.
+
+@4052.3
+{v0232} has come over to us, and with a whole corps! Well done, {v0232}!
+
+@4053
+{C14}! {v0332}, out on campaign, has defected to the {v0436}!
+
+@4053.1
+{C14}! {v0332}, out on campaign, has rebelled to side with the {v0436}! Defected to the {v0436}!
+
+@4053.2
+{C7}! {v0332} has rebelled and defected to the {v0436}, troops and all!
+
+@4055
+{C7}, out on campaign, has rebelled! Curse you, disgrace of the {v0136}, defecting to the likes of the {v0336}!
+
+@4055.1
+What! {v0232} has defected to the {v0336} with the troops! ...Is this {v0332}'s scheme?...
+
+@4055.2
+{v0232} has gone to the {v0336}... That {C19}... I was a fool to trust such a one with troops...
+
+@4055.3
+{v0232} has run to {v0332}, with my troops as a gift...!? Curse that {C19}...
+
+@4056
+The {v0236} corps led by {v0132} has defected to the {v0336}.
+
+@4057
+I have no face to show them after all this... but blood is thicker than water. Let me join the {v0236}.
+
+@4057.1
+I am utterly sick of the {v0336}. Let me serve Lord {v0234}.
+
+@4057.2
+I have fled the {v0336}. I beg you, add me to the ranks of the {v0236}.
+
+@4057.3
+Hearing of Lord {v0232}'s fame, I fled the {v0336}, hoping to serve under you.
+
+@4058
+Blood is thicker than water, is it... {C184}, just as {C7} says. I gladly welcome you.
+
+@4058.1
+Well come! See for yourself how the {v0136} differ from the {v0336}.
+
+@4058.2
+I have long wanted someone like {C13} as a retainer. Please lend me your help.
+
+@4058.3
+I have often heard of you. Welcome to the {v0136}. I expect great things!
+
+@4059
+{C14}, a rider brings word. {v0332} has fled our house and gone over to the {v0436}.
+
+@4059.1
+{C14}, it seems someone has fled our house and gone over to the {v0436}. It appears to be {v0332}...
+
+@4059.2
+{C14}, it seems someone has fled our house and gone over to the {v0436}. The castle rumour is that it was {v0332}...
+
+@4060
+{C7}, you say {v0332} is better than {C2}?...
+
+@4060.1
+{v0232} has gone to {v0332}... First {v0334}, now {v0234}, they all make a fool of me...
+
+@4060.2
+{v0232} has fled! And to {v0332}, of all people! You will not mock me and forget it!
+
+@4061
+{v0132} has betrayed the {v0236} and defected to the {v0336}.
+
+@4062
+{C184}, at last the time has come. I, {v0132}, rise here to claim mastery of this warring age.
+
+@4062.1
+My name is {v0132}! I raise troops here to claim mastery of the realm!
+
+@4062.2
+My name is {v0132}! The perfect chance to take my first step towards the realm has come.
+
+@4063
+{C14}! {v0332} of {v0338} seems to have rebelled!
+
+@4063.1
+{C14}, terrible news! {v0332} of {v0338} has broken away from our clan!
+
+@4063.2
+{C14}! A courier from {v0338}! The report says {v0332} has rebelled!
+
+@4064
+{C7}, what is it about {C2} that displeases you?... Do you hate me that much?...
+
+@4064.1
+What! {v0232} has rebelled... So that {C19}'s loyal face was an act for this day... Curses...
+
+@4064.2
+{v0232}... So you were waiting at {v0238} for this chance... The blunder of my life...
+
+@4064.3
+{C191}... {v0232}, making a fool of me... You will pay for this!
+
+@4065
+{v0132} has broken away from the {v0136}.
+
+@4066
+It seems {C7} has no need of me. Then I can only leave...
+
+@4066.1
+I will take no more orders from that {C19}. From now on I do as I please.
+
+@4066.2
+Stiff service does not suit me. Roaming the realm freely is more my style.
+
+@4066.3
+{v0232} is not for me. Until the day I meet my true lord, I shall travel the provinces.
+
+@4067
+{C14}! {v0332} of {v0338} has fled!
+
+@4068
+What, a note from {C7}... So you mean to abandon {C2} and leave our clan...
+
+@4068.1
+What, {v0232} has fled... Abandoning me, {v0132}? What a fool.
+
+@4068.2
+So {v0232} has left us, throwing away all the rank and honour won here... How utterly foolish...
+
+@4068.3
+What, {v0232} has fled... So being a ronin beats being a vassal of the {v0136}?...
+
+@4069
+{v0132} has fled the {v0236} and become a ronin.
+
+@4070
+{C24} has served splendidly of late. Why not promote them to {v6f} as a pillar of the {v0237} clan?
+
+@4071
+{C14}, {C24}'s service merits the rank of {v6f}. Why not promote them?
+
+@4071.1
+{C24} seems to have outgrown the present rank. How about a promotion to {v6f}?
+
+@4071.2
+{C14}, I believe {C24}'s service merits the rank of {v6f}.
+
+@4071.3
+{C24} has served with great devotion. Why not promote them to {v6f} as a reward?
+
+@4071.4
+Leaving a loyal vassal like {C24} at the present rank would cast doubt on your judgement, {C14}. Please promote them to {v6f}.
+
+@4072
+{v0132} seems to have earned enough merit for promotion to {v6f}.
+
+@4072.1
+{v0132} has earned enough merit to be promoted to {v6f}.
+
+@4073
+{C13}, from today I raise you to {v6f}. Go on helping me as a pillar of the {v0136}.
+
+@4074
+{C13}, your loyal service is admirable. I therefore raise you to {v6f}.
+
+@4074.1
+{C13}, you have worked hard. Expecting still greater service, I raise you to {v6f}.
+
+@4074.2
+{C13}, I raise you to {v6f}. Let it spur you to serve me even better.
+
+@4074.3
+{C13}, you have served our house well. In thanks, I raise you to {v6f}. I count on you as ever.
+
+@4074.4
+{C13}, I raise you to {v6f}. Go on working hard for the {v0136}.
+
+@4075
+I am most grateful. I will give my all for you, {C7}, and for us, the {v0236}.
+
+@4075.1
+Yes! I am most grateful. I, {v0132}, will serve all the more loyally.
+
+@4075.2
+An honour far beyond my worth... I will serve with still greater loyalty.
+
+@4075.3
+Such an undeserved favour... I, {v0132}, am overwhelmed.
+
+@4075.4
+I am most grateful. As {v6f}, I mean to work all the harder for you, {C14}.
+
+@4075.5
+I am truly glad my work is recognised. I hope to keep helping the {v0136} prosper.
+
+@4076
+Troops have deserted for lack of rice... Let them go if a little hunger makes them run.
+
+@4076.1
+Troops have deserted... With the rice gone, it cannot be helped... But something must be done...
+
+@4076.2
+...The rice has finally run out... The troops have begun to flee... Something must be done soon...
+
+@4077
+Our rice has run out, and the soldiers have all deserted... I must go back to {v0138} for now.
+
+@4077.1
+So at last I am all alone... Even if I return to {v0138}, how can I face my lord...?
+
+@4077.2
+Short of rice or not, leaving me here alone... Once I am back at {v0138}, they will pay...
+
+@4077.3
+At last everyone is gone... Now I would only be a burden... There is nothing for it but to go back to the castle.
+
+@4078
+An army marches on its stomach... My corps is finished...
+
+@4079
+{v0132} has gained the {v6f} skill.
+
+@4080
+All the planned development at {v0138} is finished!
+
+@4080.1
+All the planned development at {v0138} has been completed!
+
+@4081
+{v0b32} is surrounded by the enemy and has no rice or gold income.
+
+@4082
+{v0b32} is short of rice and cannot pay stipends; troops are deserting.
+
+@4083
+{v0b32} is short of gold and cannot pay stipends; retainers are grumbling.
+
+@4084
+Bowing to the strong to survive is the way of war. From now on {v0b32} follows the {v0236}!
+
+@4084.1
+The tide is turning from the {v0336} to the {v0236}... {v0b32} will ride it and side with the {v0236}!
+
+@4085
+{v0132}, lord of {v0b32} of the {v0336}, has defected with the castle to the {v0236}.
+
+@4086
+{v0b32} of the {v0236} has switched its allegiance to the {v0136}.
+
+@4087
+The {v0136} clan has unified Japan, and the age of war has come to an end!
+
+@4088
+Shogun {v0132} has brought every clan to heel, and the age of war has come to an end!
+
+@4089
+No one unified Japan, but the age of war has come to an end.
+
+@4090
+Set the princess's name to {v6f}?
+
+@4091
+The maximum number of uprising corps are already out. No more can be created.
+
+@4092
+There is no square where a new Ikko corps can be placed.
+
+@4093
+The Ikko of {v6f} Province are ready to rise. Start an Ikko uprising?
+
+@4094
+Ikko faithful! The time to rise has come! Let the Buddha's punishment fall on {v0232}, enemy of the Buddha!
+
+@4094.1
+Rise up! Lay down your lives for the faith!!
+
+@4094.2
+{v0234}!! Your tyranny can be forgiven no longer. Followers of the faith, now is the time to rise!
+
+@4094.3
+I, {v0134}, will allow this tyranny no longer. With all our strength, strike down {v0234}, enemy of the Buddha!!
+
+@4095
+A Honganji castle cannot be the target of an Ikko uprising.
+
+@4096
+A castle of a daimyo allied with the Honganji cannot be the target of an Ikko uprising.
+
+@4097
+An independent power's castle cannot be the target of an Ikko uprising.
+
+@4098
+The branch castle {v0132} was building in {v6f} Province is complete.
+
+@4099
+{v6f} would be a fitting name.
+
+@4099.1
+{C14}, how about {v6f} for this castle's name?
+
+@4100
+Name this castle {v6f}?
+
+@4101
+At last the confusion is over. Men, always keep calm on the battlefield, understood?
+
+@4101.1
+An enemy attack now would have crushed us, but somehow the confusion has settled.
+
+@4101.2
+Somehow the confusion has settled. We nearly became easy prey for the enemy.
+
+@4102
+Is the confusion still not over! We are easy prey for the enemy!
+
+@4102.1
+What is wrong, men! What if the enemy attacks now! Calm down, calm down!
+
+@4102.2
+{C191}... the troops have all lost their heads... This cannot go on. Something must be done...
+
+@4103
+The corps led by {v0132} is in confusion and cannot act this month.
+
+@4104
+The princess to be wed has died, so the marriage with the {v0233} clan is called off. {v0132} returns to the castle.
+
+@4105
+Heavy snow has fallen in some provinces.
+
+@4106
+The snow is melting. No province is snowed in any more.
+
+@4107
+A typhoon seems to be approaching Japan.
+
+@4108
+The typhoon seems to have ruined the levees in some provinces.
+
+@4109
+A flood has struck the castle town of {v0b32}.
+
+@4110
+Some provinces seem to have had a poor harvest.
+
+@4111
+Famine seems to have broken out in some provinces.
+
+@4112
+Some provinces seem to have had a good harvest.
+
+@4113
+The siege of {v0b32} could not be lifted, so the {v3d32} clan's Prestige fell by {v65}.
+
+@4114
+{v0b32} lacked rice for stipends, so the {v3d32} clan's Prestige fell by {v65}.
+
+@4115
+Famine has halved the troops and wounded of {v0b32}.
+
+@4116
+No work can be done here until the waters recede. We can only wait for autumn.
+
+@4116.1
+{C7}, the flood has left everything under water. No work can be done this month!
+
+@4116.2
+{C14}, this land is under flood water, so no work can be done this month. Please wait until the water recedes.
+
+@4117
+I have just arrived at {v0b32}!
+
+@4117.1
+{C15}, I have just arrived at {v0b32}.
+
+@4118
+I have just arrived at {v0b32}!
+
+@4118.1
+{C15}, I have just arrived at {v0b32}.
+
+@4119
+The daimyo has entered {v0b32}, so its delegation is cancelled.
+
+@4120
+Lord {v0132}, {v0232}'s daughter has completed her hair-tying ceremony.
+
+@4121
+Please choose the princess's name.
+
+@4122
+{v0134}, princess of {v0232}, has died.
+
+@4123
+The marriage tie between the {v3d32} and the {v3e32} has ended.
+
+@4124
+{C4030}, it is a waste for a warrior of your valour to wander masterless. I beg you, serve our house.
+
+@4124.1
+{C4030}, your valour is said to be unrivalled. Please lend it to my lord.
+
+@4125
+{C4030}, it is a waste for a mind as shrewd as yours to wander masterless. I beg you, serve our house.
+
+@4125.1
+{C4030}, they say your cunning has no equal in all Japan. Please lend it to my lord.
+
+@4126
+{C4030}, it is a waste for one of your calibre to wander masterless. I beg you, serve our house.
+
+@4126.1
+{C4030}, they say you can move a million men like your own limbs. The {v0136} need that talent.
+
+@4127
+{C4030}, I hear your horsemanship is the finest in the land. Would you put it to use for the {v0133}?
+
+@4127.1
+{C4030}, they say you can tame any wild horse. Please lend that skill to my lord.
+
+@4128
+{C4030}, I hear your gunnery is the finest in the land. Would you put it to use for the {v0133}?
+
+@4128.1
+{C4030}, they say you never miss a shot. Please lend that skill to my lord.
+
+@4129
+A navy is vital for the wars to come. Lend me your strength, and let us build the {v0133} navy together.
+
+@4129.1
+Life on land may not suit you, but please lend your navy to my lord, {C4030}.
+
+@4130
+{C192}! Who should it be but {v0234}! How about it? Will you serve the {v0136} with me?
+
+@4130.1
+{C7}, instead of wasting away in a place like this, why not work with {C2} for the {v0136}?
+
+@4131
+You there. You look tired of living as a ronin. Would you care to work for my lord?
+
+@4131.1
+{C7}, the {v0136} offer you a path to fame throughout the land. Will you take service?
+
+@4131.2
+I have heard much about you, {C7}. Please, lend our house your strength.
+
+@4131.3
+Lord {v0232}... would you care to serve my master, Lord {v0332}?
+
+@4131.4
+I heard of you in the castle town, {C4030}, and so I came. Will you not meet my lord?
+
+@4131.5
+Have you any interest in the {v0333}? If you are willing, {C4030}, I will put in a word with my lord.
+
+@4132
+Would you care to work under me?
+
+@4132.1
+{C4030}, I truly need your strength. Will you not help me?
+
+@4132.2
+To end this age of war I need your strength, {C4030}. Please become my retainer.
+
+@4132.3
+{C7}, the {v0136} offer you a path to fame throughout the land. Will you take service?
+
+@4133
+If {C7} asks, I cannot refuse. I shall join the {v0236}.
+
+@4133.1
+If {C7} asks, I cannot refuse. I will join the {v0236}.
+
+@4134
+I cannot distrust a fellow ninja. I will serve Lord {v0334}.
+
+@4134.1
+I cannot distrust a fellow follower of the Way of Tea. I will serve Lord {v0334}.
+
+@4134.2
+I cannot distrust a fellow follower of the sword. I will serve Lord {v0334}.
+
+@4134.3
+I cannot distrust one who has taken holy vows. I will serve Lord {v0334}.
+
+@4134.4
+How good of you to call on me! I will live up to your hopes, you will see!
+
+@4134.5
+Such a courteous offer to one like me! I gladly take service with the {v0236}.
+
+@4134.6
+Agreed. I will become the {v0236}'s most rewarded warrior!
+
+@4134.7
+Nothing could please me more. I was about to come to you myself.
+
+@4134.8
+I cannot turn down so kind an offer. I will become a {v0333} vassal.
+
+@4134.9
+I have waited for such a chance. I place my life in your hands, {C23}.
+
+@4134.10
+I have long wished to serve Lord {v0332}. I am at your service.
+
+@4135
+That you came in person, Lord {v0232}... I am moved. I swear lifelong loyalty to you, my lord.
+
+@4135.1
+Lord {v0232}! My lord himself, for one like me... I am unworthy. I will live up to your hopes.
+
+@4135.2
+They say a warrior dies for the one who knows his worth... I place my life in your hands, Lord {v0234}.
+
+@4136
+Fellow ninja or not, I cannot trust your word, {C4030}.
+
+@4136.1
+I doubt you understand the ninja's way, {C4030}. Please leave.
+
+@4137
+Follower of the Way of Tea or not, I cannot trust your word, {C4030}.
+
+@4137.1
+I do not trust those who know nothing of tea. Please leave.
+
+@4138
+Even from one who seeks to master the sword, I cannot trust the words of {C4030}.
+
+@4138.1
+I do not trust those who know nothing of the sword. Please leave.
+
+@4139
+Holy vows or not, I cannot trust your word, {C4030}.
+
+@4139.1
+My only master is the Buddha. Please leave.
+
+@4140
+{v0332}? They say that one prefers kickball to the arts of war... I have no wish to serve such a person.
+
+@4140.1
+{v0332}? I hear that one cares for nothing but drink and women. I have no wish to serve such a person.
+
+@4140.2
+{v0332}? I hear that one is a fool known for strange behaviour. I have no wish to serve such a person.
+
+@4140.3
+{v0332}? I hear that one is an upstart of unknown birth. I have no wish to serve such a person.
+
+@4140.4
+{v0332}? I hear that one is so heartless as to be called the Viper. I have no wish to serve such a person.
+
+@4140.5
+{v0332}? I hear that one stole the wife of a vassal. I have no wish to serve such a person.
+
+@4140.6
+I am no one's retainer. If anything, I serve the sea... Please leave.
+
+@4140.7
+Serve the {v0236}... Spare me that, I pray. I simply cannot stand that one.
+
+@4140.8
+I hear Lord {v0334} prizes duty and compassion. Our views do not agree.
+
+@4140.9
+I hear Lord {v0334} believes might makes right. Our views do not agree.
+
+@4140.10
+Please leave. I cannot trust the likes of {v0332}.
+
+@4140.11
+A kind offer, but... I have no wish to serve anyone at present.
+
+@4140.12
+Please go. I do not mean to come out into the world for some time yet.
+
+@4141
+Serve {C4030}... {C184}, Lord {v0234}, you jest too much.
+
+@4141.1
+Please leave... I simply cannot bring myself to serve {C4030}.
+
+@4141.2
+The {v0233} will do perfectly well without me. Please leave...
+
+@4142
+Oh, well... Not someone who would have been a pillar of our house anyway.
+
+@4142.1
+Is that so... If {C14} says so, it cannot be helped.
+
+@4143
+It is a pity to leave a talent like {C4030} buried... but it cannot be helped.
+
+@4143.1
+Pressing further would be useless... Then I take my leave.
+
+@4143.2
+A pity, but it cannot be helped. How regrettable...
+
+@4143.3
+Is that so... If {C14} says so, it cannot be helped.
+
+@4144
+You refuse to serve our house? Am I not worthy enough...?
+
+@4144.1
+Then I will call again another day. I will come as often as it takes to make you my vassal, {C4030}!
+
+@4144.2
+Perhaps one day you will change your mind, {C4030}. Come to me when you do.
+
+@4144.3
+Oh, well... Not someone who would have been a pillar of our house anyway.
+
+@4145
+Lord {v0132}, we were able to make cannon this month, so we present them to Lord {v0134}.
+
+@4146
+Lord {v0132}, this month trade ship bring cannon, so we present to Lord {v0134}.
+
+@4147
+{C14}, I would like to try building ironclads. It will need 5000 gold. What say you?
+
+@4148
+Accept {v0232}'s proposal?
+
+@4149
+{C14}, the ironclad is complete!
+
+@4150
+The {v0236} are truly on the rise. Missing this tide would be a disaster. From now on {v0b32} follows the {v0236}!
+
+@4150.1
+Standing alone, we are powerless before the {v0236}. Then there is one answer... {v0b32} joins the {v0236}!
+
+@4151
+{v0b32}, held by the independent power {v0132}, has joined the {v0236}.
+
+@4152
+{C192}! You accept? Then come with me to my lord at once.
+
+@4152.1
+I am most grateful. My lord will surely welcome you to his service, {C4030}.
+
+@4152.2
+Just as I expected of you, {C7}! I was sure you would say yes.
+
+@4153
+{C4030}, reward is yours for the taking, according to your deeds. Show us all you can do.
+
+@4153.1
+Splendid! I expect great things of you, {C4030}!
+
+@4153.2
+To have a great general like {C4030} as my vassal... It is a true honour.
+

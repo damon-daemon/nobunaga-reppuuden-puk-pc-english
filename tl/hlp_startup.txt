@@ -1,0 +1,323 @@
+# Startup.hlp: KEY<TAB>English (tools/hlp.py: keys and marks; script/hlp_startup.txt has the Japanese)
+1	Text of the start-up part.
+t2	Terms and Trademarks in This Help
+4	Terms used in this help
+5	The terms and screenshots in "Nobunaga's Ambition: Reppuuden with Power-Up Kit Help" follow Windows 98 with "Classic style" set in the Folder Options. In Windows 2000, some icons and buttons may have other names.
+6	Trademarks
+7	The official name of Windows 98 is the Microsoft Windows 98 operating system.^The official name of Windows 2000 Professional is the Microsoft Windows 2000 Professional operating system.^Microsoft, Windows and DirectX are registered trademarks of Microsoft Corporation in the United States and other countries.^Pentium is a registered trademark of Intel Corporation.^Other company and product names are registered trademarks or trademarks of their companies.^The marks ® and ™ are left out in this help.
+8	This text and the program are protected by copyright law. They may not be used without our permission.^We do not permit the copying, rental or second-hand sale of programs whose copyright we hold. We do not support copies or second-hand goods.^We accept no liability for any effects of using this program.
+t9	Using "Nobunaga's Ambition: Reppuuden with Power-Up Kit Help"
+10	Using "Nobunaga's Ambition: Reppuuden with Power-Up Kit Help"
+11	"Nobunaga's Ambition: Reppuuden with Power-Up Kit Help" explains the game, its rules and the terms used in it. It also explains how to set up and start the game, and what to do if there is a problem.
+12	Note: this help works in the same way as the standard {online help} of Windows.
+13	Opening the help
+14	During the game, choose "Help - Help Topics" from the menu to open the Help Topics window. Open an item from the contents or the keywords to read about it.
+15	Closing the help
+16	To close "Nobunaga's Ambition: Reppuuden with Power-Up Kit Help", click the * button in the title bar.
+t17	Using Help Topics
+19	During the game, choose "Help - Help Topics" from the menu to open Help Topics. If the help is already open, click [Topics] at the top left of its window. To search by contents, click the "Contents" tab. To search by keyword, click the "Index" tab.
+20	Searching by contents
+21	Click the "Contents" tab.
+22	Note: click the parts marked * in the picture below for an explanation.
+24	Searching by keyword
+25	Click the "Index" tab.
+28	* {Related topics}
+t29	Using the Help Window
+31	When you open an item from "Contents" or "Index" in Help Topics, "Nobunaga's Ambition: Reppuuden with Power-Up Kit Help" opens and shows the explanation.
+t35	System Requirements
+37	This product needs the following system.
+38	OS^Microsoft Windows 98, Japanese version (below: Windows 98)^Microsoft Windows 2000 Professional, Japanese version (below: Windows 2000)
+39	Note: below, "Windows" means both Windows 98 and Windows 2000 unless stated otherwise.
+40	^Computer system^A personal computer that runs one of these systems and meets the following requirements.^• CPU^Pentium 133MHz or better (Pentium 166MHz or better recommended).^• Memory^24MB or more (32MB or more recommended).^For Windows 2000, 32MB or more (64MB or more recommended).^• Hard disk^At least 180MB of free space.^• Other drives^A DVD-ROM drive, double speed or faster.^• Display^A colour display that works with the computer and with Windows and shows at least 800×600 pixels and 256 colours.
+42	Note: to hear the sound effects and BGM, you need a sound card that supports DirectX 6.1 and can play 8-bit, 22kHz mono WAVE files (recommended: 16-bit, 44.1kHz stereo WAVE files).^Set the volume of WAVE sound in the Volume Control.
+t43	Installing the DVD-ROM Drive
+44	Installing the DVD-ROM Drive
+45	"Nobunaga's Ambition: Reppuuden with Power-Up Kit" uses the DVD-ROM drive during setup and while running. Install a DVD-ROM drive and check that it works.
+46	For details on how to connect the DVD-ROM drive, see the manual of your computer or of the drive.
+t49	Troubleshooting
+51	This troubleshooting guide helps you solve problems step by step. Click the item that fits and follow the steps.
+52	If none of the symptoms fits, or if the problem remains, please contact our {User Support}.^^{*}{The game does not start}^{*}{The game stops while running}^{*}{The screen is not shown correctly}
+53	{*}{BGM and sound effects are not played correctly}^{*}{An error message appears}^{*}{The game is slow}^{*}{Videos cannot be played or stop}
+55	{*}{Related topics}
+t56	User Support
+58	If the product you bought does not start, or if it stops working after a few games, please send us^   • the guarantee card^   • the {Support Sheet} (filled in)
+59	to the user support for "Nobunaga's Ambition: Reppuuden with Power-Up Kit", DVD-ROM version. We will look into the fault and deal with it as follows.^1. If the fault is our responsibility, such as a problem in manufacturing, we will put it right.^2. If the fault is not our responsibility, such as a DVD-ROM damaged by carelessness or a problem with your equipment, we will exchange the product for a fee. For details, please contact our user support.
+60	3. We do not exchange products bought by mistake.^4. We do not support copies or second-hand goods.
+61	Note: checking and repairing faulty products may take some time. If you do not describe the fault, it takes longer to find and your case may be delayed.^Note: we cannot accept liability for loss in the post.
+63	Address:
+64	223-8503 Japan, Yokohama-shi, Kohoku-ku, Minowa-cho 1-18-12, KOEI Co., Ltd.^User support for "Nobunaga's Ambition: Reppuuden with Power-Up Kit", DVD-ROM version
+65	Note: for letters within Japan, the postal code is enough; you need not write the address.^Note: we are sorry, but we cannot answer questions about the contents of the game.
+66	Questions:
+67	Telephone 045(561)6861   Monday to Friday 10:00-17:00 (except public holidays)
+68	New products:
+69	Telephone 045(561)1100 (PC games only)
+t71	Support Sheet
+73	This is the support sheet for "Nobunaga's Ambition: Reppuuden with Power-Up Kit", DVD-ROM version.
+74	Please print it and send it to our user support.
+76	Name                                              Telephone^^Address^^^Your system
+77	>Computer>(maker / model, type or model name: >)^>OS>[ ] Windows 98   [ ] Windows 2000^>>([ ] preinstalled   [ ] other >)
+78	>Memory>(size: >MB)^>Hard disk>(size: >GB)
+79	>>[ ] built in^>>[ ] added (maker / model / connection: >)^>DVD-ROM drive>[ ] built in^>>[ ] added (maker / model / connection: >)^>Display>(maker / model / resolution: >)^>Video card>[ ] built in^>>[ ] added (maker / model / connection: >)
+80	• {Display driver}>(maker / version / current files: >)^• Screen settings>Screen size: (          ×          ) pixels
+81	>>Colours: (>)^>Sound card>[ ] built in   [ ] (maker / model: >)^>Error message>[ ] no   [ ] yes^>>(name of the error: >)^>>Place: address (      ) in module (      )^>Other expansion cards>[ ] no   [ ] yes^>>(maker / model: >)
+82	Description of the fault (please give as many details as you can)
+t84	Checking the Display Driver
+85	Checking the Display Driver
+86	When you fill in the support sheet, find the maker, version and current files of the display driver as follows.
+87	^(1) Click this button {*}. The Display Properties appear.^(2) On the "Settings" tab, click [Advanced].^(3) The properties of the video card appear. See "Adapter / Driver information" on the "Adapter" tab for the maker, the software version and the current files. Enter them under "Display driver" on the support sheet.
+t89	From Start to Exit
+91	These are the steps from starting the game to ending it.
+93	{Starting the Game}^{Normal Play Mode}^{Saving the Game}^{Loading a Saved Game}^{Ending the Game}
+t95	Starting the Game
+97	The game is started from Windows. You must install it first. See the Power-Up Manual for how to install it.
+98	(1) Start Windows
+99	Start Windows. If it is already running, close all other applications.
+100	(2) Insert the DVD-ROM
+101	Insert the DVD-ROM of this product into the drive. The start screen appears. Click [Game Start].^If the start screen does not appear, click [Start] and choose "Nobunaga's Ambition: Reppuuden with Power-Up Kit" under "Koei" in the "Programs" menu.
+102	(3) The game starts
+103	The game starts with the opening.^Click to go on.
+104	(4) The setup screen appears
+105	After the opening, the setup screen appears.^To go on with an earlier game, choose [Load Data].^To start a new game, choose a play mode.^From here you can also register new officers and treasures or open the Event Gallery.^For details, see:^{Normal Play Mode}^{Short Play Mode}^{New Daimyo Play Mode}^{Register Officers & Treasures}^{Event Gallery}
+106	Note: [Load Data] cannot be clicked if there are no saved games, for example when you start the game for the first time.
+t109	Normal Play Mode
+110	Normal Play Mode^*
+111	(1) Choose Normal Play
+112	Choose [Normal Play] on the setup screen.
+113	(2) Choose the scenario
+114	The list of scenarios appears. Choose the one to play. Each scenario starts at a different date and has its own clans to choose from.
+115	(3) Choose the clan and the difficulty
+116	The clan choice screen appears.^Choose a clan on the map. Point at a crest to see the name of the clan. Click the crest to choose the clan; the crest turns green. Click it again to cancel. To choose several clans, click their crests one after another. You can choose up to 8. If you start the game without choosing a clan, it runs as a demo.^When you have chosen the clan, choose the difficulty.
+117	(4) Start the game
+118	Click [Start Game] to start the game.
+t119	Saving the Game
+120	Saving the Game^*
+121	Saves the game you are playing. You can only save on the strategy screen. You can keep up to 10 saved games.
+122	1. Choose "File - {Save}" from the menu.
+123	2. The list of saved games appears. Enter a name for the save file.^3. To make a new saved game, choose an unused place. To overwrite an old one, choose it and click [OK] in the message that asks you to confirm.^4. When the game has been saved, you go back to it.^   Click [Cancel] to go back to the game without saving.
+t124	Loading a Saved Game
+125	Loading a Saved Game^*
+126	Loads a saved game so that you can go on with it. During a game, you can only load on the strategy screen.
+127	1. Choose [Load Data] on the setup screen.^   To load another game while playing, choose "File - {Load}" from the menu.^2. The list of saved games appears. Choose the one to load.^3. The game is loaded and goes on.
+128	   Click [Back] to go back to the setup screen (during a game: [Cancel], to go back to the game without loading).
+t129	Ending the Game
+131	Ends the game.
+132	There are three ways to end the game.
+133	With the File menu
+134	1. Choose "File - {Exit}" from the menu.^2. You are asked whether to end "Nobunaga's Ambition: Reppuuden with Power-Up Kit".^   Click [OK] to end the game.
+135	With the icon
+136	1. Click * at the left end of the title bar.^2. Choose [Close].^3. You are asked whether to end "Nobunaga's Ambition: Reppuuden with Power-Up Kit".^   Click [OK] to end the game.
+137	With the * button
+138	(1) Click the * button in the title bar.^(2) You are asked whether to end "Nobunaga's Ambition: Reppuuden with Power-Up Kit".^Click [OK] to end the game.
+t139	Removing the Game
+140	Uninstalling
+141	If you no longer need this product, uninstall it as follows.
+142	(1) Open "Add/Remove Programs"
+143	Click this button {*}. The Add/Remove Programs Properties appear.
+144	(2) Remove "Nobunaga's Ambition: Reppuuden with Power-Up Kit"
+145	Choose "Nobunaga's Ambition: Reppuuden with Power-Up Kit" from the list on the "Install/Uninstall" tab and click [Add/Remove].^Click [Yes] when you are asked to confirm. The game is removed.
+146	(3) Restart Windows
+147	Click [Start], then [Shut Down].^Choose [Restart] and click [OK].^When Windows has restarted, the game is completely removed.
+151	Pop-up texts of the screens used in the start-up part.
+154	Contents
+155	Click to show the contents of the help.
+158	Keywords
+159	Click to show the keywords.
+160	Type a keyword to search for the topics that belong to it.^They are shown in a list. Choose one to open the help page.
+164	Back
+165	Click to go back to the help page you saw before.
+168	Print
+169	Prints the help page shown.
+172	«
+173	The help pages can be read one after another.^Click to go to^the previous page.
+176	»
+177	The help pages can be read one after another.^Click to go to^the next page.
+180	Exit
+181	Click to close the help.
+184	Related topics
+185	Click for a list of help topics^related to the page shown.
+188	Pop-up window
+189	A window that explains terms and so on.^Click words with a dotted underline,^or places in a picture where the mouse cursor changes to *,^to open the window.
+192	Contents tab
+193	Click to show the contents.
+196	Index tab
+197	Click to show the keywords.
+200	Open heading
+201	*   The items below this heading are shown.^Double-click it or click [Close] to close the heading.
+204	Closed heading
+205	*   The items below this heading are not shown.^Double-click it or click [Open] to open the heading.
+208	Topic
+209	*   Double-click it or click [Display]^to open the help page.
+212	Type a keyword
+213	Type the first few letters of the word you are looking for.^The keywords that begin with them are shown in the list.
+216	Choose a keyword
+217	Double-click a keyword in the list,^or click it and then click [Display],^to see the topics that belong to it.
+220	Ascending
+221	Click to sort the list from the lowest number to the highest.^Marks are sorted from × (worst) to the double circle (best).
+224	Descending
+225	Click to sort the list from the highest number to the lowest.^Marks are sorted from the double circle (best) to × (worst).
+228	Sort by
+229	Click for a list of the items.^^(picture)^^Choose an item to sort by it.
+232	Item
+233	Click to sort by this item.
+236	Scroll bar
+237	Appears when the list is too long to be shown whole.
+240	• Number slider
+241	Drag the slider to enter a number.
+244	• Tabs
+245	Change the kind of data shown.
+248	• Data
+249	Double-click for details.
+252	• Details
+253	Choose an entry and click for details.
+256	• Cancel
+257	Closes the list window.
+260	• ? button
+261	Explains the window.
+265	Pop-up texts of "Related topics" in the start-up part.
+267	^• {Using "Nobunaga's Ambition: Reppuuden with Power-Up Kit Help"}
+269	^• {Using Help Topics}
+271	^• {Using the Help Window}
+273	^• {User Support}^• {Support Sheet}^• {System Requirements}
+275	^• {Support Sheet}^• {System Requirements}
+277	^• {User Support}^• {Checking the Display Driver}^• {System Requirements}
+279	^• {User Support}^• {Support Sheet}
+281	^• {Troubleshooting}^• {System Requirements}
+285	^• {Starting a New Game}
+287	^• {Saving the Game}^• {Loading a Saved Game}
+291	^• {Using "Nobunaga's Ambition: Reppuuden with Power-Up Kit Help"}
+293	^• {From Start to Exit}
+295	[Before you call it a fault] What is the problem?
+296	If something seems to be wrong, click the item that fits. You will see how to solve the problem.
+297	If none of the symptoms fits, or if the problem remains, please contact us.^^This troubleshooting guide helps you solve problems step by step. Click the item that fits and follow the steps.^^{*}{The game does not start}^{*}{The game stops while running}^{*}{The screen is not shown correctly}^{*}{BGM and sound effects are not played correctly}
+298	{*}{An error message appears}^{*}{The game is slow}^{*}{Videos cannot be played or stop}
+300	The game does not start
+301	^If the game does not start, you may see an error message instead.
+302	What error message did you see?
+303	^{}{The message "Not enough memory" appears.}^^{}{Another error message appears.}^^{}{No error message appears.}^^^{}{Back to the troubleshooting contents}
+305	The message "Not enough memory" appears
+306	^If other applications are running in Windows, there may not be enough memory to start the game.
+307	Are other applications running in Windows?
+308	^{}{Yes, other applications are running.}^^{}{No, no other applications are running.}^^^{}{Back to the troubleshooting contents}
+310	Other applications are running
+311	^Close all other applications, then start this product.
+312	Did it start?
+313	^{}{Yes, it started. Close the online help.}^^{}{No, it does not start.}^^^{}{Back to the troubleshooting contents}
+315	No other applications are running
+316	^To play this product, your computer must meet the {system requirements}. If it does not, the game will not start. Check how much memory and how much free hard disk space it has.
+317	Does it meet the system requirements?
+318	^{}{Yes, it meets them.}^^{}{No, it does not meet them.}^^{}{I do not know what my computer has.}^^^{}{Back to the troubleshooting contents}
+320	The computer does not meet the requirements / you do not know what it has
+321	^If your computer does not meet the system requirements, or if you do not know what it has, please ask the shop where you bought it.^^{}{Close the online help.}^^^{}{Back to the troubleshooting contents}
+323	The computer meets the system requirements
+324	^To play this product, you must install it as described in the manual. If it is not installed correctly, the game will not start.
+325	Did you install it as described in the manual?
+326	^{}{Yes, I installed it as described.}^^{}{No, I did not install it as described.}^^^{}{Back to the troubleshooting contents}
+328	The game was not installed as described
+329	^Install the game correctly, as described in the manual.
+330	Did it start?
+333	Please contact our user support
+334	^Unfortunately this troubleshooting guide cannot solve the problem. Please contact our user support.^^{}{Contact the user support.}^^{}{Close the online help.}^^^{}{Back to the troubleshooting contents}
+336	The game stops while running
+337	^If other applications are running, there may not be enough memory, and this product may stop or the screen may be garbled. Close all other applications, then start this product.^^^{}{No other applications are running.}^^{}{Close the online help.}^^^{}{Back to the troubleshooting contents}
+339	BGM and sound effects are not played
+340	^If other applications are running, the BGM and sound effects of this product may not be played correctly. Close all other applications, then start this product again.^^{}{No other applications are running.}^^{}{Close the online help.}^^^{}{Back to the troubleshooting contents}
+342	No other applications are running
+343	^Is the volume too low? Turn up the volume of the computer or of the external speakers.
+344	Do you hear the BGM and sound effects now?
+345	^{}{Yes, I hear them. Close the online help.}^^{}{No, there are no BGM and sound effects.}^^^{}{Back to the troubleshooting contents}
+347	The screen is not shown correctly
+348	^Other applications can change the colours of the game. Close them and look again.^^{}{Close the online help.}^^^{}{Back to the troubleshooting contents}
+350	There are no BGM and sound effects
+351	^We will now check the sound device. Please close this product.
+352	Have you closed it?
+353	^{}{Yes, I have closed it. Begin the check.}^^{}{Do not check. Close the online help.}^^^{}{Back to the troubleshooting contents}
+355	Beginning the check
+356	^This checks whether PCM sound works. Follow these steps.^^(1) Click this button {*}. The Media Player appears.
+357	Note: on some computers another player may start.
+358	(2) Click *.
+359	Did you hear a sound?
+360	^{}{Yes, I heard a sound.}^^{}{No, I did not hear a sound.}^^{}{The Media Player does not appear.}^^^{}{Back to the troubleshooting contents}
+362	No sound is heard / the Media Player does not appear
+363	^This product uses PCM sound for its sound effects. Check in the manual of your computer whether it supports PCM sound and can play 8-bit, 22kHz mono WAVE files. If not, you need a sound card that supports PCM sound.^^{}{Close the online help.}^^^{}{Back to the troubleshooting contents}
+366	The sound was heard
+367	^The sound devices all work correctly. Unfortunately this troubleshooting guide cannot solve the problem. Please contact our user support.^^{}{Contact the user support.}^^{}{Close the online help.}^^^{}{Back to the troubleshooting contents}
+369	An error message appears
+370	^On some computers an error message may appear when this product starts or while it is running.
+371	What message did you see?
+372	^{}{The message "Not enough memory" appears.}^^{}{Another error message appears.}^^^{}{Back to the troubleshooting contents}
+374	Another error message appears
+375	^If this product stops with an error message when it starts or while it is running, there may be a problem with your Windows system. Please check it. If you cannot find the cause of the error, write down the message and contact our user support.^^{}{Contact the user support.}^^{}{Close the online help.}
+376	^^{}{Back to the troubleshooting contents}
+378	The game is slow
+379	^We recommend 32MB of memory (see {System Requirements}). With about 24MB, part of the data is swapped to the hard disk, which can make the game slow. Check how much memory your computer has.^For Windows 2000 we recommend 64MB or more.
+380	Does your computer have 32MB of memory or more?
+381	^{}{Yes, it has 32MB or more.}^^{}{No, it has less than 32MB.}^^{}{I do not know what my computer has.}^^^{}{Back to the troubleshooting contents}
+383	The computer has 32MB of memory or more
+384	^Is the screen set to 256 colours? This product runs with 256 colours or more, but with High Color or more it can be very slow on some processors. In that case, set the screen to 256 colours.
+385	Is the screen set to 256 colours?
+386	^{}{Yes, it is set to 256 colours.}^^{}{No, it is not set to 256 colours.}^^{}{I do not know whether it is set to 256 colours.}^^^{}{Back to the troubleshooting contents}
+388	The screen is not set to 256 colours
+389	^Set the screen to 256 colours as follows.^^(1) Click this button {*}. The Display Properties appear.^(2) Click the arrow under "Colors" and choose "256 Colors".^(3) Click [OK]. The change takes effect when you restart Windows (on some computers you need not restart).^^{}{Close the online help.}
+392	You do not know whether the screen is set to 256 colours
+393	^Check whether the screen is set to 256 colours as follows.^^(1) Click this button {*}. The settings of the Display Properties appear.^(2) See what is set under "Colors".
+395	^{}{Yes, it is set to 256 colours.}^^{}{No, it is not set to 256 colours.}^^^{}{Back to the troubleshooting contents}
+397	Videos cannot be played or stop
+398	^Check whether videos can be played as follows.^^(1) Click this button {*}. The Media Player appears.
+400	(2) Click *.
+401	Was the video played?
+402	^{}{Yes, the video was played.}^^{}{No, the video was not played.}^^^{}{Back to the troubleshooting contents}
+404	The video was played
+405	^If videos are set to "Full screen", the game may stop or the screen may be garbled. Change the setting as follows.^^(1) Click this button {*}. The "Video" tab of the Multimedia Properties appears.^(2) Under "Show video in", click the circle beside "Window".^(3) Click [OK].
+406	In Windows 2000
+407	Step (1) above opens the Sounds and Multimedia Properties. On the "Hardware" tab, choose "Media Control Devices" under "Devices" and click [Properties].^The Media Control Devices Properties appear. On the "Properties" tab, choose "(MCI) Microsoft Video for Windows" and click [Properties].^The "(MCI) Microsoft Video for Windows" Properties appear. Click [Settings].^The Video Properties appear. Go on with step (2) above.
+408	If "Maximize 16-bit compatibility" is ticked under [Advanced] in the Video Properties, this can cause problems. In that case, clear the box.
+409	^^{}{It is already set to "Window".}^^^{}{Back to the troubleshooting contents}
+411	The video was not played
+412	^The video function of Windows is not installed. Install it as follows.^^(1) Click this button {*}. The Add/Remove Programs Properties appear. Click the "Windows Setup" tab.^(2) Choose "Multimedia" from the list of components and click [Details]. The "Multimedia" window appears.^(3) Tick the box to the left of "Video Compression".
+413	(4) Click [OK].^(5) Click [Apply].^(6) "Copying Files" appears. Insert the Windows installation CD-ROM or floppy disk and click [OK].^(7) When the files have been copied, click [OK] to close Add/Remove Programs.^^^{}{Back to the troubleshooting contents}
+k0	CPU
+k1	DVD-ROM
+k2	DVD-ROM drive
+k3	PCM
+k4	Add/Remove Programs
+k6	Online help
+k8	Starting the game
+k9	Removing the game
+k10	Start of the game
+k11	Start screen
+k12	Ending the game
+k14	Start menu
+k15	Save
+k16	Display
+k17	Display driver
+k21	Help Topics
+k22	Driver
+k23	Trouble
+k25	Help
+k26	Using the help
+k27	Help window
+k28	Menu
+k29	Memory
+k31	Load
+k32	Address
+k33	Sound device
+k34	Resolution
+k35	Starting
+k36	Free space
+k37	Going on with a game
+k38	Delete
+k39	Beginning
+k40	Steps
+k42	Setup
+k43	Trademarks
+k44	Starting a new game
+k45	New
+k46	Settings
+k47	Interrupting a Game
+k49	Checking
+k51	Terms
+k54	Contact
+c3	Start-up
+c4	Terms and Trademarks in This Help
+c5	Using the Help
+c9	Before You Play

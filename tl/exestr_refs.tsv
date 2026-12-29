@@ -1,0 +1,3099 @@
+# Nobu8.exe strings (tools/exestr.py survey): VA<TAB>slot<TAB>flags<TAB>refs (VA:kind)
+875370	24	-	420579:push
+875388	16	-	4205a8:push
+8753c4	8	-	4210bb:push
+87540c	8	-	425cad:push
+875414	24	-	425fce:push
+87542c	24	-	426645:push
+875444	8	-	42795d:push
+87544c	24	-	427ca4:push
+875464	24	-	428342:push
+87547c	12	-	429eee:push
+875488	8	-	42a01e:push
+875490	48	-	42a4f7:push
+8754c0	44	-	42b3cf:push
+875914	4	-	4328d1:movm
+875918	4	-	4328d8:movm
+87591c	4	-	4328df:movm
+875920	4	-	4328e6:movm
+875924	4	-	4328ed:movm
+875928	4	-	4328f4:movm
+87592c	4	-	4328fb:movm
+875dec	8	-	875930:ptr
+875df4	4	-	875938:ptr
+875df8	4	-	875940:ptr
+875dfc	8	-	875948:ptr
+875e04	12	-	875950:ptr
+875e10	12	-	875958:ptr
+875e1c	8	-	875960:ptr
+875e24	8	-	875968:ptr
+875e2c	8	-	875970:ptr
+875e34	8	-	875978:ptr
+875e3c	8	-	875980:ptr
+875e44	8	-	875988:ptr
+875e4c	8	-	875990:ptr
+875e54	8	-	875998:ptr
+875e5c	8	-	8759a0:ptr
+875e64	8	-	8759a8:ptr
+875e6c	8	-	8759b0:ptr
+875e74	8	-	8759b8:ptr
+875e7c	8	-	8759c0:ptr
+875e84	8	-	8759c8:ptr
+875e8c	8	-	8759d0:ptr
+875e94	8	-	8759d8:ptr
+875e9c	8	-	8759e0:ptr
+875ea4	8	-	8759e8:ptr
+875eac	8	-	8759f0:ptr
+875eb4	8	-	8759f8:ptr
+875ebc	8	-	875a00:ptr
+875ec4	8	-	875a08:ptr
+875ed4	8	-	875a18:ptr
+875edc	8	-	875a20:ptr
+875ee4	8	-	875a28:ptr
+875eec	12	-	875a30:ptr
+875ef8	4	-	875a38:ptr
+875efc	4	-	875a40:ptr
+875f00	8	-	875a48:ptr
+875f08	8	-	875a50:ptr
+875f10	8	-	875a58:ptr
+875f18	8	-	875a60:ptr
+875f20	8	-	875a68:ptr
+875f28	8	-	875a70:ptr
+875f30	8	-	875a78:ptr
+875f38	8	-	875a80:ptr
+875f40	8	-	875a88:ptr
+875f48	12	-	875a90:ptr
+875f54	12	-	875a98:ptr
+875f60	12	-	875aa0:ptr
+875f6c	12	-	875aa8:ptr
+875f78	12	-	875ab0:ptr
+875f84	12	-	875ab8:ptr
+875f90	12	-	875ac0:ptr
+875f9c	12	-	875ac8:ptr
+875fa8	8	-	875ad0:ptr
+875fb0	8	-	875ad8:ptr
+875fb8	8	-	875ae0:ptr
+875fc0	8	-	875ae8:ptr
+875fc8	8	-	875af0:ptr
+875fd0	8	-	875af8:ptr
+875fd8	8	-	875b00:ptr
+875fe0	8	-	875b08:ptr
+875fe8	8	-	875b10:ptr
+875ff0	8	-	875b18:ptr
+875ff8	8	-	875b20:ptr
+876000	8	-	875b28:ptr
+876008	8	-	875b30:ptr
+876010	12	-	875b38:ptr
+87601c	12	-	875b40:ptr
+876028	12	-	875b48:ptr
+876034	12	-	875b50:ptr
+876040	12	-	875b58:ptr
+87604c	12	-	875b60:ptr
+876058	12	-	875b68:ptr
+876064	12	-	875b70:ptr
+876070	8	-	875b78:ptr
+876078	12	-	875b80:ptr
+876084	12	-	875b88:ptr
+876090	8	-	875b90:ptr
+876098	8	-	875b98:ptr
+8760a0	8	-	875ba0:ptr
+8760a8	8	-	875ba8:ptr
+8760b0	8	-	875bb0:ptr
+8760b8	8	-	875bb8:ptr
+8760c0	16	-	875bc0:ptr
+8760d0	8	-	875bc8:ptr
+8760d8	12	-	875bd0:ptr
+8760e4	12	-	875bd8:ptr
+8760f0	16	-	875be0:ptr
+876100	12	-	875be8:ptr
+87610c	12	-	875bf0:ptr
+876118	12	-	875bf8:ptr
+876124	12	-	875c00:ptr
+876130	8	-	875c08:ptr
+876138	8	-	875c10:ptr
+876140	8	-	875c18:ptr
+876148	12	-	875c20:ptr
+876154	8	-	875c28:ptr
+87615c	12	-	875c30:ptr
+876168	8	-	875c38:ptr
+876170	8	-	875c40:ptr
+876178	8	-	875c48:ptr
+876180	12	-	875c50:ptr
+87618c	8	-	875c58:ptr
+876194	8	-	875c60:ptr
+87619c	8	-	875c68:ptr
+8761a4	8	-	875c70:ptr
+8761ac	12	-	875c78:ptr
+8761b8	8	-	875c80:ptr
+8761c0	8	-	875c88:ptr
+8761c8	8	-	875c90:ptr
+8761d0	8	-	875c98:ptr
+8761d8	8	-	875ca0:ptr
+8761e0	4	-	875ca8:ptr
+8761e4	8	-	875cb0:ptr
+8761ec	8	-	875cb8:ptr
+8761f4	8	-	875cc0:ptr
+8761fc	8	-	875cc8:ptr
+876204	8	-	875cd0:ptr
+87620c	8	-	7ed100:ptr
+876214	8	-	7ed104:ptr
+87621c	8	-	7ed108:ptr
+876224	8	-	7ed10c:ptr
+87622c	8	-	7ed110:ptr
+876234	8	-	7ed114:ptr
+87623c	8	-	7ed118:ptr
+876244	8	-	7ed11c:ptr
+87624c	8	-	7ed120:ptr
+876254	8	-	7ed124:ptr
+87625c	8	-	7ed128:ptr
+876264	8	-	7ed12c:ptr
+87626c	8	-	7ed130:ptr
+876274	8	-	7ed134:ptr
+87627c	8	-	7ed138:ptr
+876284	8	-	7ed13c:ptr
+87628c	8	-	7ed140:ptr
+876294	8	-	7ed144:ptr
+87629c	8	-	7ed148:ptr
+8762a4	8	-	7ed14c:ptr
+8762ac	8	-	7ed150:ptr
+8762b4	8	-	7ed154:ptr
+8762bc	8	-	7ed158:ptr
+8762c4	8	-	7ed15c:ptr
+8762cc	8	-	7ed160:ptr
+8762d4	8	-	7ed164:ptr
+8762dc	8	-	7ed168:ptr
+8762e4	8	-	7ed16c:ptr
+8762ec	8	-	7ed170:ptr
+8762f4	8	-	7ed174:ptr
+8762fc	8	-	7ed178:ptr
+876304	8	-	7ed17c:ptr
+87630c	8	-	7ed180:ptr
+876314	8	-	7ed184:ptr
+87631c	8	-	7ed188:ptr
+876324	8	-	7ed18c:ptr
+87632c	8	-	7ed190:ptr
+876334	8	-	7ed194:ptr
+87633c	8	-	7ed198:ptr
+876344	8	-	7ed19c:ptr
+87634c	8	-	7ed1a0:ptr
+876354	8	-	7ed1a4:ptr
+87635c	8	-	7ed1a8:ptr
+876364	8	-	7ed1ac:ptr
+87636c	8	-	7ed1b0:ptr
+876374	8	-	7ed1b4:ptr
+87637c	8	-	7ed1b8:ptr
+876384	8	-	7ed1bc:ptr
+87638c	8	-	7ed1c0:ptr
+876394	8	-	7ed1c4:ptr
+87639c	8	-	7ed1c8:ptr
+8763a4	8	-	7ed1cc:ptr
+8763ac	8	-	7ed1d0:ptr
+8763b4	8	-	7ed1d4:ptr
+8763bc	8	-	7ed1d8:ptr
+8763c4	8	-	7ed1dc:ptr
+8763cc	8	-	7ed1e0:ptr
+8763d4	8	-	7ed1e4:ptr
+8763dc	8	-	7ed1e8:ptr
+8763e4	8	-	7ed1f0:ptr
+8763ec	8	-	7ed1f4:ptr
+8763f4	8	-	7ed1f8:ptr
+8763fc	8	-	7ed1fc:ptr
+876404	12	-	7ed200:ptr
+876410	8	-	7ed208:ptr
+876418	8	-	7ed20c:ptr
+876420	8	-	7ed210:ptr
+876428	8	-	7ed214:ptr
+876430	8	-	7ed218:ptr
+876438	8	-	7ed21c:ptr
+876440	12	-	7ed220:ptr
+87644c	8	-	7ed224:ptr
+876454	4	-	7ed228:ptr
+876458	8	-	7ed22c:ptr
+876460	8	-	7ed230:ptr
+876468	12	-	7ed234:ptr
+876474	12	-	7ed238:ptr
+876480	8	-	7ed23c:ptr
+876488	8	-	7ed240:ptr
+876490	8	-	7ed248:ptr
+876498	8	-	7ed24c:ptr
+8764a0	8	-	7ed250:ptr
+8764a8	8	-	7ed254:ptr
+8764b0	8	-	7ed258:ptr
+8764b8	8	-	7ed260:ptr
+8764c0	8	-	7ed264:ptr
+8764c8	8	-	7ed268:ptr
+8764d0	8	-	7ed26c:ptr
+8764d8	8	-	7ed270:ptr
+8764e0	8	-	7ed274:ptr
+8764e8	8	-	7ed278:ptr
+8764f0	8	-	7ed27c:ptr
+8764f8	8	-	7ed280:ptr
+876500	8	-	7ed284:ptr
+876508	8	-	7ed288:ptr
+876510	8	-	7ed28c:ptr
+876518	8	-	7ed290:ptr
+876520	12	-	7ed294:ptr
+87652c	12	-	7ed298:ptr
+876538	12	-	7ed29c:ptr
+876544	12	-	7ed2a0:ptr
+876550	12	-	7ed2a4:ptr
+87655c	8	-	7ed2a8:ptr
+876564	8	-	7ed2ac:ptr
+87656c	8	-	7ed2b0:ptr
+876574	8	-	7ed2b4:ptr
+87657c	8	-	875ce0:ptr
+876584	8	-	875ce4:ptr
+87658c	8	-	875ce8:ptr
+876594	8	-	875cec:ptr
+87659c	8	-	875cf0:ptr
+8765a4	8	-	875cf4:ptr
+8765ac	8	-	875cf8:ptr
+8765b4	8	-	875cfc:ptr
+8765bc	4	-	875d20:ptr
+8765c0	4	-	875d24:ptr
+8765c4	4	-	875d28:ptr
+8765c8	4	-	875d2c:ptr
+8765cc	4	-	875d30:ptr
+8765d0	4	-	875d34:ptr
+8765d4	4	-	875d38:ptr
+8765d8	4	-	875d3c:ptr
+8765dc	4	-	875d40:ptr
+8765e0	4	-	875d44:ptr
+8765e4	4	-	875d48:ptr
+8765e8	4	-	875d4c:ptr
+8765ec	4	-	875d50:ptr
+8765f0	4	-	875d54:ptr
+8765f4	4	-	875d58:ptr
+8765f8	4	-	875d5c:ptr
+8765fc	4	-	875d60:ptr
+876600	4	-	875d64:ptr
+876604	4	-	875d68:ptr
+876608	4	-	875d6c:ptr
+87660c	4	-	875d70:ptr
+876610	4	-	875d74:ptr
+876614	4	-	875d78:ptr
+876618	4	-	875d7c:ptr
+87661c	4	-	875d80:ptr
+876620	4	-	875d84:ptr
+876624	4	-	875d88:ptr
+876628	4	-	875d8c:ptr
+87662c	4	-	875d90:ptr
+876630	4	-	875d94:ptr
+876634	4	-	875d98:ptr
+876638	4	-	875d9c:ptr
+87663c	4	-	875da0:ptr
+876640	4	-	875da4:ptr
+876644	4	-	875da8:ptr
+876648	4	-	875db0:ptr
+87664c	4	-	875db4:ptr
+876650	8	-	875db8:ptr
+876658	4	-	875dbc:ptr
+87665c	4	-	875dc0:ptr
+876660	4	-	875dc4:ptr
+876664	4	-	875dc8:ptr
+876668	4	-	875dcc:ptr
+87666c	4	-	875dd0:ptr
+876670	4	-	875dd4:ptr
+876674	4	-	875dd8:ptr
+876678	4	-	875ddc:ptr
+87667c	4	-	875de0:ptr
+876680	4	-	875de4:ptr
+876684	4	-	875de8:ptr
+8766ec	4	-	444ee7:mov
+8766f0	8	-	444ef1:mov
+8766f8	12	-	444efb:mov
+876704	16	-	444f05:mov
+876714	16	-	444f0f:mov
+876724	8	-	444f19:mov
+876760	8	-	4454e7:mov
+876768	16	-	446dfa:movm
+876778	16	-	446e06:movm
+876788	8	-	44746e:push
+876790	8	-	447473:push
+876800	8	-	454e33:movm
+876808	8	-	454ecb:movm
+876810	8	-	454f63:movm
+876818	20	-	45a5ae:push
+87682c	24	-	45a5d5:push
+876844	12	-	45a61c:push
+876864	8	-	466d59:push
+87686c	8	-	466db2:push
+876874	8	-	466e08:push
+87687c	8	-	466f29:push
+876884	8	-	467014:push
+8768ac	28	-	4679f3:push
+876964	8	-	876920:ptr
+87696c	8	-	87692c:ptr
+876974	8	-	876938:ptr
+87697c	8	-	876944:ptr
+876984	8	-	876950:ptr
+8769c4	8	-	46d82c:push
+876a38	20	-	470f3e:push
+876a4c	24	-	470fb7:push
+876b1c	12	-	471ced:push
+876b28	12	-	471d00:push
+876b34	12	-	471e22:push
+876b48	12	-	47729d:push
+876b54	12	-	4772b0:push
+876b60	28	-	4773d4:push
+876b7c	12	-	4773e4:push
+876b90	12	-	4791cc:push
+876b9c	12	-	4791df:push
+876ba8	12	-	479301:push
+876bbc	12	-	47b05d:push
+876bc8	12	-	47b070:push
+876bd4	12	-	47b192:push
+876be0	8	-	47cbe7:movm
+876be8	8	-	47cbf3:movm
+876bf8	12	-	47d39d:push
+876c04	12	-	47d3b0:push
+876c10	12	-	47d4d2:push
+876c1c	8	-	47eb8f:movm
+876c24	8	-	47eb9b:movm
+876c34	12	-	480b5d:push
+876c40	12	-	480b70:push
+876c4c	12	-	480c92:push
+876d78	12	-	481f47:push
+876d84	12	-	481f5a:push
+876d90	28	-	48207e:push
+876dac	12	-	48208e:push
+876dc0	12	-	483abc:push
+876dcc	12	-	483acf:push
+876dd8	8	-	486bfd:movm
+876de0	8	-	486d0a:movm
+876de8	8	-	486d76:movm
+876df0	8	-	487175:push
+876df8	8	-	48717a:push
+876e08	12	-	487547:push
+876e14	12	-	48755a:push
+876e20	12	-	48767c:push
+876e34	12	-	488d27:push
+876e40	12	-	488d3a:push
+876e4c	12	-	488e5c:push
+876f00	12	-	48d52d:push
+876f14	12	-	48dc2f:push
+876f20	12	-	48dc42:push
+876f34	12	-	4903bf:push
+876f40	12	-	4903d2:push
+876f4c	12	-	490509:push
+876f60	12	-	492ecf:push
+876f6c	12	-	492ee2:push
+876f78	12	-	493019:push
+876f84	28	-	7efc5c:ptr
+876fa0	28	-	7efc64:ptr
+876fbc	28	-	7efc6c:ptr
+876fd8	28	-	7efc74:ptr
+876ff4	24	-	7efc7c:ptr
+87700c	24	-	7efc84:ptr
+877024	28	-	7efc8c:ptr
+877040	28	-	7efc94:ptr
+87705c	28	-	7efc9c:ptr
+877078	28	-	7efca4:ptr
+877094	24	-	7efcac:ptr
+8770ac	24	-	7efcb4:ptr
+8770c4	28	-	7efcbc:ptr
+8770e0	28	-	7efcc4:ptr
+8770fc	24	-	7efccc:ptr
+877114	28	-	7efcd4:ptr
+877130	20	-	7efcdc:ptr
+877144	28	-	7efce4:ptr
+877160	16	-	7efcec:ptr
+877170	24	-	7efcf4:ptr
+877188	24	-	7efcfc:ptr
+8771a0	24	-	7efd04:ptr
+8771b8	24	-	7efd0c:ptr
+8771d0	24	-	7efd14:ptr
+8771e8	28	-	7efd1c:ptr
+877204	28	-	7efd24:ptr
+877220	28	-	7efd2c:ptr
+87723c	16	-	7efd34:ptr
+87724c	16	-	7efd3c:ptr
+87725c	28	-	7efd44:ptr
+877278	20	-	7efd4c:ptr
+87728c	20	-	7efd54:ptr
+8772a0	24	-	7efd5c:ptr
+8772b8	28	-	7efd64:ptr
+8772d4	28	-	7efd6c:ptr
+8772f0	20	-	7efd74:ptr
+877304	20	-	7efd7c:ptr
+877318	12	-	7efd84:ptr
+877324	12	-	7efd8c:ptr
+877330	24	-	7efd94:ptr
+877348	28	-	7efd9c:ptr
+877364	20	-	7efda4:ptr
+877378	24	-	7efdac:ptr
+877390	20	-	7efdb4:ptr
+8773a4	20	-	7efdbc:ptr
+8773b8	20	-	7efdc4:ptr
+8773cc	28	-	7efdcc:ptr
+8773e8	28	-	7efdd4:ptr
+877404	12	-	7efddc:ptr
+877410	28	-	7efde4:ptr
+87742c	24	-	7efdec:ptr
+877444	28	-	7efdf4:ptr
+877460	28	-	7efdfc:ptr
+87747c	28	-	7efe04:ptr
+877498	28	-	7efe0c:ptr
+8774b4	16	-	7efe14:ptr
+8774c4	24	-	7efe1c:ptr
+8774dc	28	-	7efe24:ptr
+8774f8	28	-	7efe2c:ptr
+877514	24	-	7efe34:ptr
+87752c	24	-	7efe3c:ptr
+877544	20	-	7efe44:ptr
+877558	12	-	7efe4c:ptr
+877564	28	-	7efe54:ptr
+877580	24	-	7efe5c:ptr
+877598	28	-	7efe64:ptr
+8775b4	24	-	7efe6c:ptr
+8775cc	28	-	7efe74:ptr
+8775e8	20	-	7efe7c:ptr
+8775fc	28	-	7efe84:ptr
+877618	20	-	7efe8c:ptr
+87762c	28	-	7efe94:ptr
+877648	28	-	7efe9c:ptr
+877664	28	-	7efea4:ptr
+877680	28	-	7efeac:ptr
+87769c	24	-	7efeb4:ptr
+8776b4	20	-	7efebc:ptr
+8776c8	28	-	7efec4:ptr
+8776e4	24	-	7efecc:ptr
+8776fc	28	-	7efed4:ptr
+877718	24	-	7efedc:ptr
+877730	16	-	7efee4:ptr
+877740	28	-	7efeec:ptr
+87775c	28	-	7efef4:ptr
+877778	16	-	7efefc:ptr
+877788	28	-	7eff04:ptr
+8777a4	12	-	7eff0c:ptr
+8777b0	12	-	7eff14:ptr
+8777bc	12	-	7eff1c:ptr
+8777c8	28	-	7eff24:ptr
+8777e4	28	-	7eff2c:ptr
+877800	28	-	7eff34:ptr
+87781c	28	-	7eff3c:ptr
+877838	28	-	7eff44:ptr
+877854	16	-	7eff4c:ptr
+877864	28	-	7eff54:ptr
+877880	16	-	7eff5c:ptr
+877890	12	-	7eff64:ptr
+87789c	24	-	7eff6c:ptr
+8778b4	24	-	7eff74:ptr
+8778cc	24	-	7eff7c:ptr
+8778e4	28	-	7eff84:ptr
+877900	12	-	7eff8c:ptr
+87790c	28	-	7eff94:ptr
+877928	24	-	7eff9c:ptr
+877940	24	-	7effa4:ptr
+877958	28	-	7effac:ptr
+877974	24	-	7effb4:ptr
+87798c	28	-	7effbc:ptr
+8779a8	12	-	7effc4:ptr
+8779b4	24	-	7effcc:ptr
+8779cc	12	-	7effd4:ptr
+8779d8	20	-	7effdc:ptr
+8779ec	28	-	7effe4:ptr
+877a08	24	-	7effec:ptr
+877a20	28	-	7efff4:ptr
+877a3c	28	-	7efffc:ptr
+877a58	24	-	7f0004:ptr
+877a70	24	-	7f000c:ptr
+877a88	28	-	7f0014:ptr
+877aa4	24	-	7f001c:ptr
+877abc	12	-	7f0024:ptr
+877ac8	12	-	7f002c:ptr
+877ad4	20	-	7f0034:ptr
+877ae8	28	-	7f003c:ptr
+877b04	16	-	7f0044:ptr
+877b14	24	-	7f004c:ptr
+877b2c	28	-	7f0054:ptr
+877b48	16	-	7f005c:ptr
+877b58	20	-	7f0064:ptr
+877b6c	24	-	7f006c:ptr
+877b84	20	-	7f0074:ptr
+877b98	28	-	7f007c:ptr
+877bb4	16	-	7f0084:ptr
+877bc4	24	-	7f008c:ptr
+877bdc	24	-	7f0094:ptr
+877bf4	20	-	7f009c:ptr
+877c08	20	-	7f00a4:ptr
+877c1c	24	-	7f00ac:ptr
+877c34	28	-	7f00b4:ptr
+877c50	28	-	7f00bc:ptr
+877c6c	28	-	7f00c4:ptr
+877c88	24	-	7f00cc:ptr
+877ca0	28	-	7f00d4:ptr
+877cbc	16	-	7f00dc:ptr
+877ccc	24	-	7f00e4:ptr
+877ce4	24	-	7f00ec:ptr
+877cfc	24	-	7f00f4:ptr
+877d14	16	-	7f00fc:ptr
+877d24	24	-	7f0104:ptr
+877d3c	16	-	7f010c:ptr
+877d4c	12	-	7f0114:ptr
+877d58	16	-	7f011c:ptr
+877d68	28	-	7f0124:ptr
+877d84	24	-	7f012c:ptr
+877d9c	12	-	7f0134:ptr
+877da8	28	-	7f013c:ptr
+877dc4	16	-	7f0144:ptr
+877dd4	28	-	7f014c:ptr
+877df0	24	-	7f0154:ptr
+877e08	24	-	7f015c:ptr
+877e20	28	-	7f0164:ptr
+877e3c	16	-	7f016c:ptr
+877e4c	24	-	7f0174:ptr
+877e64	16	-	7f017c:ptr
+877e74	24	-	7f0184:ptr
+877e8c	20	-	7f018c:ptr
+877ea0	24	-	7f0194:ptr
+877eb8	28	-	7f019c:ptr
+877ed4	24	-	7f01a4:ptr
+877eec	28	-	7f01ac:ptr
+877f08	16	-	7f01b4:ptr
+877f18	28	-	7f01bc:ptr
+877f34	28	-	7f01c4:ptr
+877f50	24	-	7f01cc:ptr
+877f68	24	-	7f01d4:ptr
+877f80	28	-	7f01dc:ptr
+877f9c	20	-	7f01e4:ptr
+877fb0	20	-	7f01ec:ptr
+877fc4	16	-	7f01f4:ptr
+877fd4	28	-	7f01fc:ptr
+877ff0	24	-	7f0204:ptr
+878008	24	-	7f020c:ptr
+878020	24	-	7f0214:ptr
+878038	20	-	7f021c:ptr
+87804c	24	-	7f0224:ptr
+878064	20	-	7f022c:ptr
+878078	20	-	7f0234:ptr
+87808c	28	-	7f023c:ptr
+8780a8	20	-	7f0244:ptr
+8780bc	16	-	7f024c:ptr
+8780cc	24	-	7f0254:ptr
+8780e4	24	-	7f025c:ptr
+8780fc	12	-	7f0264:ptr
+878108	24	-	7f026c:ptr
+878120	12	-	7f0274:ptr
+87812c	24	-	7f027c:ptr
+878144	24	-	7f0284:ptr
+87815c	12	-	7f028c:ptr
+878168	24	-	7f0294:ptr
+878180	16	-	7f029c:ptr
+878190	24	-	7f02a4:ptr
+8781a8	20	-	7f02ac:ptr
+8781bc	24	-	7f02b4:ptr
+8781d4	24	-	7f02bc:ptr
+8781ec	20	-	7f02c4:ptr
+878200	24	-	7f02cc:ptr
+878218	24	-	7f02d4:ptr
+878230	20	-	7f02dc:ptr
+878244	16	-	7f02e4:ptr
+878254	16	-	7f02ec:ptr
+878264	20	-	7f02f4:ptr
+878278	24	-	7f02fc:ptr
+878290	24	-	7f0304:ptr
+8782a8	24	-	7f030c:ptr
+8782c0	20	-	7f0314:ptr
+8782d4	12	-	7f031c:ptr
+8782e0	16	-	7f0324:ptr
+8782f0	24	-	7f032c:ptr
+878308	16	-	7f0334:ptr
+878318	24	-	7f033c:ptr
+878330	16	-	7f0344:ptr
+878340	16	-	7f034c:ptr
+878350	20	-	7f0354:ptr
+878364	20	-	7f035c:ptr
+878378	24	-	7f0364:ptr
+878390	12	-	7f036c:ptr
+87839c	16	-	7f0374:ptr
+8783ac	16	-	7f037c:ptr
+8783bc	16	-	7f0384:ptr
+8783cc	16	-	7f038c:ptr
+8783dc	24	-	7f0394:ptr
+8783f4	12	-	7f039c:ptr
+8784ac	12	-	497e5c:push
+8784b8	8	-	497e7c:push
+8784d4	40	-	4982c5:push
+8784fc	44	-	4983eb:push
+87852c	28	-	498457:push
+87857c	12	-	49857f:push
+878588	12	-	4985a6:push
+8785a8	56	-	498713:push
+8786c0	36	-	49b151:push
+8786e8	44	-	49c306:push
+878714	16	-	49d456:push
+87b630	8	-	878728:ptr
+87b638	8	-	878730:ptr
+87b640	8	-	878738:ptr
+87b650	8	-	878748:ptr
+87b658	12	-	878750:ptr
+87b664	8	-	878758:ptr
+87b66c	8	-	878760:ptr
+87b674	8	-	878768:ptr
+87b67c	12	-	878770:ptr
+87b688	12	-	878778:ptr
+87b694	12	-	878780:ptr
+87b6a0	12	-	878788:ptr
+87b6ac	12	-	878790:ptr
+87b6b8	12	-	878798:ptr
+87b6c4	12	-	8787a0:ptr
+87b6d0	12	-	8787a8:ptr
+87b6dc	12	-	8787b0:ptr
+87b6e8	12	-	8787b8:ptr
+87b6f4	12	-	8787c0:ptr
+87b700	8	-	879808:ptr
+87b708	8	-	879814:ptr
+87b710	8	-	879820:ptr
+87b718	8	-	87982c:ptr
+87b720	8	-	879838:ptr
+87b728	8	-	879844:ptr
+87b730	8	-	879850:ptr
+87b738	8	-	87985c:ptr
+87b740	8	-	879868:ptr
+87b748	8	-	879874:ptr
+87b750	8	-	879880:ptr
+87b758	8	-	87988c:ptr
+87b760	8	-	879898:ptr
+87b768	8	-	8798a4:ptr
+87b770	8	-	8798b0:ptr
+87b778	8	-	8798bc:ptr
+87b780	8	-	8798c8:ptr
+87b788	8	-	8798d4:ptr
+87b790	8	-	8798e0:ptr
+87b798	8	-	8798ec:ptr
+87b7a0	8	-	8798f8:ptr
+87b7a8	8	-	879904:ptr
+87b7b0	8	-	879910:ptr
+87b7b8	8	-	87991c:ptr
+87b7c0	4	-	879928:ptr
+87b7c4	8	-	879934:ptr
+87b7cc	8	-	879940:ptr
+87b7d4	8	-	87994c:ptr
+87b7dc	8	-	879958:ptr
+87b7e4	8	-	879964:ptr
+87b7ec	8	-	879970:ptr
+87b7f4	8	-	87997c:ptr
+87b7fc	8	-	879988:ptr
+87b804	8	-	879994:ptr
+87b80c	8	-	8799a0:ptr
+87b814	8	-	8799ac:ptr
+87b81c	8	-	8799b8:ptr
+87b824	8	-	8799c4:ptr
+87b82c	8	-	8799d0:ptr
+87b834	8	-	8799dc:ptr
+87b83c	8	-	8799e8:ptr
+87b844	8	-	8799f4:ptr
+87b84c	8	-	879a00:ptr
+87b854	4	-	879a0c:ptr
+87b858	8	-	879a18:ptr
+87b860	8	-	879a24:ptr
+87b868	8	-	879a30:ptr
+87b870	8	-	879a3c:ptr
+87b878	8	-	879a48:ptr
+87b880	8	-	879a54:ptr
+87b888	8	-	879a60:ptr
+87b890	8	-	879a6c:ptr
+87b898	8	-	879a78:ptr
+87b8a0	8	-	879a84:ptr
+87b8a8	8	-	879a90:ptr
+87b8b0	8	-	879a9c:ptr
+87b8b8	8	-	879aa8:ptr
+87b8c0	8	-	879ab4:ptr
+87b8c8	8	-	879ac0:ptr
+87b8d0	8	-	879acc:ptr
+87b8d8	8	-	879ad8:ptr
+87b8e0	8	-	879ae4:ptr
+87b8e8	8	-	879af0:ptr
+87b8f0	8	-	879afc:ptr
+87b8f8	8	-	879b08:ptr
+87b900	8	-	879b14:ptr
+87b908	8	-	879b20:ptr
+87b910	8	-	879b2c:ptr
+87b918	8	-	879b38:ptr
+87b920	8	-	879b44:ptr
+87b928	4	-	879b50:ptr
+87b92c	8	-	879b5c:ptr
+87b934	8	-	879b68:ptr
+87b93c	8	-	879b74:ptr
+87b944	8	-	879b80:ptr
+87b94c	8	-	879b8c:ptr
+87b954	4	-	879b98:ptr
+87b958	8	-	879ba4:ptr
+87b960	8	-	879bb0:ptr
+87b968	8	-	879bbc:ptr
+87b970	8	-	879bc8:ptr
+87b978	8	-	879bd4:ptr
+87b980	8	-	879be0:ptr
+87b988	8	-	879bec:ptr
+87b990	8	-	879bf8:ptr
+87b998	4	-	879c04:ptr
+87b99c	8	-	879c10:ptr
+87b9a4	8	-	879c1c:ptr
+87b9ac	8	-	879c28:ptr
+87b9b4	8	-	879c34:ptr
+87b9bc	8	-	879c40:ptr
+87b9c4	8	-	879c4c:ptr
+87b9cc	8	-	879c58:ptr
+87b9d4	8	-	879c64:ptr
+87b9dc	8	-	879c70:ptr
+87b9e4	8	-	879c7c:ptr
+87b9ec	8	-	879c88:ptr
+87b9f4	8	-	879c94:ptr
+87b9fc	8	-	879ca0:ptr
+87ba04	8	-	879cac:ptr
+87ba0c	8	-	879cb8:ptr
+87ba14	8	-	879cc4:ptr
+87ba1c	8	-	879cd0:ptr
+87ba24	8	-	879cdc:ptr
+87ba2c	8	-	879ce8:ptr
+87ba34	8	-	879cf4:ptr
+87ba3c	8	-	879d00:ptr
+87ba44	8	-	879d0c:ptr
+87ba4c	8	-	879d18:ptr
+87ba54	8	-	879d24:ptr
+87ba5c	8	-	879d30:ptr
+87ba64	8	-	879d3c:ptr
+87ba6c	8	-	879d48:ptr
+87ba74	8	-	879d54:ptr
+87ba7c	8	-	879d60:ptr
+87ba84	8	-	879d6c:ptr
+87ba8c	8	-	879d78:ptr
+87ba94	8	-	879d84:ptr
+87ba9c	8	-	879d90:ptr
+87baa4	8	-	879d9c:ptr
+87baac	8	-	879da8:ptr
+87bab4	8	-	879db4:ptr
+87babc	8	-	879dc0:ptr
+87bac4	8	-	879dcc:ptr
+87bacc	8	-	879dd8:ptr
+87bad4	8	-	879de4:ptr
+87badc	8	-	879df0:ptr
+87bae4	8	-	879dfc:ptr
+87baec	8	-	879e08:ptr
+87baf4	8	-	879e14:ptr
+87bafc	8	-	879e20:ptr
+87bb04	4	-	879e2c:ptr
+87bb08	8	-	879e38:ptr
+87bb10	12	-	879e44:ptr
+87bb1c	8	-	879e50:ptr
+87bb24	8	-	879e5c:ptr
+87bb2c	8	-	879e68:ptr
+87bb34	8	-	879e74:ptr
+87bb3c	4	-	879e80:ptr
+87bb40	8	-	879e8c:ptr
+87bb48	8	-	879e98:ptr
+87bb50	8	-	879ea4:ptr
+87bb58	8	-	879eb0:ptr
+87bb60	8	-	879ebc:ptr
+87bb68	8	-	879ec8:ptr
+87bb70	8	-	879ed4:ptr
+87bb78	12	-	879ee0:ptr
+87bb84	8	-	879eec:ptr
+87bb8c	8	-	879ef8:ptr
+87bb94	8	-	879f04:ptr
+87bb9c	8	-	879f10:ptr
+87bba4	8	-	879f1c:ptr
+87bbac	8	-	879f28:ptr
+87bbb4	8	-	879f34:ptr
+87bbbc	8	-	879f40:ptr
+87bbc4	8	-	879f4c:ptr
+87bbcc	8	-	879f58:ptr
+87bbd4	8	-	879f64:ptr
+87bbdc	8	-	879f70:ptr
+87bbe4	8	-	879f7c:ptr
+87bbec	8	-	879f88:ptr
+87bbf4	8	-	879f94:ptr
+87bbfc	8	-	879fa0:ptr
+87bc04	8	-	879fac:ptr
+87bc0c	8	-	879fb8:ptr
+87bc14	8	-	879fc4:ptr
+87bc1c	8	-	879fd0:ptr
+87bc24	4	ARR	879fdc:ptr
+87bc28	8	ARR	
+87bc30	8	ARR	
+87bc38	8	ARR	
+87bc40	8	ARR	
+87bc48	8	ARR	
+87bc50	8	ARR	
+87bc58	8	ARR	
+87bc60	8	ARR	
+87bc68	8	ARR	
+87bc70	8	ARR	
+87bc78	8	ARR	
+87bc80	8	ARR	
+87bc88	8	ARR	
+87bc90	8	ARR	
+87bc98	8	ARR	
+87bca0	8	ARR	
+87bca8	8	ARR	
+87bcb0	8	ARR	
+87bcb8	8	ARR	
+87bcc0	8	ARR	
+87bcc8	8	ARR	
+87bcd0	8	ARR	
+87bcd8	8	ARR	
+87bce0	8	ARR	
+87bce8	8	ARR	
+87bcf0	8	ARR	
+87bcf8	8	ARR	
+87bd00	8	ARR	
+87bd08	8	ARR	
+87bd10	8	ARR	
+87bd18	8	ARR	
+87bd20	8	ARR	
+87bd28	8	ARR	
+87bd30	8	ARR	
+87bd38	8	ARR	
+87bd40	8	ARR	
+87bd48	8	ARR	
+87bd50	8	ARR	
+87bd58	12	ARR	
+87bd64	8	ARR	
+87bd6c	8	ARR	
+87bd74	8	ARR	
+87bd7c	8	ARR	
+87bd84	8	ARR	
+87bd8c	8	ARR	
+87bd94	8	ARR	
+87bd9c	8	ARR	
+87bda4	8	ARR	
+87bdac	4	ARR	
+87bdb0	8	ARR	
+87bdb8	8	ARR	
+87bdc0	8	ARR	
+87bdc8	8	ARR	
+87bdd0	8	ARR	
+87bdd8	8	ARR	
+87bde0	8	ARR	
+87bde8	8	ARR	
+87bdf0	8	ARR	
+87bdf8	8	ARR	
+87be00	8	ARR	
+87be08	8	ARR	
+87be10	8	ARR	
+87be18	8	ARR	
+87be20	4	ARR	
+87be24	8	ARR	
+87be2c	8	ARR	
+87be34	8	ARR	
+87be3c	8	ARR	
+87be44	8	ARR	
+87be4c	8	ARR	
+87be54	8	ARR	
+87be5c	8	ARR	
+87be64	8	ARR	
+87be6c	8	ARR	
+87be74	8	ARR	
+87be7c	4	ARR	
+87be80	8	ARR	
+87be88	8	ARR	
+87be90	8	ARR	
+87be98	8	ARR	
+87bea0	12	ARR	
+87beac	8	ARR	
+87beb4	12	ARR	
+87bec0	8	ARR	
+87bec8	8	ARR	
+87bed0	8	ARR	
+87bed8	8	ARR	
+87bee0	8	ARR	
+87bee8	8	ARR	
+87bef0	8	ARR	
+87bef8	8	ARR	
+87bf00	8	ARR	
+87bf08	8	ARR	
+87bf10	8	ARR	
+87bf18	8	ARR	
+87bf20	8	ARR	
+87bf28	8	ARR	
+87bf30	8	ARR	
+87bf38	8	ARR	
+87bf40	8	ARR	
+87bf48	8	ARR	
+87bf50	4	ARR	
+87bf54	8	ARR	
+87bf5c	8	ARR	
+87bf64	8	ARR	
+87bf6c	8	ARR	
+87bf74	8	ARR	
+87bf7c	8	ARR	
+87bf84	8	ARR	
+87bf8c	8	ARR	
+87bf94	8	ARR	
+87bf9c	8	ARR	
+87bfa4	8	ARR	
+87bfac	8	ARR	
+87bfb4	8	ARR	
+87bfbc	8	ARR	
+87bfc4	8	ARR	
+87bfcc	8	ARR	
+87bfd4	8	ARR	
+87bfdc	8	ARR	
+87bfe4	8	ARR	
+87bfec	8	ARR	
+87bff4	8	ARR	
+87bffc	8	ARR	
+87c004	8	ARR	
+87c00c	8	ARR	
+87c014	8	ARR	
+87c01c	8	ARR	
+87c024	8	ARR	
+87c02c	8	ARR	
+87c034	8	ARR	
+87c03c	8	ARR	
+87c044	8	ARR	
+87c04c	8	ARR	
+87c054	8	ARR	
+87c05c	8	ARR	
+87c064	8	ARR	
+87c06c	12	ARR	
+87c078	8	ARR	
+87c080	8	ARR	
+87c088	8	ARR	
+87c090	8	ARR	
+87c098	8	ARR	
+87c0a0	8	ARR	
+87c0a8	12	ARR	
+87c0b4	8	ARR	
+87c0bc	8	ARR	
+87c0c4	8	ARR	
+87c0cc	8	ARR	
+87c0d4	8	ARR	
+87c0dc	8	ARR	
+87c0e4	8	ARR	
+87c0ec	8	ARR	
+87c0f4	8	ARR	
+87c0fc	8	ARR	
+87c104	8	ARR	
+87c10c	8	ARR	
+87c114	8	ARR	
+87c11c	8	ARR	
+87c124	8	ARR	
+87c12c	8	ARR	
+87c134	8	ARR	
+87c13c	8	ARR	
+87c144	8	ARR	
+87c14c	8	ARR	
+87c154	8	ARR	
+87c15c	8	ARR	
+87c164	8	ARR	
+87c16c	8	ARR	
+87c174	8	ARR	
+87c17c	8	ARR	
+87c184	8	ARR	
+87c18c	8	ARR	
+87c194	8	ARR	
+87c19c	8	ARR	
+87c1a4	8	ARR	
+87c1ac	8	ARR	
+87c1b4	8	ARR	
+87c1bc	8	ARR	
+87c1c4	8	ARR	
+87c1cc	8	ARR	
+87c1d4	8	ARR	
+87c1dc	8	ARR	
+87c1e4	8	ARR	
+87c1ec	8	ARR	
+87c1f4	8	ARR	
+87c1fc	8	ARR	
+87c204	8	ARR	
+87c20c	8	ARR	
+87c214	4	ARR	
+87c218	8	ARR	
+87c220	8	ARR	
+87c228	8	ARR	
+87c230	8	ARR	
+87c238	8	ARR	
+87c240	8	ARR	
+87c248	12	ARR	
+87c254	8	ARR	
+87c25c	8	ARR	
+87c264	8	ARR	
+87c26c	8	ARR	
+87c274	8	ARR	
+87c27c	8	ARR	
+87c284	8	ARR	
+87c28c	8	ARR	
+87c294	8	ARR	
+87c29c	8	ARR	
+87c2a4	8	ARR	
+87c2ac	8	ARR	
+87c2b4	8	ARR	
+87c2bc	8	ARR	
+87c2c4	8	ARR	
+87c2cc	8	ARR	
+87c2d4	8	ARR	
+87c2dc	8	ARR	
+87c2e4	8	ARR	
+87c2ec	8	ARR	
+87c2f4	8	ARR	
+87c2fc	8	ARR	
+87c304	8	ARR	
+87c30c	8	ARR	
+87c314	8	ARR	
+87c31c	4	ARR	
+87c320	8	ARR	
+87c328	8	ARR	
+87c330	8	ARR	
+87c338	12	ARR	
+87c344	8	ARR	
+87c34c	8	ARR	
+87c354	12	ARR	
+87c360	8	ARR	
+87c368	8	ARR	
+87c370	8	ARR	
+87c378	8	ARR	
+87c380	8	ARR	
+87c388	8	ARR	
+87c390	8	ARR	
+87c398	8	ARR	
+87c3a0	8	ARR	
+87c3a8	8	ARR	
+87c3b0	8	ARR	
+87c3b8	8	ARR	
+87c3c0	8	ARR	
+87c3c8	8	ARR	
+87c3d0	8	ARR	
+87c3d8	8	ARR	
+87c3e0	8	ARR	
+87c3e8	8	ARR	
+87c3f0	8	ARR	
+87c3f8	8	ARR	
+87c400	8	ARR	
+87c408	8	ARR	
+87c410	8	ARR	
+87c418	8	ARR	
+87c420	8	ARR	
+87c428	8	ARR	
+87c430	8	ARR	
+87c438	8	ARR	
+87c440	8	ARR	
+87c448	8	ARR	
+87c450	8	ARR	
+87c458	8	ARR	
+87c460	8	ARR	
+87c468	8	ARR	
+87c470	8	ARR	
+87c478	8	ARR	
+87c480	8	ARR	
+87c488	8	ARR	
+87c490	8	ARR	
+87c498	8	ARR	
+87c4a0	8	ARR	
+87c4a8	8	ARR	
+87c4b0	8	ARR	
+87c4b8	8	ARR	
+87c4c0	8	ARR	
+87c4c8	8	ARR	
+87c4d0	8	ARR	
+87c4d8	8	ARR	
+87c4e0	8	ARR	
+87c4e8	8	ARR	
+87c4f0	8	ARR	
+87c4f8	8	ARR	
+87c500	8	ARR	
+87c508	4	ARR	
+87c50c	8	ARR	
+87c514	8	ARR	
+87c51c	8	ARR	
+87c524	8	ARR	
+87c52c	8	ARR	
+87c534	8	ARR	
+87c53c	8	ARR	
+87c544	8	ARR	
+87c54c	8	ARR	
+87c554	8	ARR	
+87c55c	8	ARR	
+87c564	8	ARR	
+87c56c	8	ARR	
+87c574	8	ARR	
+87c57c	8	ARR	
+87c584	8	ARR	
+87c58c	8	ARR	
+87c594	8	ARR	
+87c59c	8	ARR	
+87c5a4	8	ARR	
+87c5ac	8	ARR	
+87c5b4	8	ARR	
+87c5bc	8	ARR	
+87c5c4	8	ARR	
+87c5cc	8	ARR	
+87c5d4	8	ARR	
+87c5dc	8	ARR	
+87c5e4	8	ARR	
+87c5ec	8	ARR	
+87c5f4	8	ARR	
+87c5fc	8	ARR	
+87c604	8	ARR	
+87c60c	8	ARR	
+87c614	8	ARR	
+87c61c	8	ARR	
+87c624	8	ARR	
+87c62c	8	ARR	
+87c634	8	ARR	
+87c63c	8	ARR	
+87c644	8	ARR	
+87c64c	8	ARR	
+87c654	8	ARR	
+87c65c	8	ARR	
+87c664	8	ARR	
+87c66c	8	ARR	
+87c674	8	ARR	
+87c67c	8	ARR	
+87c684	8	ARR	
+87c68c	8	ARR	
+87c694	8	ARR	
+87c69c	8	ARR	
+87c6a4	4	ARR	
+87c6a8	8	ARR	
+87c6b0	8	ARR	
+87c6b8	8	ARR	
+87c6c0	8	ARR	
+87c6c8	8	ARR	
+87c6d0	8	ARR	
+87c6d8	8	ARR	
+87c6e0	12	ARR	
+87c6ec	8	ARR	
+87c6f4	8	ARR	
+87c6fc	8	ARR	
+87c704	8	ARR	
+87c70c	8	ARR	
+87c714	8	ARR	
+87c71c	8	ARR	
+87c724	8	ARR	
+87c72c	8	ARR	
+87c734	4	ARR	
+87c738	4	ARR	
+87c73c	8	ARR	
+87c744	8	ARR	
+87c74c	8	ARR	
+87c754	8	ARR	
+87c75c	8	ARR	
+87c764	8	ARR	
+87c76c	8	ARR	
+87c774	4	ARR	
+87c778	8	ARR	
+87c780	8	ARR	
+87c788	8	ARR	
+87c790	8	ARR	
+87c798	8	ARR	
+87c7a0	8	ARR	
+87c7a8	8	ARR	
+87c7b0	8	ARR	
+87c7b8	8	ARR	
+87c7c0	8	ARR	
+87c7c8	8	ARR	
+87c7d0	8	ARR	
+87c7d8	8	ARR	
+87c7e0	8	ARR	
+87c7e8	8	ARR	
+87c7f0	8	ARR	
+87c7f8	8	ARR	
+87c800	8	ARR	
+87c808	8	ARR	
+87c810	8	ARR	
+87c818	8	ARR	
+87c820	8	ARR	
+87c828	8	ARR	
+87c830	8	ARR	
+87c838	8	ARR	
+87c840	8	ARR	
+87c848	8	ARR	
+87c850	8	ARR	
+87c858	8	ARR	
+87c860	8	ARR	
+87c868	8	ARR	
+87c870	8	ARR	
+87c878	8	ARR	
+87c880	8	ARR	
+87c888	8	ARR	
+87c890	8	ARR	
+87c898	8	ARR	
+87c8a0	8	ARR	
+87c8a8	8	ARR	
+87c8b0	8	ARR	
+87c8b8	8	ARR	
+87c8c0	8	ARR	
+87c8c8	8	ARR	
+87c8d0	8	ARR	
+87c8d8	8	ARR	
+87c8e0	8	ARR	
+87c8e8	8	ARR	
+87c8f0	8	ARR	
+87c8f8	8	ARR	
+87c900	8	ARR	
+87c908	8	ARR	
+87c910	8	ARR	
+87c918	8	ARR	
+87c920	8	ARR	
+87c928	8	ARR	
+87c930	8	ARR	
+87c938	8	ARR	
+87c940	4	ARR	
+87c944	8	-	87b600:ptr
+87c94c	8	-	87b604:ptr
+87c954	8	-	87b608:ptr
+87c95c	8	-	87b60c:ptr
+87c964	8	-	87b610:ptr
+87c96c	8	-	87b614:ptr
+87c974	8	-	87b618:ptr
+87c97c	8	-	87b61c:ptr
+87c98c	8	-	4bc6d9:mov
+87c994	8	-	4bc6ef:mov
+87c99c	8	-	4bc705:mov
+87c9e0	8	-	4bc9aa:mov
+87ca18	40	-	4bddfb:push
+87ca60	16	-	4bf219:push
+87ca70	16	-	4bf230:push
+87cc84	8	-	87cc68:ptr
+87cc8c	8	-	87cc74:ptr
+87ccb8	24	-	4c4608:push
+87ccd0	32	-	4c4ef1:push
+87ccf0	28	-	4c4f0c:push
+87cd0c	20	-	4c4f27:push
+87cd98	28	-	4ccb5c:push
+87cdb4	28	-	4ccbe3:push
+87cf60	12	-	87ce18:ptr
+87cf6c	12	-	87ce20:ptr
+87cf78	12	-	87ce28:ptr
+87cf84	12	-	87ce30:ptr
+87cf90	12	-	87ce38:ptr
+87cf9c	8	-	87ce40:ptr
+87cfa4	8	-	87ce48:ptr
+87cfac	8	-	87ce50:ptr
+87cfb4	8	-	87ce58:ptr
+87cfbc	8	-	87ce60:ptr
+87cfc4	8	-	87ce68:ptr
+87cfcc	8	-	87ce70:ptr
+87cfd4	8	-	87ce78:ptr
+87cfdc	8	-	87ce80:ptr
+87cfe4	8	-	87ce88:ptr
+87cfec	8	-	87ce90:ptr
+87cff4	8	-	87ce98:ptr
+87cffc	8	-	87cea0:ptr
+87d004	8	-	87cea8:ptr
+87d00c	8	-	87ceb0:ptr
+87d014	8	-	87ceb8:ptr
+87d01c	8	-	87cec0:ptr
+87d024	8	-	87cec8:ptr
+87d02c	8	-	87ced0:ptr
+87d034	8	-	87ced8:ptr
+87d03c	8	-	87cee0:ptr
+87d044	12	-	87cee8:ptr
+87d050	12	-	87cef0:ptr
+87d05c	12	-	87cef8:ptr
+87d068	8	-	87cf00:ptr
+87d070	12	-	87cf08:ptr
+87d07c	12	-	87cf10:ptr
+87d088	12	-	87cf18:ptr
+87d094	8	-	87cf20:ptr
+87d09c	8	-	87cf28:ptr
+87d0a4	12	-	87cf30:ptr
+87d0b8	8	-	87cf40:ptr
+87d0c0	8	-	87cf48:ptr
+87d0c8	12	-	87cf50:ptr
+87d12c	8	-	4d7239:push
+87d134	8	-	4d73bc:mov
+87d13c	20	-	4dee87:push
+87d150	20	-	4deeb6:push
+87d358	32	-	4e0354:push
+87d378	8	-	4e0364:push
+87d380	28	-	4e053c:push
+87d39c	8	-	4e054c:push
+87d54c	20	-	4e1f4a:push
+87d560	20	-	4e1fa9:push
+87d574	20	-	4e2069:push
+87d588	12	-	4e2261:push
+87d5e4	8	-	87d5b8:ptr
+87d5ec	8	-	87d5c4:ptr
+87d5f4	8	-	87d5d0:ptr
+87d620	20	-	4e58fc:push
+87d634	28	-	4e5ad6:push
+87d650	20	-	4e7a3e:push
+87d898	28	-	4e9ad7:push
+87d8b4	32	-	4e9b24:push
+87d9bc	8	-	4ea26a:push
+87d9c4	32	-	4ea283:push
+87d9e4	40	-	4eaacd:push
+87da0c	60	-	4eab56:push
+87da48	32	-	4eaba7:push
+87da68	124	-	4eca28:push
+87dae4	40	-	4ed753:push
+87db84	12	-	4efc09:push
+87db98	12	-	4f467c:push
+87dba4	12	-	4f468f:push
+87dbb0	12	-	4f47b1:push
+87dbbc	12	-	4f6054:movm
+87dbd0	12	-	4f7bdc:push
+87dbdc	12	-	4f7bef:push
+87dbe8	12	-	4f7d11:push
+87dbf4	12	-	4f8ce3:movm
+87dc08	12	-	4fa14c:push
+87dc14	12	-	4fa15f:push
+87dc20	12	-	4fa281:push
+87dc2c	8	-	4fb259:movm
+87dd08	12	-	4fda1b:push
+87dd14	12	-	4ff8c0:movm
+87de04	12	-	502195:push
+87de18	12	-	50526f:push
+87de24	12	-	505282:push
+87de30	12	-	5053a4:push
+87de44	12	-	50875f:push
+87de50	12	-	508772:push
+87de5c	12	-	508894:push
+87deb4	12	-	50b0de:push
+87dec0	20	-	50b1be:push
+87ded4	16	-	50b1ff:push
+87deec	56	-	50f6e0:push
+87e1bc	16	-	515de1:push
+87e1cc	8	-	516431:push
+87e1d4	16	-	516a71:push
+87e1e4	28	-	516ab2:push
+87e200	32	-	516b31:push
+87e220	20	-	5176b6:push
+87e234	24	-	51771a:push
+87e24c	40	-	517857:push
+87e274	40	-	517b12:push
+87e490	16	-	519738:push
+87e4a0	8	-	51981f:push
+87e4c8	20	-	51a8fb:push
+87e4dc	24	-	51a922:push
+87e4f4	16	-	51c6a7:push
+87f1b4	12	-	527372:push
+87f1c0	28	-	527478:push
+87f1dc	12	-	527508:push
+87f1e8	12	-	527861:push
+87f1f4	24	-	528385:push
+87f20c	4	-	529dbb:movm
+87f210	4	-	529dc2:movm
+87f214	4	-	529dc9:movm
+87f218	4	-	529dd0:movm
+87f21c	4	-	529dd7:movm
+87f220	4	-	529dde:movm
+87f224	4	-	529de5:movm
+87f228	16	-	52a432:push
+87f238	20	-	52b835:push
+87f25c	20	-	52e86d:push
+87f270	28	-	52e8a2:push
+87f408	8	-	52f6f4:push
+87f410	32	-	52fbd0:push
+87f430	8	-	52fbe0:push
+87f438	36	-	52fef5:push
+87f45c	8	-	52ff05:push
+87f464	36	-	53012d:push
+87f488	8	-	530154:push
+87f490	28	-	530293:push
+87f4b4	12	-	5320a4:push
+87f4c0	16	-	5320b8:push
+87f4d0	12	-	5320cc:push
+87f4dc	16	-	5320e0:push
+87f4ec	12	-	5320f4:push
+87f4f8	20	-	532108:push
+87f50c	20	-	53211c:push
+87fd08	8	-	87fa68:ptr
+87fd10	4	-	87fa70:ptr
+87fd14	4	-	87fa78:ptr
+87fd18	8	-	87fa80:ptr
+87fd20	12	-	87fa88:ptr
+87fd2c	12	-	87fa90:ptr
+87fd38	8	-	87fa98:ptr
+87fd40	8	-	87faa0:ptr
+87fd48	8	-	87faa8:ptr
+87fd50	8	-	87fab0:ptr
+87fd58	8	-	87fab8:ptr
+87fd60	8	-	87fac0:ptr
+87fd68	8	-	87fac8:ptr
+87fd70	8	-	87fad0:ptr
+87fd78	8	-	87fad8:ptr
+87fd80	8	-	87fae0:ptr
+87fd88	8	-	87fae8:ptr
+87fd90	8	-	87faf0:ptr
+87fd98	8	-	87faf8:ptr
+87fda0	8	-	87fb00:ptr
+87fda8	8	-	87fb08:ptr
+87fdb0	8	-	87fb10:ptr
+87fdb8	8	-	87fb18:ptr
+87fdc0	8	-	87fb20:ptr
+87fdc8	8	-	87fb28:ptr
+87fdd0	8	-	87fb30:ptr
+87fdd8	8	-	87fb38:ptr
+87fde0	8	-	87fb40:ptr
+87fdf0	8	-	87fb50:ptr
+87fdf8	8	-	87fb58:ptr
+87fe00	8	-	87fb60:ptr
+87fe08	12	-	87fb68:ptr
+87fe14	4	-	87fb70:ptr
+87fe18	4	-	87fb78:ptr
+87fe1c	8	-	87fb80:ptr
+87fe24	8	-	87fb88:ptr
+87fe2c	8	-	87fb90:ptr
+87fe34	8	-	87fb98:ptr
+87fe3c	8	-	87fba0:ptr
+87fe44	8	-	87fba8:ptr
+87fe4c	8	-	87fbb0:ptr
+87fe54	8	-	87fbb8:ptr
+87fe5c	8	-	87fbc0:ptr
+87fe64	12	-	87fbc8:ptr
+87fe70	12	-	87fbd0:ptr
+87fe7c	12	-	87fbd8:ptr
+87fe88	12	-	87fbe0:ptr
+87fe94	12	-	87fbe8:ptr
+87fea0	12	-	87fbf0:ptr
+87feac	12	-	87fbf8:ptr
+87feb8	12	-	87fc00:ptr
+87fec4	8	-	87fc08:ptr
+87fecc	8	-	87fc10:ptr
+87fed4	8	-	87fc18:ptr
+87fedc	8	-	87fc20:ptr
+87fee4	8	-	87fc28:ptr
+87feec	8	-	87fc30:ptr
+87fef4	8	-	87fc38:ptr
+87fefc	8	-	87fc40:ptr
+87ff04	8	-	87fc48:ptr
+87ff0c	8	-	87fc50:ptr
+87ff14	8	-	87fc58:ptr
+87ff1c	8	-	87fc60:ptr
+87ff24	8	-	87fc68:ptr
+87ff2c	12	-	87fc70:ptr
+87ff38	12	-	87fc78:ptr
+87ff44	12	-	87fc80:ptr
+87ff50	12	-	87fc88:ptr
+87ff5c	12	-	87fc90:ptr
+87ff68	12	-	87fc98:ptr
+87ff74	12	-	87fca0:ptr
+87ff80	12	-	87fca8:ptr
+87ff8c	8	-	87fcb0:ptr
+87ff94	12	-	87fcb8:ptr
+87ffa0	12	-	87fcc0:ptr
+87ffac	8	-	87fcc8:ptr
+87ffb4	8	-	87fcd0:ptr
+87ffbc	8	-	87fcd8:ptr
+87ffc4	8	-	87fce0:ptr
+87ffcc	4	-	87fce8:ptr
+87ffd0	4	-	87fcf0:ptr
+8801b0	8	-	87ffe0:ptr
+8801b8	4	-	87ffe4:ptr
+8801bc	8	-	87ffe8:ptr
+8801c4	8	-	87ffec:ptr
+8801cc	4	-	87fff0:ptr
+8801d0	4	-	87fff4:ptr
+8801d4	8	-	87fff8:ptr
+8801dc	4	-	87fffc:ptr
+8801e0	4	-	880000:ptr
+8801e4	8	-	880004:ptr
+8801ec	4	-	880008:ptr
+8801f0	4	-	88000c:ptr
+8801f4	8	-	880010:ptr
+8801fc	8	-	880014:ptr
+880204	8	-	880018:ptr
+88020c	12	-	88001c:ptr
+880218	4	-	880020:ptr
+88021c	4	-	880024:ptr
+880220	4	-	880028:ptr
+880224	4	-	88002c:ptr
+880228	4	-	880030:ptr
+88022c	4	-	880034:ptr
+880230	4	-	880038:ptr
+880234	4	-	88003c:ptr
+880238	4	-	880040:ptr
+88023c	4	-	880044:ptr
+880240	4	-	880048:ptr
+880244	4	-	88004c:ptr
+880248	4	-	880050:ptr
+88024c	4	-	880054:ptr
+880250	4	-	880058:ptr
+880254	4	-	88005c:ptr
+880258	4	-	880060:ptr
+88025c	4	-	880064:ptr
+880260	4	-	880068:ptr
+880264	4	-	88006c:ptr
+880268	4	-	880070:ptr
+88026c	4	-	880074:ptr
+880270	4	-	880078:ptr
+880274	4	-	88007c:ptr
+880278	4	-	880080:ptr
+88027c	4	-	880084:ptr
+880280	4	-	880088:ptr
+880284	4	-	88008c:ptr
+880288	4	-	880090:ptr
+88028c	4	-	880094:ptr
+880290	4	-	880098:ptr
+880294	4	-	88009c:ptr
+880298	4	-	8800a0:ptr
+88029c	4	-	8800a4:ptr
+8802a0	4	-	8800a8:ptr
+8802a4	4	-	8800ac:ptr
+8802a8	4	-	8800b0:ptr
+8802ac	4	-	8800b4:ptr
+8802b0	4	-	8800b8:ptr
+8802b4	4	-	8800bc:ptr
+8802b8	4	-	8800c0:ptr
+8802bc	4	-	8800c4:ptr
+8802c0	4	-	8800c8:ptr
+8802c4	4	-	8800cc:ptr
+8802c8	4	-	8800d0:ptr
+8802cc	4	-	8800d4:ptr
+8802d0	4	-	8800d8:ptr
+8802d4	4	-	8800dc:ptr
+8802d8	4	-	8800e0:ptr
+8802dc	4	-	8800e4:ptr
+8802e0	4	-	8800e8:ptr
+8802e4	4	-	8800ec:ptr
+8802e8	4	-	8800f0:ptr
+8802ec	4	-	8800f4:ptr
+8802f0	4	-	8800f8:ptr
+8802f4	4	-	8800fc:ptr
+8802f8	4	-	880100:ptr
+8802fc	4	-	880104:ptr
+880300	4	-	880108:ptr
+880304	4	-	88010c:ptr
+880308	4	-	880110:ptr
+88030c	4	-	880114:ptr
+880310	4	-	880118:ptr
+880314	4	-	88011c:ptr
+880318	4	-	880120:ptr
+88031c	4	-	880124:ptr
+880320	4	-	880128:ptr
+880324	4	-	88012c:ptr
+880328	4	-	880130:ptr
+88032c	4	-	880134:ptr
+880330	4	-	880138:ptr
+880334	4	-	88013c:ptr
+880338	4	-	880140:ptr
+88033c	4	-	880144:ptr
+880340	4	-	880148:ptr
+880344	4	-	88014c:ptr
+880348	4	-	880150:ptr
+88034c	4	-	880154:ptr
+880350	4	-	880158:ptr
+880354	4	-	88015c:ptr
+880358	4	-	880160:ptr
+88035c	4	-	880164:ptr
+880360	4	-	880168:ptr
+880364	4	-	88016c:ptr
+880368	4	-	880170:ptr
+88036c	4	-	880174:ptr
+880370	4	-	880178:ptr
+880374	4	-	88017c:ptr
+880378	4	-	880180:ptr
+88037c	4	-	880184:ptr
+880380	4	-	880188:ptr
+880384	4	-	88018c:ptr
+880388	4	-	880190:ptr
+88038c	4	-	880194:ptr
+880390	4	-	880198:ptr
+880394	4	-	88019c:ptr
+880398	4	-	8801a0:ptr
+88039c	4	-	8801a4:ptr
+8803a0	4	-	8801a8:ptr
+8803a4	4	-	8801ac:ptr
+880414	8	-	537afd:mov
+880510	4	-	5385aa:push
+8805dc	8	-	8805c8:ptr
+8806a8	4	-	53b94a:push
+880794	36	-	53db46:push
+8807b8	8	-	53db56:push
+880898	8	-	8807c0:ptr
+8808a0	12	-	8807c8:ptr
+8808ac	8	-	8807d0:ptr
+8808b4	8	-	8807d8:ptr
+8808bc	8	-	8807e0:ptr
+8808c4	12	-	8807e8:ptr
+8808d0	12	-	8807f0:ptr
+8808dc	8	-	8807f8:ptr
+8808e4	8	-	880800:ptr
+8808ec	8	-	880808:ptr
+8808f4	8	-	880810:ptr
+8808fc	8	-	880818:ptr
+880904	8	-	880820:ptr
+88090c	8	-	880828:ptr
+880914	8	-	880830:ptr
+88091c	8	-	880838:ptr
+880924	8	-	880840:ptr
+88092c	8	-	880848:ptr
+88093c	8	-	880858:ptr
+880944	8	-	880860:ptr
+88094c	8	-	880868:ptr
+880954	8	-	880870:ptr
+88095c	12	-	880878:ptr
+880968	8	-	880880:ptr
+880970	8	-	880888:ptr
+880978	12	-	7f6e38:ptr
+880984	20	-	7f6e3c:ptr
+880998	8	-	7f6e40:ptr
+8809a0	12	-	7f6e48:ptr
+8809ac	8	-	7f6e50:ptr
+8809b4	8	-	7f6e58:ptr
+8809bc	8	-	7f6e60:ptr
+8809c4	8	-	7f6e68:ptr
+8809cc	24	-	7f6e6c:ptr
+8809e4	4	-	7f6e70:ptr
+8809e8	8	-	7f6e78:ptr
+8809f0	8	-	7f6e80:ptr
+8809f8	8	-	7f6e88:ptr
+880a00	24	-	7f6e8c:ptr
+880a18	8	-	7f6e90:ptr
+880a20	16	-	7f6e94:ptr
+880a30	8	-	7f6e98:ptr
+880a38	8	-	7f6ea0:ptr
+880a40	8	-	7f6ea8:ptr
+880a48	8	-	7f6eb0:ptr
+880a50	8	-	7f6eb8:ptr
+880a58	8	-	7f6ec0:ptr
+880a60	8	-	7f6ec8:ptr
+880a68	24	-	7f6ecc:ptr
+880a80	8	-	7f6ed0:ptr
+880a88	8	-	7f6ed8:ptr
+880a90	12	-	7f6ee0:ptr
+880a9c	8	-	7f6ee8:ptr
+880aa4	24	-	7f6eec:ptr
+880abc	8	-	7f6ef0:ptr
+880ac4	8	-	7f6ef8:ptr
+880acc	8	-	7f6f00:ptr
+880ad4	24	-	7f6f04:ptr
+880aec	8	-	7f6f08:ptr
+880af4	24	-	7f6f0c:ptr
+880b0c	8	-	7f6f10:ptr
+880b14	12	-	7f6f18:ptr
+880b20	8	-	7f6f20:ptr
+880b28	24	-	7f6f24:ptr
+880b40	8	-	7f6f28:ptr
+880b48	8	-	7f6f30:ptr
+880b50	12	-	7f6f34:ptr
+880b5c	8	-	7f6f38:ptr
+880b64	8	-	7f6f40:ptr
+880b6c	8	-	7f6f48:ptr
+880b74	16	-	7f6f4c:ptr
+880b84	8	-	53f68b:push
+880ba4	8	-	53f9c4:mov
+880bac	8	-	53fdbe:movm
+880bb4	8	-	53fddd:movm
+880bbc	8	-	53fdfc:movm
+880bc4	8	-	53fe1b:movm
+880bcc	8	-	53fe3a:movm
+880bd4	8	-	53fe56:movm
+880bdc	8	-	53fe72:movm
+880be4	8	-	53fe8e:movm
+880bec	8	-	53feaa:movm
+880cf8	8	-	540af1:push
+880d00	8	-	540bac:push
+880d08	8	-	540c67:push
+880d10	12	-	540d0c:push
+880d1c	12	-	540db1:push
+880d28	8	-	541213:movm
+880d30	8	-	54121c:movm
+880d38	32	-	541242:push
+880d58	8	-	5412b1:movm
+880d60	8	-	5412ba:movm
+880d68	32	-	5412d8:push
+880db4	12	-	880da0:ptr
+880e10	8	-	880de8:ptr
+880e18	8	-	880df0:ptr
+880e20	12	-	880df8:ptr
+880e34	12	-	543774:movm
+880e40	12	-	54377e:movm
+880e4c	12	-	543788:movm
+880e58	12	-	543792:movm
+880e64	12	-	54379c:movm
+880e70	12	-	5437a6:movm
+880e7c	12	-	5437b0:movm
+880e88	12	-	5437ba:movm
+880e94	12	-	5437c4:movm
+880ea0	12	-	5437ce:movm
+880eac	12	-	5437d8:movm
+880eb8	12	-	5437e2:movm
+880ec4	12	-	5437ec:movm
+880ed0	12	-	5437f6:movm
+880edc	12	-	543800:movm
+880ee8	12	-	54380a:movm
+880ef4	12	-	543814:movm
+880f00	8	-	54381e:movm
+880f08	8	-	543828:movm
+880f10	8	-	543832:movm
+880f18	8	-	54383c:movm
+880f20	8	-	543846:movm
+880f28	8	-	543850:movm
+880f34	8	-	544171:mov
+880f64	12	-	880f50:ptr
+881888	8	-	88122c:ptr
+881890	8	-	88123c:ptr
+881898	8	-	88124c:ptr
+8818a0	8	-	88125c:ptr
+8818a8	8	-	88126c:ptr
+8818b0	8	-	88127c:ptr
+8818b8	8	-	88128c:ptr
+8818c0	8	-	88129c:ptr
+8818c8	8	-	8812ac:ptr
+8818d0	8	-	8812bc:ptr
+8818d8	8	-	8812cc:ptr
+8818e0	8	-	8812dc:ptr
+8818e8	8	-	8812ec:ptr
+8818f0	8	-	8812fc:ptr
+8818f8	8	-	88130c:ptr
+881900	8	-	88131c:ptr
+881908	8	-	88132c:ptr
+881910	8	-	88133c:ptr
+881918	8	-	88134c:ptr
+881920	8	-	88135c:ptr
+881928	8	-	88136c:ptr
+881930	8	-	88137c:ptr
+881938	8	-	88138c:ptr
+881940	8	-	88139c:ptr
+881948	8	-	8813ac:ptr
+881950	8	-	8813bc:ptr
+881958	8	-	8813cc:ptr
+881960	8	-	8813dc:ptr
+881968	8	-	8813ec:ptr
+881970	8	-	8813fc:ptr
+881978	4	-	88140c:ptr
+88197c	8	-	88141c:ptr
+881984	8	-	88142c:ptr
+88198c	8	-	88143c:ptr
+881994	8	-	88144c:ptr
+88199c	8	-	88145c:ptr
+8819a4	8	-	88146c:ptr
+8819ac	8	-	88147c:ptr
+8819b4	8	-	88148c:ptr
+8819bc	8	-	88149c:ptr
+8819d4	24	-	54e682:push
+8819ec	20	-	54e6db:push
+881a00	24	-	54e700:push
+881a18	8	-	54e7b5:push
+881a20	12	-	54e7ca:push
+881a2c	12	-	54eef2:push
+881a54	12	-	54f9fa:push
+881ae0	4	ARR	
+881af4	4	ARR	
+881b08	4	ARR	
+881b6c	4	ARR	
+881b94	12	-	551388:push
+881ba0	12	-	5513c1:push
+881bb8	24	-	5521ae:push
+881bd4	28	-	5529c8:push
+881bf0	8	-	5529d8:push
+882b78	4	-	881c58:ptr
+882b7c	8	-	881c60:ptr
+882b84	8	-	881c68:ptr
+882b8c	8	-	881c70:ptr
+882b94	8	-	881c78:ptr
+882b9c	8	-	881c80:ptr
+882ba4	4	-	881c88:ptr
+882ba8	12	-	881c90:ptr
+882bb4	8	-	881c98:ptr
+882bbc	4	-	881ca0:ptr
+882bc0	8	-	881ca8:ptr
+882bc8	4	-	881cb0:ptr
+882bcc	4	-	881cb8:ptr
+882bd0	4	-	881cc0:ptr
+882bd4	4	-	881cc8:ptr
+882bd8	8	-	881cd0:ptr
+882be0	8	-	881cd8:ptr
+882be8	8	-	881ce0:ptr
+882bf0	8	-	881ce8:ptr
+882bf8	8	-	881cf0:ptr
+882c00	8	-	881cf8:ptr
+882c08	12	-	881d00:ptr
+882c14	8	-	881d08:ptr
+882c1c	8	-	881d10:ptr
+882c24	8	-	881d18:ptr
+882c2c	12	-	881d20:ptr
+882c38	8	-	881d28:ptr
+882c40	8	-	881d30:ptr
+882c48	8	-	881d38:ptr
+882c50	12	-	881d40:ptr
+882c5c	8	-	881d48:ptr
+882c64	8	-	881d50:ptr
+882c6c	12	-	881d58:ptr
+882c78	8	-	881d60:ptr
+882c80	8	-	881d68:ptr
+882c88	8	-	881d70:ptr
+882c90	8	-	881d78:ptr
+882c98	8	-	881d80:ptr
+882ca0	8	-	881d88:ptr
+882ca8	8	-	881d90:ptr
+882cb0	8	-	881d98:ptr
+882cb8	8	-	881da0:ptr
+882cc0	16	-	881da8:ptr
+882cd0	8	-	881db0:ptr
+882cd8	8	-	881db8:ptr
+882ce0	12	-	881dc0:ptr
+882cec	12	-	881dc8:ptr
+882cf8	8	-	881dd0:ptr
+882d00	8	-	881dd8:ptr
+882d08	8	-	881de0:ptr
+882d10	8	-	881de8:ptr
+882d18	8	-	881df0:ptr
+882d20	12	-	881df8:ptr
+882d2c	16	-	881e00:ptr
+882d3c	8	-	881e08:ptr
+882d44	12	-	881e10:ptr
+882d50	8	-	881e18:ptr
+882d58	8	-	881e20:ptr
+882d60	8	-	881e28:ptr
+882d68	8	-	881e30:ptr
+882d70	8	-	881e38:ptr
+882d78	12	-	881e40:ptr
+882d84	8	-	881e48:ptr
+882d8c	8	-	881e50:ptr
+882d94	8	-	881e58:ptr
+882d9c	8	-	881e60:ptr
+882da4	8	-	881e68:ptr
+882dac	8	-	881e70:ptr
+882db4	8	-	881e78:ptr
+882dbc	8	-	881e80:ptr
+882dc4	12	-	881e88:ptr
+882dd0	8	-	881e90:ptr
+882dd8	8	-	881e98:ptr
+882de0	8	-	881ea0:ptr
+882de8	8	-	881ea8:ptr
+882df0	8	-	881eb0:ptr
+882df8	8	-	881eb8:ptr
+882e00	8	-	881ec0:ptr
+882e08	8	-	881ec8:ptr
+882e10	8	-	881ed0:ptr
+882e18	8	-	881ed8:ptr
+882e20	12	-	881ee0:ptr
+882e2c	8	-	881ee8:ptr
+882e34	8	-	881ef0:ptr
+882e3c	12	-	881ef8:ptr
+882e48	8	-	881f00:ptr
+882e50	8	-	881f08:ptr
+882e58	8	-	881f10:ptr
+882e60	8	-	881f18:ptr
+882e68	8	-	881f20:ptr
+882e70	8	-	881f28:ptr
+882e78	12	-	881f30:ptr
+882e84	12	-	881f38:ptr
+882e90	8	-	881f40:ptr
+882e98	8	-	881f48:ptr
+882ea0	8	-	881f50:ptr
+882ea8	8	-	881f58:ptr
+882eb0	8	-	881f60:ptr
+882eb8	8	-	881f68:ptr
+882ec0	8	-	881f70:ptr
+882ec8	12	-	881f78:ptr
+882ed4	8	-	881f80:ptr
+882edc	8	-	881f88:ptr
+882ee4	8	-	881f90:ptr
+882eec	8	-	881f98:ptr
+882ef4	8	-	881fa0:ptr
+882efc	8	-	881fa8:ptr
+882f04	8	-	881fb0:ptr
+882f0c	8	-	881fb8:ptr
+882f14	12	-	881fc0:ptr
+882f20	8	-	881fc8:ptr
+882f28	8	-	881fd0:ptr
+882f30	12	-	881fd8:ptr
+882f3c	8	-	881fe0:ptr
+882f44	8	-	881fe8:ptr
+882f4c	8	-	881ff0:ptr
+882f54	12	-	881ff8:ptr
+882f60	8	-	882000:ptr
+882f68	12	-	882008:ptr
+882f74	8	-	882010:ptr
+882f7c	8	-	882018:ptr
+882f84	8	-	882020:ptr
+882f8c	8	-	882028:ptr
+882f94	8	-	882030:ptr
+882f9c	8	-	882038:ptr
+882fa4	8	-	882040:ptr
+882fac	8	-	882048:ptr
+882fb4	8	-	882050:ptr
+882fbc	12	-	882058:ptr
+882fc8	8	-	882060:ptr
+882fd0	8	-	882068:ptr
+882fd8	12	-	882070:ptr
+882fe4	8	-	882078:ptr
+882fec	8	-	882080:ptr
+882ff4	8	-	882088:ptr
+882ffc	8	-	882090:ptr
+883004	8	-	882098:ptr
+88300c	8	-	8820a0:ptr
+883014	8	-	8820a8:ptr
+88301c	8	-	8820b0:ptr
+883024	16	-	8820b8:ptr
+883034	8	-	8820c0:ptr
+88303c	12	-	8820c8:ptr
+883048	8	-	8820d0:ptr
+883050	8	-	8820d8:ptr
+883058	8	-	8820e0:ptr
+883060	8	-	8820e8:ptr
+883068	8	-	8820f0:ptr
+883070	8	-	8820f8:ptr
+883078	8	-	882100:ptr
+883080	8	-	882108:ptr
+883088	8	-	882110:ptr
+883090	8	-	882118:ptr
+883098	8	-	882120:ptr
+8830a0	8	-	882128:ptr
+8830a8	4	-	882130:ptr
+8830ac	12	-	882138:ptr
+8830b8	8	-	882140:ptr
+8830c0	8	-	882148:ptr
+8830c8	4	-	882150:ptr
+8830cc	8	-	882158:ptr
+8830d4	4	-	882160:ptr
+8830d8	8	-	882168:ptr
+8830e0	8	-	882170:ptr
+8830e8	8	-	882178:ptr
+8830f0	8	-	882180:ptr
+8830f8	8	-	882188:ptr
+883100	8	-	882190:ptr
+883108	8	-	882198:ptr
+883110	8	-	8821a0:ptr
+883118	8	-	8821a8:ptr
+883120	8	-	8821b0:ptr
+883128	8	-	8821b8:ptr
+883130	8	-	8821c0:ptr
+883138	8	-	8821c8:ptr
+883140	8	-	8821d0:ptr
+883148	8	-	8821d8:ptr
+883150	8	-	8821e0:ptr
+883158	8	-	8821ec:ptr
+883160	8	-	8821f8:ptr
+883168	8	-	882204:ptr
+883170	8	-	882210:ptr
+883178	8	-	88221c:ptr
+883180	8	-	882228:ptr
+883188	8	-	882234:ptr
+883190	8	-	882240:ptr
+883198	12	-	88224c:ptr
+8831a4	12	-	882258:ptr
+8831b0	8	-	882264:ptr
+8831b8	8	-	882270:ptr
+8831c0	4	-	882280:ptr
+8831c4	12	-	88228c:ptr
+8831d0	12	-	882298:ptr
+8831dc	12	-	8822a4:ptr
+8831e8	8	-	8822b0:ptr
+8831f0	8	-	8822bc:ptr
+8831f8	8	-	8822c8:ptr
+883200	12	-	8822d4:ptr
+88320c	12	-	8822e0:ptr
+883218	12	-	8822ec:ptr
+883224	12	-	8822f8:ptr
+883230	8	-	882304:ptr
+883238	8	-	882310:ptr
+883240	8	-	88231c:ptr
+883248	8	-	882328:ptr
+883250	8	-	882334:ptr
+883258	8	-	882340:ptr
+883260	8	-	88234c:ptr
+883268	8	-	882358:ptr
+883270	8	-	882364:ptr
+883278	8	-	882370:ptr
+883280	8	-	88237c:ptr
+883288	4	-	882388:ptr
+88328c	8	-	882394:ptr
+883294	4	-	8823a0:ptr
+883298	12	-	8823ac:ptr
+8832a4	12	-	8823b8:ptr
+8832b0	12	-	8823c4:ptr
+8832bc	8	-	8823d0:ptr
+8832c4	8	-	8823dc:ptr
+8832cc	8	-	8823e8:ptr
+8832d4	12	-	8823f4:ptr
+8832e0	8	-	882400:ptr
+8832e8	8	-	88240c:ptr
+8832f0	8	-	882418:ptr
+8832f8	8	-	882424:ptr
+883300	8	-	882430:ptr
+883308	8	-	88243c:ptr
+883310	8	-	882448:ptr
+883318	12	-	882454:ptr
+883324	12	-	882460:ptr
+883330	12	-	88246c:ptr
+88333c	8	-	882478:ptr
+883344	8	-	882484:ptr
+88334c	8	-	882490:ptr
+883354	8	-	88249c:ptr
+88335c	8	-	8824a8:ptr
+883364	8	-	8824b4:ptr
+88336c	8	-	8824c0:ptr
+883374	8	-	8824cc:ptr
+88337c	8	-	8824d8:ptr
+883384	8	-	8824e4:ptr
+88338c	8	-	8824f0:ptr
+883394	12	-	8824fc:ptr
+8833a0	12	-	882508:ptr
+8833ac	12	-	882514:ptr
+8833b8	12	-	882520:ptr
+8833c4	12	-	88252c:ptr
+8833d0	8	-	882538:ptr
+8833d8	8	-	882544:ptr
+8833e0	8	-	882550:ptr
+8833e8	8	-	88255c:ptr
+8833f0	8	-	882568:ptr
+8833f8	4	-	882574:ptr
+8833fc	4	-	882580:ptr
+883400	8	-	88258c:ptr
+883408	8	-	882598:ptr
+883410	8	-	8825a4:ptr
+883418	4	-	8825b0:ptr
+88341c	8	-	8825bc:ptr
+883424	4	-	8825c8:ptr
+883428	4	-	8825d4:ptr
+88342c	4	-	8825e0:ptr
+883430	4	-	8825ec:ptr
+883434	8	-	8825f8:ptr
+88343c	4	-	882604:ptr
+883440	4	-	882610:ptr
+883444	8	-	88261c:ptr
+88344c	8	-	882628:ptr
+883454	8	-	882634:ptr
+88345c	4	-	882640:ptr
+883460	8	-	88264c:ptr
+883468	8	-	882658:ptr
+883470	8	-	882664:ptr
+883478	4	-	882670:ptr
+88347c	4	-	88267c:ptr
+883480	4	-	882688:ptr
+883484	4	-	882694:ptr
+883488	4	-	8826a0:ptr
+88348c	4	-	8826ac:ptr
+883490	4	-	8826b8:ptr
+883494	4	-	8826c4:ptr
+883498	4	-	8826d0:ptr
+88349c	8	-	8826dc:ptr
+8834a4	8	-	8826e8:ptr
+8834ac	8	-	8826f4:ptr
+8834b4	8	-	882700:ptr
+8834bc	8	-	88270c:ptr
+8834c4	4	-	882718:ptr
+8834c8	4	-	882724:ptr
+8834cc	8	-	882730:ptr
+8834d4	4	-	88273c:ptr
+8834d8	4	-	882748:ptr
+8834dc	8	-	882754:ptr
+8834e4	8	-	882760:ptr
+8834ec	8	-	88276c:ptr
+8834f4	4	-	882778:ptr
+8834f8	8	-	882784:ptr
+883500	8	-	882790:ptr
+883508	8	-	88279c:ptr
+883510	8	-	8827a8:ptr
+883518	8	-	8827b4:ptr
+883520	4	-	8827c0:ptr
+883524	8	-	8827cc:ptr
+88352c	8	-	8827d8:ptr
+883534	8	-	8827e4:ptr
+88353c	8	-	8827f0:ptr
+883544	8	-	8827fc:ptr
+88354c	4	-	882808:ptr
+883550	4	-	882814:ptr
+883554	4	-	882820:ptr
+883558	4	-	88282c:ptr
+88355c	8	-	882838:ptr
+883564	8	-	882844:ptr
+88356c	8	-	882850:ptr
+883574	8	-	88285c:ptr
+88357c	8	-	882868:ptr
+883584	12	-	882874:ptr
+883590	8	-	882880:ptr
+883598	8	-	88288c:ptr
+8835a0	8	-	882898:ptr
+8835a8	8	-	8828a4:ptr
+8835b0	8	-	8828b0:ptr
+8835b8	12	-	8828bc:ptr
+8835c4	8	-	8828c8:ptr
+8835cc	8	-	8828d4:ptr
+8835d4	8	-	8828e0:ptr
+8835dc	8	-	8828ec:ptr
+8835e4	8	-	8828f8:ptr
+8835ec	8	-	882904:ptr
+8835f4	8	-	882910:ptr
+8835fc	8	-	88291c:ptr
+883604	8	-	882928:ptr
+88360c	8	-	882934:ptr
+883614	8	-	882940:ptr
+88361c	12	-	88294c:ptr
+883628	8	-	882958:ptr
+883630	8	-	882964:ptr
+883638	8	-	882970:ptr
+883640	8	-	88297c:ptr
+883648	8	-	882988:ptr
+883650	8	-	882994:ptr
+883658	8	-	8829a0:ptr
+883660	8	-	8829ac:ptr
+883668	8	-	8829b8:ptr
+883670	12	-	8829c4:ptr
+88367c	8	-	8829d0:ptr
+883684	4	-	8829dc:ptr
+883688	8	-	8829e8:ptr
+883694	32	-	556e12:push
+8836b4	24	-	556e3f:push
+8836cc	36	-	556ea2:push
+8836f0	36	-	5570cb:push
+883714	36	-	55711b:push
+883738	36	-	557134:push
+88375c	20	-	5571b1:push
+883770	32	-	557229:push
+883790	24	-	557256:push
+8837a8	36	-	5574c5:push
+8837cc	36	-	5574ed:push
+8837f0	36	-	557521:push
+883814	32	-	557545:push
+883834	20	-	55758b:push
+883848	32	-	5575cd:push
+883868	24	-	5575f7:push
+883880	20	-	557634:push
+883894	28	-	557656:push
+8838b0	20	-	55768a:push
+8838c4	32	-	5576f0:push
+8838e4	24	-	55771a:push
+8838fc	36	-	557772:push
+883920	20	-	5577ae:push
+883934	32	-	557814:push
+883954	24	-	55783e:push
+88396c	36	-	557894:push
+883990	36	-	5578b1:push
+8839b4	20	-	5578ed:push
+8839c8	32	-	557953:push
+8839e8	24	-	55797d:push
+883a00	24	-	5579a9:push
+883a18	40	-	5579e9:push
+883a40	20	-	557a32:push
+883a54	32	-	557a8c:push
+883a74	24	-	557ab6:push
+883a8c	32	-	557ae0:push
+883aac	32	-	557b8a:push
+883acc	24	-	557bef:push
+883ae4	44	-	557c31:push
+883b10	20	-	557db6:push
+883b24	32	-	557e2e:push
+883b44	24	-	557e5b:push
+883b5c	24	-	557eb0:push
+883b74	32	-	557fc5:push
+883b94	36	-	558046:push
+883bb8	36	-	5580c8:push
+883bdc	36	-	55812f:push
+883c00	44	-	5581e1:push
+883c2c	20	-	558248:push
+883c40	32	-	5582a2:push
+883c60	24	-	5582cc:push
+883c78	24	-	558303:push
+883c90	28	-	558337:push
+883cac	20	-	55847e:push
+883cc0	32	-	5584d8:push
+883ce0	40	-	558549:push
+883d08	20	-	55859e:push
+883d1c	32	-	558604:push
+883d3c	24	-	55862e:push
+883d54	28	-	55865a:push
+883d70	36	-	55868d:push
+883d94	20	-	5586c1:push
+883da8	32	-	558727:push
+883dc8	24	-	558751:push
+883de0	24	-	55877d:push
+883df8	32	-	5587b0:push
+883e54	12	-	560ac6:movm
+883e60	12	-	560c45:movm
+883e6c	12	-	5612ee:movm
+883e78	12	-	5614e1:movm
+883e84	12	-	561564:movm
+883e90	20	-	5615f4:push
+883ea4	20	-	561612:push
+883eb8	52	-	5617e3:push
+883eec	40	-	5618a6:push
+883f14	32	-	5618ce:push
+883f34	44	-	561924:push
+883f60	44	-	56197d:push
+884024	40	-	5660d5:push
+88404c	12	-	568eab:push
+8841f4	8	-	56de42:movm
+8841fc	8	-	56de49:movm
+884204	8	-	56de50:movm
+88420c	8	-	56de57:movm
+884214	8	-	56de5e:movm
+884268	16	-	571f0b:push
+884278	16	-	571f3c:push
+884288	16	-	571f6a:push
+884298	16	-	571f98:push
+8842d0	8	-	8842a8:ptr
+8842d8	8	-	8842ac:ptr
+8842e0	12	-	8842b0:ptr
+8842ec	8	-	8842b4:ptr
+8842f4	8	-	8842b8:ptr
+8842fc	8	-	8842bc:ptr
+884304	8	-	8842c0:ptr
+88430c	8	-	8842c4:ptr
+884314	8	-	8842c8:ptr
+88431c	12	-	8842cc:ptr
+884328	8	-	584aed:push
+884330	8	-	586722:push
+884338	8	-	586727:push
+884340	8	-	586869:push
+884348	4	-	58686e:push
+88442c	36	-	58ae7e:push
+884450	36	-	58ae99:push
+884474	20	-	58aebb:push
+884488	40	-	58bb76:push
+8844b4	16	-	58d7c8:push
+8844c4	20	-	58d92b:push
+8844d8	40	-	58eb9e:push
+884500	28	-	58ec78:push
+88451c	32	-	58ed3c:push
+88453c	32	-	58edb8:push
+88455c	24	-	58ee12:push
+884574	20	-	58ef74:push
+884588	28	-	58f35a:push
+8845a4	32	-	58f41e:push
+8845c4	32	-	58f49a:push
+8845e4	24	-	58f4f4:push
+8845fc	20	-	58f656:push
+884610	24	-	58fefa:push
+884628	20	-	5911ae:push
+88463c	28	-	5919cf:push
+884658	24	-	5919f9:push
+884670	32	-	591b51:push
+884690	28	-	591b6c:push
+8846ac	20	-	591b87:push
+8847ac	12	-	59333b:push
+884a04	28	-	5947d5:push
+884a20	12	-	5955ae:push
+884a2c	12	-	595d8a:push
+884a5c	16	-	598eea:push
+884a70	12	-	598f3a:push
+884c24	28	-	59aa30:push
+884c40	12	-	59ae0c:push
+884d0c	16	-	59c74e:push
+884d1c	12	-	59cd60:push
+884d28	12	-	59d444:push
+884d34	36	-	59db1b:push
+884d58	32	-	59dba9:push
+884d78	40	-	59dc0f:push
+884da0	16	-	59dcad:push
+884db0	24	-	59dcfb:push
+884dc8	28	-	59dea4:push
+884e78	84	-	5a0731:push
+884ecc	60	-	5a0751:push
+884f40	12	-	5a0cea:mov
+884fb4	16	-	5a16a6:movm
+884fc4	32	-	5a16ad:movm
+884fe4	28	-	5a16b4:movm
+885000	24	-	5a16bb:movm
+885018	32	-	5a16c2:movm
+885038	44	-	5a16c9:movm
+885078	36	-	5a1701:push
+88509c	20	-	5a187f:push
+8850bc	20	-	5a18a8:push
+885124	12	-	5aa192:push
+885174	52	-	5ab382:push
+8851a8	40	-	5ab55d:push
+8851d0	40	-	5ab738:push
+8851f8	40	-	5ab9e8:push
+885220	24	-	5aba28:push
+885238	40	-	5ac2db:push
+885260	20	-	5ac45f:movm
+885350	4	-	8852b0:ptr
+885354	4	-	8852b4:ptr
+885358	4	-	8852b8:ptr
+88535c	4	-	8852bc:ptr
+885360	8	-	8852c0:ptr
+885368	4	-	8852c8:ptr
+88536c	4	-	8852cc:ptr
+885370	4	-	8852d0:ptr
+885374	4	-	8852d4:ptr
+885378	4	-	8852d8:ptr
+88537c	4	-	8852dc:ptr
+885380	4	-	8852e0:ptr
+885384	4	-	8852e4:ptr
+885388	4	-	8852e8:ptr
+88538c	4	-	8852ec:ptr
+885390	4	-	8852f0:ptr
+885394	4	-	8852f4:ptr
+885398	4	-	8852f8:ptr
+88539c	4	-	8852fc:ptr
+8853a0	4	-	885300:ptr
+8853a4	4	-	885304:ptr
+8853a8	4	-	885308:ptr
+8853ac	4	-	88530c:ptr
+8853b0	4	-	885310:ptr
+8853b4	4	-	885314:ptr
+8853b8	4	-	88531c:ptr
+8853bc	8	-	885320:ptr
+8853c4	8	-	885324:ptr
+8853cc	12	-	885328:ptr
+8853d8	12	-	88532c:ptr
+8853e4	16	-	885330:ptr
+885410	8	-	5aee81:push
+885418	8	-	5aeeb6:push
+885420	8	-	5aeefb:push
+885428	8	-	5aef30:push
+8854f4	12	-	5b2a9b:push
+885504	28	-	5b8eb8:movm
+885520	28	-	5b908b:movm
+88553c	28	-	5b91aa:movm
+885558	28	-	5b92c9:movm
+885574	28	-	5b93e8:movm
+885590	28	-	5b9507:movm
+8855ac	28	-	5b9626:movm
+8855c8	28	-	5b9870:movm
+8855e4	28	-	5b9939:movm
+885600	28	-	5b9a89:movm
+88561c	28	-	5b9b54:movm
+885638	28	-	5b9ceb:movm
+885654	28	-	5b9e82:movm
+885670	28	-	5ba019:movm
+88568c	28	-	5ba1b0:movm
+8856a8	28	-	5ba347:movm
+8856c4	28	-	5ba4de:movm
+8856e4	20	-	5bd34a:movm
+8856f8	20	-	5bd37b:movm
+88570c	20	-	5bd3ac:movm
+885720	20	-	5bd3dd:movm
+885734	20	-	5bd40e:movm
+885748	20	-	5bd43f:movm
+88575c	20	-	5bd470:movm
+885770	20	-	5bd4a1:movm
+885784	20	-	5bd4d2:movm
+885798	20	-	5bd503:movm
+8857ac	20	-	5bd531:movm
+8857c0	20	-	5bd55f:movm
+88595c	8	-	5cb98e:push
+885964	8	-	5cb993:push
+88596c	24	-	5cc08d:push
+8859a8	36	-	5d0636:push
+8859cc	44	-	5d064d:push
+885a08	64	-	5d0da0:push
+885a48	48	-	5d0dfd:push
+885a78	16	-	5d1a61:push
+885b90	20	-	5d2657:push
+885ba4	20	-	5d26b9:push
+885bb8	8	-	5d273c:movm
+885bc0	8	-	5d2748:movm
+885bc8	28	-	5d278b:push
+885c04	8	-	5d2ad4:push
+885c0c	36	-	5d2aeb:push
+885c30	8	-	5d3494:push
+885c38	36	-	5d34ab:push
+885c5c	8	-	5d3706:push
+885c64	36	-	5d371d:push
+885c88	36	-	5d3738:push
+885d9c	16	-	5d437e:push
+885dac	24	-	5d44c4:push
+885dd8	16	-	5d45cc:push
+885df8	16	-	5d46d6:push
+885e08	8	-	5d48e4:push
+885f84	8	-	885e10:ptr
+885f8c	8	-	885e18:ptr
+885f94	12	-	885e20:ptr
+885fa0	8	-	885e28:ptr
+885fa8	8	-	885e30:ptr
+885fb0	8	-	885e38:ptr
+885fb8	8	-	885e40:ptr
+885fc0	8	-	885e48:ptr
+885fc8	8	-	885e50:ptr
+885fd0	8	-	885e58:ptr
+885fd8	8	-	885e60:ptr
+885fe0	8	-	885e68:ptr
+885fe8	8	-	885e70:ptr
+885ff0	8	-	885e78:ptr
+885ff8	8	-	885e80:ptr
+886000	12	-	7f2518:ptr,885e88:ptr
+88600c	12	-	885e90:ptr
+886018	12	-	885e98:ptr
+886024	12	-	885ea0:ptr
+886030	12	-	885ea8:ptr
+88603c	12	-	885eb0:ptr
+886048	8	-	885eb8:ptr
+886050	8	-	885ec0:ptr
+886058	8	-	885ec8:ptr
+886060	8	-	885ed0:ptr
+886068	12	-	885ed8:ptr
+886074	12	-	885ee0:ptr
+886080	8	-	885ee8:ptr
+886090	8	-	885ef8:ptr
+886098	8	-	885f00:ptr
+8860a0	12	-	885f08:ptr
+8860ac	12	-	885f10:ptr
+8860b8	12	-	885f18:ptr
+8860c4	12	-	885f20:ptr
+8860d0	8	-	885f28:ptr
+8860d8	8	-	885f30:ptr
+8860e0	12	-	885f38:ptr
+8860ec	8	-	885f40:ptr
+8860f4	8	-	885f48:ptr
+8860fc	12	-	885f50:ptr
+886108	12	-	885f58:ptr
+886114	4	-	885f68:ptr
+886118	4	-	885f6c:ptr
+88611c	8	-	885f70:ptr
+886124	8	-	885f74:ptr
+88612c	4	-	885f78:ptr
+886130	4	-	885f7c:ptr
+886134	4	-	885f80:ptr
+886198	12	-	5dedb9:mov
+8861a4	12	-	5dedc3:mov
+8861b0	8	-	5dedcd:mov
+8861b8	8	-	5dedd7:mov
+8861e4	8	-	5df0ad:mov
+8861ec	12	-	5e4120:push
+886480	32	-	5ec2a6:push
+8864a0	8	-	5ec2b6:push
+8864a8	32	-	5ec625:push
+8864c8	36	-	5ec7b6:push
+8864fc	32	-	5ec9c0:push
+88655c	12	-	5eded5:push
+886568	12	-	5edf4f:push
+88657c	16	-	5efebe:push
+88658c	36	-	5efee5:push
+8869c4	4	-	5f1ed9:movm
+8869c8	4	-	5f1ee2:movm
+8869cc	12	-	5f1f01:push
+8869e8	16	-	5f2588:push
+8869f8	12	-	5f2d3d:mov
+886a04	12	-	5f2d44:mov
+886aec	16	-	5f5111:push
+886b5c	8	-	886b30:ptr
+886b64	8	-	886b3c:ptr
+886b6c	8	-	886b48:ptr
+886d34	8	-	5f95c5:push
+886d3c	32	-	5f97ba:push
+886d5c	16	-	5fa1be:push
+886e00	12	-	5fd525:push
+886e0c	12	-	6003d2:push
+886e18	12	-	6004db:push
+886e24	8	-	6005bc:push
+886e2c	12	-	600736:push
+886e38	8	-	600747:push
+886e40	8	-	6007a1:push
+886e48	20	-	6007c3:push
+886e5c	20	-	6007d5:push
+886e70	20	-	6007e7:push
+886e84	12	-	60095f:push
+886e90	16	-	60097c:push
+886ea0	16	-	6009aa:push
+886eb0	12	-	6009bc:push
+886ebc	16	-	6009ce:push
+886ecc	16	-	6009e0:push
+886edc	16	-	6009f2:push
+886eec	12	-	600a04:push
+886ef8	16	-	600a16:push
+886f08	12	-	600a5a:push
+886f14	12	-	600a7c:push
+886f20	12	-	600a8e:push
+886f2c	12	-	600aa0:push
+886f38	12	-	600aaf:push
+886f44	12	-	600af0:push
+886f50	12	-	600b0f:push
+886f5c	12	-	600b1e:push
+886f68	16	-	600bee:push
+886f78	12	-	601340:push
+886f84	28	-	609691:push
+886fb0	28	-	609936:push
+886fdc	8	-	609a34:push
+886fe4	16	-	609b36:push
+886ff4	48	-	609ce2:push
+887024	40	-	609d31:push
+88704c	48	-	60a08d:push
+88707c	32	-	60a15a:push
+8870ac	36	-	60a3dc:push
+8870e0	8	-	60a508:push
+8870e8	20	-	60a5d8:push
+8870fc	28	-	60a6dc:push
+887128	8	-	60a7da:push
+887130	28	-	60a909:push
+88715c	8	-	60aa07:push
+887164	28	-	60ab8f:push
+887180	32	-	60abd4:push
+8871a0	24	-	60abff:push
+8871b8	132	-	60ada4:push
+88723c	84	-	60aef5:push
+887290	84	-	60b045:push
+8872e4	72	-	60b0c4:push
+88732c	56	-	60b133:push
+887364	132	-	60b1ce:push
+8873e8	48	-	60b282:push
+887418	48	-	60b31e:push
+887448	40	-	60b536:push
+887470	40	-	60b549:push
+887498	28	-	60b55c:push
+8874b4	96	-	60b57b:push
+887514	72	-	60b59a:push
+88755c	72	-	60b5b9:push
+8875a4	40	-	60b5d8:push
+8875cc	44	-	60b694:push
+8875f8	28	-	60b733:push
+887624	28	-	60b987:push
+887650	8	-	60baa7:push
+887658	124	-	60bb80:push
+887778	12	-	60c1bf:movm
+887784	12	-	60c1c6:movm
+887790	16	-	60c1cd:movm
+8877a0	12	-	60c1d4:movm
+8877ac	12	-	60c1db:movm
+8877b8	8	-	60c1e2:movm
+887c80	8	-	60fdfe:push
+887c88	8	-	60fe18:push
+887c90	8	-	60fe32:push
+887c98	8	-	60fe4c:push
+887ca0	32	-	61049d:push
+887cc0	8	-	6104ad:push
+887cc8	12	-	611a2e:push
+887cd4	12	-	611a41:push
+887ce0	12	-	611a96:push
+887cec	12	-	611aa9:push
+887cf8	16	-	611e75:push
+887d08	32	-	611e9a:push
+887d28	20	-	611ef4:push
+887d3c	36	-	611f19:push
+887d60	12	-	611f48:push
+887d6c	12	-	611f6d:push
+887d78	16	-	611fdd:push
+887d88	32	-	612002:push
+887da8	20	-	612069:push
+887dbc	28	-	61208e:push
+887dd8	12	-	6120ca:push
+887de4	12	-	61212e:push
+887df0	12	-	612153:push
+8882c8	40	-	615572:movm
+8882f0	24	-	6155a0:movm
+888308	40	-	615636:movm
+888330	24	-	615662:movm
+888354	76	-	615ded:movm
+8883a0	44	-	615df4:movm
+88856c	36	-	619a97:push
+888610	32	-	61addc:push
+888630	8	-	61adec:push
+888724	8	-	888638:ptr
+88872c	12	-	888640:ptr
+888738	8	-	888648:ptr
+888740	8	-	888650:ptr
+888748	8	-	888658:ptr
+888750	8	-	888660:ptr
+888758	8	-	888668:ptr
+888760	16	-	888670:ptr
+888770	8	-	888678:ptr
+888778	8	-	888680:ptr
+888780	8	-	888688:ptr
+888788	12	-	888690:ptr
+888794	8	-	888698:ptr
+88879c	12	-	8886a0:ptr
+8887a8	8	-	8886a8:ptr
+8887b0	8	-	8886b0:ptr
+8887b8	8	-	8886b8:ptr
+8887c0	8	-	8886c0:ptr
+8887c8	8	-	8886c8:ptr
+8887d0	8	-	8886d0:ptr
+8887d8	12	-	8886d8:ptr
+8887e4	8	-	8886e0:ptr
+8887f4	8	-	8886f0:ptr
+8887fc	8	-	8886f8:ptr
+888804	8	-	888700:ptr
+88880c	8	-	888708:ptr
+888814	8	-	888718:ptr
+88881c	8	-	88871c:ptr
+888824	8	-	888720:ptr
+888848	4	-	61c1ae:push
+888858	4	-	61c2cd:push
+888860	4	-	61c3a4:mov
+888864	4	-	61c3ae:mov
+888874	8	-	61dd7e:mov
+8888cc	8	-	8888a0:ptr
+8888d4	8	-	8888ac:ptr
+8888dc	8	-	8888b8:ptr
+88890c	32	-	62c390:push
+88892c	28	-	62c53e:push
+888948	32	-	62fd4f:push
+888968	28	-	62ff5b:push
+888984	8	-	63021f:movm
+88898c	8	-	630228:movm
+888994	8	-	630231:movm
+88899c	8	-	63023a:movm
+8889a4	8	-	630243:movm
+8889ac	8	-	6305c2:movm
+8889b4	8	-	63074c:movm
+8889bc	4	-	6334db:movm
+8889c0	32	-	634168:push
+8889e0	28	-	634316:push
+8889fc	40	-	63bf8f:push
+888a24	40	-	63bf9e:push
+888a4c	28	-	63c08a:push
+888a68	28	-	63c099:push
+888a84	16	-	63e9d2:push
+888a94	12	-	640eb7:push
+888aa0	8	-	640ffe:movm
+888aa8	8	-	641007:movm
+888ab0	68	-	64106c:push
+888b14	28	-	6411e6:push
+888b30	36	-	6411fc:push
+888b54	12	-	641306:push
+888b60	12	-	64140e:push
+888d3c	12	-	642065:push
+888d48	12	-	6422e3:push
+888d54	12	-	64230a:push
+888d68	12	-	64247d:push
+888d74	12	-	6424a4:push
+888d88	12	-	642653:push
+888d9c	8	-	6426b0:push
+888db0	12	-	6427c8:push
+888de8	8	-	888dc0:ptr
+888df0	8	-	888dc8:ptr
+888df8	8	-	888dd0:ptr
+888e0c	8	-	645139:mov
+888e3c	12	-	888e28:ptr
+8890d8	4	-	889080:ptr
+8890dc	4	-	889088:ptr
+8890e0	16	-	889090:ptr
+8890f0	16	-	889098:ptr
+889100	16	-	8890a0:ptr
+889110	16	-	8890a8:ptr
+889120	12	-	8890b0:ptr
+88912c	24	-	8890b8:ptr
+889144	12	-	8890c0:ptr
+889150	24	-	8890c8:ptr
+889180	8	-	647990:mov
+889188	12	-	648554:push
+889194	4	-	648a3f:push
+889198	24	-	648a7e:push
+889360	40	-	65796f:push
+889474	8	-	663076:movm
+88947c	8	-	66306e:movm,679036:push,679052:push,67906e:push
+889484	12	-	663831:push
+889490	8	-	664886:push
+889498	4	-	664878:push
+88949c	8	-	6649b2:movm
+8894a4	8	-	6649aa:movm
+8894ac	8	-	66dd3a:movm
+8894b4	12	-	66dd32:movm
+8894c0	8	-	6723f3:movm
+8894c8	8	-	672380:movm,6723fb:movm
+8894d0	8	-	672378:movm
+8894d8	4	-	674a62:movm
+8894dc	8	-	674a57:movm
+8894e4	8	-	6765a5:movm
+8894ec	8	-	67659d:movm
+8894f4	8	-	676508:movm
+8894fc	8	-	6764fd:movm
+889504	8	-	676317:movm
+88950c	8	-	67630c:movm
+889514	8	-	676293:movm
+88951c	8	-	67628b:movm
+889524	8	-	6774cf:movm
+88952c	8	-	6774c7:movm
+889534	8	-	679060:push
+88953c	8	-	679044:push
+889544	8	-	679028:push
+88954c	8	-	679ef1:movm
+889554	8	-	679ee9:movm
+88955c	8	-	67a91b:push
+889564	8	-	67cc7b:push
+88956c	8	-	67d00e:movm
+889574	8	-	67d006:movm
+88957c	8	-	680241:push,680b0c:push
+889584	8	-	68022b:push,680afe:push
+88958c	8	-	6832be:movm
+889594	8	-	6832b6:movm
+88959c	8	-	683b2e:push
+8895a4	8	-	683ad4:push
+8895ac	8	-	683db7:movm
+8895b4	8	-	683daf:movm
+8895bc	8	-	6849d2:movm
+8895c4	8	-	6849ca:movm
+8895cc	8	-	685300:push
+8895d4	8	-	6854ea:movm
+8895dc	12	-	6854e2:movm
+8895e8	12	-	6869dd:movm,687aca:movm,69e3db:movm
+8895f4	12	-	6869d5:movm,687ac2:movm
+889600	8	-	68891a:movm
+889608	12	-	68d65f:movm,68dfa2:movm,68e8e8:movm
+889614	8	-	68d657:movm,68df9a:movm,68e8e0:movm
+88961c	8	-	68dd7b:push
+889628	8	-	68fe55:push
+889630	4	-	68f60a:movm
+889634	12	-	68f602:movm
+889640	8	-	68f593:movm
+889648	8	-	68f58b:movm
+889650	8	-	690562:movm
+889658	8	-	69055a:movm
+889660	8	-	691176:movm
+889668	8	-	69116e:movm
+889670	8	-	691103:movm,69234f:movm,69404d:movm
+889678	8	-	6910fb:movm,692347:movm,694045:movm
+889680	8	-	6959bc:movm
+889688	8	-	6959b4:movm
+889690	8	-	696061:push
+889698	8	-	696459:push
+8896a0	8	-	697ea4:movm
+8896a8	12	-	697e9c:movm
+8896b4	8	-	69848f:movm
+8896bc	8	-	698487:movm
+8896c4	8	-	698418:movm
+8896cc	8	-	698410:movm
+8896d4	8	-	69b497:push
+8896dc	8	-	69d240:movm
+8896e4	8	-	69d238:movm
+8896ec	8	-	69e3d3:movm
+8896f4	8	-	6a038a:movm
+8896fc	12	-	6a037f:movm
+889708	4	-	803cfc:ptr
+88970c	8	-	803cf8:ptr
+889714	8	-	803cf0:ptr
+88971c	8	-	803cec:ptr
+889724	8	-	803ce8:ptr
+88972c	8	-	803ce4:ptr
+889734	8	-	803ce0:ptr
+88973c	8	-	803cdc:ptr
+889744	8	-	803cd8:ptr
+88974c	8	-	803cd4:ptr
+889754	8	-	803cd0:ptr
+88975c	8	-	803ccc:ptr
+889764	8	-	803cc8:ptr
+88976c	8	-	803cc4:ptr
+889774	12	-	803cc0:ptr
+889780	8	-	803cbc:ptr
+889788	8	-	803cb8:ptr
+889790	12	-	803cb4:ptr
+88979c	8	-	803cb0:ptr
+8897a4	12	-	803cac:ptr
+8897b0	8	-	803ca8:ptr
+8897b8	12	-	803ca4:ptr
+8897c4	8	-	803ca0:ptr
+8897cc	8	-	803c9c:ptr
+8897d4	8	-	803c98:ptr
+8897dc	12	-	803c94:ptr
+8897e8	8	-	803c90:ptr
+8897f0	8	-	803c8c:ptr
+8897f8	8	-	803c88:ptr
+889800	8	-	803c84:ptr
+889808	8	-	803c80:ptr
+889810	8	-	803c7c:ptr
+889818	8	-	803c78:ptr
+889820	8	-	803c74:ptr
+889828	12	-	803c70:ptr
+889834	8	-	803c6c:ptr
+88983c	8	-	803c68:ptr
+889844	8	-	803c64:ptr
+88984c	8	-	803c60:ptr
+889854	8	-	803c5c:ptr
+88985c	8	-	803c58:ptr
+889864	8	-	803c54:ptr
+88986c	8	-	803c50:ptr
+889874	8	-	803c4c:ptr
+88987c	8	-	803c48:ptr
+889884	8	-	6a231d:movm,6d05ee:movm,6d655e:movm,6d945b:movm,803c44:ptr
+88988c	8	-	803c40:ptr
+889894	8	-	803c3c:ptr
+88989c	8	-	803c38:ptr
+8898a4	12	-	803c34:ptr
+8898b0	8	-	803c30:ptr
+8898b8	12	-	803c2c:ptr
+8898c4	12	-	803c28:ptr
+8898d0	8	-	803c24:ptr
+8898d8	8	-	803c20:ptr
+8898e0	8	-	803c1c:ptr
+8898e8	8	-	803c18:ptr
+8898f0	8	-	803c14:ptr
+8898f8	8	-	803c10:ptr
+889900	8	-	803c0c:ptr
+889908	12	-	803c08:ptr
+889914	8	-	6a2e0e:movm
+88991c	8	-	6a2e06:movm
+889924	8	-	6a2325:movm,6d05f6:movm,6d6566:movm,6d9463:movm
+88992c	8	-	6a8b47:movm,6c9d86:movm
+889934	8	-	6a8b3f:movm,6c9d7e:movm
+889ac0	12	-	889ab0:ptr
+889acc	12	-	889aa8:ptr
+889ad8	12	-	889aa0:ptr
+889ae4	12	-	889a98:ptr
+889af0	8	-	889a90:ptr
+889af8	12	-	889a88:ptr
+889b04	8	-	889a80:ptr
+889b0c	8	-	889a78:ptr
+889b14	8	-	889a70:ptr
+889b1c	12	-	889a68:ptr
+889b28	8	-	889a60:ptr
+889b30	8	-	889a58:ptr
+889b38	8	-	889a50:ptr
+889b40	8	-	808d10:ptr,889a48:ptr
+889b48	8	-	889a40:ptr
+889b50	8	-	889a38:ptr
+889b58	8	-	7133c9:push,71347e:push,808d30:ptr,889a30:ptr
+889b60	8	-	7133ba:push,71349c:push,7134c9:push,71357e:push,808d18:ptr,889a28:ptr
+889b68	8	-	7133ab:push,71346f:push,808d48:ptr,889a20:ptr
+889b70	8	-	71339c:push,808d50:ptr,889a18:ptr
+889b78	8	-	71338d:push,71356f:push,808d40:ptr,889a10:ptr
+889b80	8	-	71337e:push,7135c9:push,808d28:ptr,889a08:ptr
+889b88	8	-	71336f:push,71348d:push,7135ab:push,808d20:ptr,889a00:ptr
+889b90	8	-	713360:push,7134ab:push,71358d:push,71359c:push,808d38:ptr,8899f8:ptr
+889b98	8	-	6f1497:mov,7131cd:push,7425bf:mov,808cf8:ptr,8899f0:ptr
+889ba0	8	-	6f1482:mov,808cf0:ptr,8899e8:ptr
+889ba8	8	-	6f14ac:mov,808d00:ptr,8899e0:ptr
+889bb0	8	-	6f146d:mov,808ce8:ptr,8899d8:ptr
+889bb8	8	-	6f1443:mov,8899d0:ptr
+889bc0	8	-	6f1458:mov,8899c8:ptr
+889bc8	8	-	6f142e:mov,808d08:ptr,8899c0:ptr
+889bd0	8	-	6f1419:mov,8899b8:ptr
+889bd8	8	-	6f1404:mov,8899b0:ptr
+889be0	8	-	808cd0:ptr,8899a8:ptr
+889be8	8	-	7131dc:push,7425d6:mov,808cc8:ptr,8899a0:ptr
+889bf0	8	-	7131be:push,7425a8:mov,808cc0:ptr,889998:ptr
+889bf8	8	-	713191:push,742563:mov,808cb8:ptr,889990:ptr
+889c00	8	-	808ca8:ptr,889988:ptr
+889c08	8	-	808ca0:ptr,889980:ptr
+889c10	8	-	808c98:ptr,889978:ptr
+889c18	8	-	808cb0:ptr,889970:ptr
+889c20	8	-	889968:ptr
+889c28	4	-	889960:ptr
+889c2c	4	-	889958:ptr
+889c30	8	-	808c58:ptr,889950:ptr
+889c38	8	-	6e6ae6:mov,6f0ec6:mov,742f76:mov
+889d50	8	-	6e86de:movm,6e8758:push
+889d58	12	-	6e86d6:movm
+889d64	12	-	6e86ce:movm
+889d70	12	-	6e86c6:movm
+889d7c	48	-	6e8a88:push
+889f54	8	-	889f40:ptr,88ad28:ptr
+889f5c	8	-	889f34:ptr,88ad1c:ptr
+889f64	8	-	889f28:ptr,88ad10:ptr,88cf20:ptr
+889f6c	8	-	889f1c:ptr,88a1b0:ptr,88ad04:ptr
+889f74	8	-	889f10:ptr,88a198:ptr,88acf8:ptr
+88a110	112	-	6eda0f:push
+88a1e8	12	-	88a1d8:ptr
+88a1f4	12	-	88a1d0:ptr
+88a200	12	-	88a1c8:ptr
+88a20c	8	-	88a1c0:ptr
+88a214	12	-	88a1b8:ptr
+88a220	8	-	88a1a8:ptr
+88a228	8	-	808c80:ptr,88a1a0:ptr
+88a230	8	-	88a190:ptr
+88a238	8	-	88a188:ptr
+88a240	8	-	88a180:ptr
+88a248	8	-	6f0c38:push
+88a250	8	-	6f1961:movm,6f1a07:movm,6f1f40:movm,6f285c:movm,6f2cff:movm,6f2da3:movm,6f2f53:movm
+88a294	12	-	6f851e:movm
+88a2a0	16	-	6f8513:movm
+88a2b0	12	-	6f8508:movm
+88a2bc	16	-	6f84fd:movm
+88a2cc	12	-	6f84b3:movm
+88a2d8	16	-	6f84a8:movm
+88a2e8	28	-	6f849d:movm
+88a304	28	-	6f8492:movm
+88a320	16	-	6f8487:movm
+88a330	12	-	6f847c:movm
+88a33c	16	-	6f8471:movm
+88a34c	12	-	6f8466:movm
+88a358	16	-	6f845b:movm
+88a368	12	-	6f8450:movm
+88a374	8	-	6f8445:movm
+88a37c	16	-	6f843a:movm
+88a38c	12	-	6f842f:movm
+88a398	16	-	6f8424:movm
+88a3a8	20	-	6f8419:movm
+88a3bc	16	-	6f840e:movm
+88a3cc	16	-	6f8403:movm
+88a3dc	16	-	6f83f8:movm
+88a3ec	16	-	6f83ed:movm
+88a3fc	12	-	6f83e2:movm
+88a408	12	-	6f83d7:movm
+88a414	16	-	6f83cc:movm
+88a424	20	-	6f83c1:movm
+88a438	16	-	6f83b6:movm
+88a448	16	-	6f83ab:movm
+88a458	12	-	6f83a3:movm
+88a464	12	-	6f839b:movm
+88a470	8	-	6f8393:movm
+88a478	16	-	6f838b:movm
+88a488	16	-	6f8383:movm
+88a498	12	-	6f837b:movm
+88a4a4	16	-	6f8373:movm
+88a4b4	16	-	6f836b:movm
+88a4c4	12	-	6f8363:movm
+88a4d0	16	-	6f835b:movm
+88a4e0	8	-	6f8353:movm
+88a4e8	12	-	6f834b:movm
+88a4f4	28	-	6f8343:movm
+88a510	28	-	6f833b:movm
+88a52c	12	-	6f8333:movm
+88a538	12	-	6f832b:movm
+88a544	16	-	6f8323:movm
+88a554	12	-	6f831b:movm
+88a560	20	-	6f8313:movm
+88a574	12	-	6f830b:movm
+88a580	16	-	6f8303:movm
+88a590	16	-	6f82fb:movm
+88a5a0	16	-	6f82f3:movm
+88a5b0	16	-	6f82eb:movm
+88a5c0	12	-	6f82e3:movm
+88a5cc	16	-	6f82db:movm
+88a75c	36	-	6faea7:push
+88a780	36	-	6fc55a:push
+88a81c	8	-	6fd833:push
+88a824	16	-	6fd827:push
+88a834	16	-	6fd81b:push
+88a844	16	-	6fd80f:push
+88a95c	28	-	6fdf86:push
+88a978	24	-	6fdf78:push
+88a990	24	-	6fdf6a:push
+88a9a8	24	-	6fdf5c:push
+88a9c0	24	-	6fdf4a:push
+88a9d8	24	-	6fdf40:push
+88a9f0	24	-	6fdf32:push
+88aa08	24	-	6fdf22:push
+88aa20	24	-	6fdf16:push
+88aa38	24	-	6fdf0a:push
+88aa64	16	-	6fe726:push
+88ab18	16	-	6fed4e:push
+88ab28	20	-	6fed44:push
+88ab3c	20	-	6fed36:push
+88ab50	24	-	6fed26:push
+88ab68	20	-	6fed1a:push
+88ab7c	32	-	6fed0e:push
+88ad3c	32	-	70140e:push
+88ad5c	60	-	701400:push
+88ad98	40	-	701a3b:push
+88adec	12	-	88add8:ptr
+88af78	8	-	7025e4:movm
+88af80	8	-	7025d9:movm
+88af88	8	-	7025ce:movm
+88af90	8	-	7025c3:movm
+88af98	8	-	7025b8:movm
+88afa0	12	-	7025ad:movm
+88afac	8	-	7025a2:movm
+88afb4	8	-	702597:movm
+88afbc	8	-	70258c:movm
+88afc4	8	-	702584:movm
+88afcc	8	-	70257c:movm
+88afd4	8	-	702574:movm
+88afdc	12	-	70256c:movm
+88afe8	8	-	702564:movm
+88aff0	8	-	70255c:movm
+88aff8	8	-	702554:movm
+88b000	8	-	70254c:movm
+88b008	8	-	702544:movm
+88b010	8	-	70253c:movm
+88b018	8	-	702534:movm
+88b020	8	-	70252c:movm
+88b028	8	-	702524:movm
+88b030	8	-	70251c:movm
+88b038	8	-	702514:movm
+88b040	8	-	70250c:movm
+88b048	8	-	702504:movm
+88b050	4	-	7024fc:movm
+88b054	8	-	7024f4:movm
+88b05c	8	-	7024ec:movm
+88b064	8	-	7024e4:movm
+88b06c	8	-	7024dc:movm
+88b074	12	-	7024d4:movm
+88b080	8	-	7024cc:movm
+88b088	12	-	7024c4:movm
+88b094	8	-	703635:push,7036d5:push
+88b09c	12	-	70376a:push,7037fa:push
+88b148	44	-	70b2cf:push
+88b51c	8	-	713209:push
+88b524	8	-	7131fa:push
+88b52c	8	-	7131eb:push,7425ed:mov
+88b534	4	-	7131af:push,742591:mov
+88b538	8	-	7131a0:push,74257a:mov
+88b540	8	-	71327f:push
+88b548	4	-	713270:push,7424e7:mov
+88b54c	4	-	713261:push,7424fe:mov
+88b550	8	-	7132fe:push
+88b558	8	-	7132ef:push
+88b560	8	-	7132e0:push
+88b568	8	-	7132d1:push
+88b570	8	-	713351:push
+88b578	12	-	7134ba:push
+88b584	12	-	713460:push
+88b590	12	-	7135ba:push
+88b59c	12	-	713560:push
+88b5a8	8	-	71367e:push,7424ab:mov
+88b5b0	8	-	71366f:push,742486:mov
+88b5b8	8	-	713660:push,742461:mov
+88b5c0	8	-	713651:push,74243c:mov
+88b5c8	8	-	7137ee:push,751ef1:movm
+88b5d0	4	-	7137df:push,751ee7:movm
+88b5d4	4	-	7137d0:push
+88b5d8	8	-	7137c1:push
+88b5e0	4	-	7137b2:push
+88b5e4	4	-	7137a3:push
+88b5e8	8	-	713794:push
+88b5f0	8	-	713785:push
+88b5f8	8	-	713776:push
+88b600	4	-	713767:push
+88b604	4	-	713758:push
+88b608	4	-	713749:push
+88b60c	8	-	71373a:push
+88b614	4	-	71372b:push
+88b618	8	-	71371c:push
+88b620	4	-	71370d:push
+88b624	4	-	7136fe:push
+88b628	4	-	7136ef:push
+88b62c	8	-	7136e0:push
+88b634	8	-	7136d1:push
+88b63c	4	-	71387e:push
+88b640	4	-	71386f:push
+88b644	4	-	713860:push
+88b648	4	-	713851:push
+88b64c	8	-	71390e:push,742694:mov
+88b654	8	-	7138ff:push,74267d:mov
+88b65c	8	-	7138f0:push
+88b664	8	-	7138e1:push,74264f:mov
+88b66c	4	-	713dbe:movm
+88be1c	12	-	72824c:push,728460:push
+88be28	12	-	728238:push,72844c:push
+88be34	4	-	72865f:push
+88c108	24	-	88c0c4:ptr
+88c120	20	-	88c0b4:ptr
+88c134	24	-	88c0a4:ptr
+88c14c	28	-	88c094:ptr
+88c168	28	-	88c084:ptr
+88c184	28	-	88c074:ptr
+88c1a0	28	-	88c064:ptr
+88c1bc	20	-	88c054:ptr
+88c1d0	24	-	88c044:ptr
+88c1e8	24	-	88c034:ptr
+88c200	24	-	88c024:ptr
+88c218	28	-	88c014:ptr
+88c234	28	-	88c004:ptr
+88c250	24	-	88bff4:ptr
+88c268	24	-	88bfe4:ptr
+88c280	28	-	88bfd4:ptr
+88c29c	32	-	88bfc4:ptr
+88c2bc	36	-	88bfb4:ptr
+88c2e0	24	-	88bfa4:ptr
+88c2f8	24	-	88bf94:ptr
+88c310	24	-	88bf84:ptr
+88c328	28	-	88bf74:ptr
+88c344	28	-	88bf64:ptr
+88c360	20	-	88bf54:ptr
+88c374	24	-	88bf44:ptr
+88c38c	28	-	88bf34:ptr
+88c3a8	24	-	88bf24:ptr
+88c3c0	28	-	88bf14:ptr
+88c3dc	24	-	88bf04:ptr
+88c3f4	20	-	88bef4:ptr
+88c408	20	-	88bee4:ptr
+88c41c	20	-	88bed4:ptr
+88c430	16	-	88bec4:ptr
+88c440	20	-	88beb4:ptr
+88c530	16	-	88c4e4:ptr
+88c540	28	-	88c4d4:ptr
+88c55c	24	-	88c4c4:ptr
+88c574	28	-	88c4b4:ptr
+88c590	24	-	88c4a4:ptr
+88c5a8	24	-	88c494:ptr
+88c5c0	24	-	88c484:ptr
+88c5d8	16	-	88c474:ptr
+88c6cc	16	-	739587:push
+88c8e8	40	-	73fdc0:push
+88c920	8	-	74261b:mov,808ce0:ptr
+88c928	8	-	808cd8:ptr
+88c930	8	-	808c90:ptr
+88c938	8	-	808c88:ptr
+88c940	8	-	808c78:ptr
+88c948	8	-	808c70:ptr
+88c950	8	-	808c68:ptr
+88c958	12	-	808c60:ptr
+88c96c	8	-	742666:mov
+88c974	8	-	742604:mov
+88c97c	8	-	7424c2:mov
+88c984	4	-	743304:push,7433c4:push
+88cf34	8	-	88cf14:ptr
+88cf3c	8	-	88cf08:ptr
+88dbe0	8	ARR	
+88e320	4	MID	76c9d9:mov,76c9f2:other,76ca6e:other,76cc44:other,76cc9e:mov,76ccfa:other,76cd01:load,76cd0b:other,76cd2b:movm,76cdd7:other,76ce29:other,76cf35:mov,76cf46:other,76d0db:mov,76d0f3:other,76d48a:mov,76d5c3:other,88e320:ptr,88e324:ptr,890340:ptr
+88e324	4	MID	76cd14:load,76cd1e:other,76cd31:load,76cd3a:other,76ce66:load,76cf16:other
+890340	4	MID	76ce18:other,76ce23:other,76cff3:load,76d097:load,76d0ae:other,76d0c7:other,76d19a:other,76d1f1:other,76d498:other

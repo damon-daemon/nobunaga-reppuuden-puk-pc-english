@@ -1,0 +1,219 @@
+@17000
+Christian missionary work begins
+
+@17001
+{v6f} becomes Shogun
+
+@17002
+{v6f} is appointed {v70}
+
+@17003
+{v6f} takes the title of {v70}
+
+@17004
+{v6f} is appointed {v70}
+
+@17005
+{v6f} takes the title of {v70}
+
+@17006
+{v6f} receives the Ranjatai
+
+@17007
+Christian missionary work begins in the lands of {v6f}
+
+@17008
+{v6f} refuses Christian missionary work
+
+@17009
+A gunsmith visits the lands of {v6f}
+
+@17010
+Free markets are allowed in the lands of {v6f}
+
+@17011
+{v6f} weds Kicho
+
+@17012
+Meeting at Shotokuji
+
+@17013
+{v6f} meets {v70}
+
+@17014
+{v6f} kills his father {v70}
+
+@17015
+Battle of Okehazama
+
+@17016
+{v6f} strikes down {v70}
+
+@17017
+{v6f} renames {v70} Gifu Castle
+
+@17018
+{v6f} negotiates with the monks of Mt. Hiei
+
+@17019
+{v6f} burns down Mt. Hiei
+
+@17020
+Building of Azuchi Castle begins
+
+@17021
+Building of Azuchi Castle is halted
+
+@17022
+Azuchi Castle is completed
+
+@17023
+The Honnoji Incident
+
+@17024
+{v6f} takes his own life at Honnoji
+
+@17025
+{v6f} hands back Frois's clock
+
+@17026
+{v6f} accepts a globe from Frois
+
+@17027
+{v6f} refuses Frois permission to preach
+
+@17028
+{v6f} warms his lord's sandals in his robe
+
+@17029
+{v6f} repairs his lord's castle in short order
+
+@17030
+{v6f} changes his name to {v70}
+
+@17031
+Three Cups of Tea
+
+@17032
+{v6f} discovers {v70}
+
+@17033
+{v6f} changes his name to {v70}
+
+@17034
+{v6f} weds Sena
+
+@17035
+{v6f} changes his name to Tokugawa Ieyasu
+
+@17036
+{v6f} weds Gotoku
+
+@17037
+{v6f} orders his heir {v70} to commit seppuku
+
+@17038
+{v6f} raises the banner of revolt against {v70}
+
+@17039
+{v6f} takes holy vows and the name Shingen
+
+@17040
+Strife within the {v6f}
+
+@17041
+{v6f} changes his name to {v70}
+
+@17042
+{v6f} gives up his plan to retire
+
+@17043
+{v6f} becomes Kanto Kanrei
+
+@17044
+{v6f} changes his name to Uesugi Kenshin
+
+@17045
+{v6f} changes his name to Uesugi Kagenobu
+
+@17046
+{v6f} changes his name to Uesugi Kagekatsu
+
+@17047
+{v6f} mourns the death of {v70}
+
+@17048
+Nikai Kuzure Incident
+
+@17049
+{v70}, head of the {v6f}, is murdered
+
+@17050
+{v6f} is asked by his vassals to retire
+
+@17051
+A succession feud breaks out in the {v6f}
+
+@17052
+{v6f} seizes his lord's castle
+
+@17053
+{v6f} weds Ichi
+
+@17054
+Father against son in the {v6f}
+
+@17055
+{v6f} advises {v70}
+
+@17056
+Parting at Hitotoribashi
+
+@17057
+{v6f} is killed by {v70}
+
+@17058
+{v6f} lets {v70} escape
+
+@17059
+{v6f} puts his lord in a cold bath and runs away
+
+@17060
+{v6f} slaps his lord's wrist and runs away
+
+@17061
+{v6f} drinks his way to the famous spear Nihongo
+
+@17062
+{v6f} teaches a lesson with three arrows
+
+@17063
+{v6f} brings about the Kai-Sagami-Suruga alliance
+
+@17064
+The Ten Braves gather under {v6f}
+
+@17065
+{v6f} dies in protest
+
+@17066
+{v70} rebels in the {v6f}
+
+@17067
+{v6f} advises {v70}
+
+@17068
+{v6f} throws incense at his father's tablet
+
+@17069
+End of the Tenbun War
+
+@17070
+A tournament is held before the lord at {v6f}
+
+@17071
+{v6f} instructs {v70}
+
+@17072
+A tea ceremony is held at {v6f}
+

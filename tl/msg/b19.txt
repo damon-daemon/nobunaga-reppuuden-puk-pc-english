@@ -1,0 +1,144 @@
+@19000
+Kicho 1535-1612
+
+@19001
+Daughter of Saito Dosan; also called Nohime. Wed Oda Nobunaga to seal peace. After Honnoji relied on Nobunaga's son Nobukatsu; given land in Owari, she was called Lady Azuchi.
+
+@19002
+Ichi 1547-1583
+
+@19003
+Oda Nobunaga's sister. Wed Azai Nagamasa; returned home after his suicide. After Honnoji wed Shibata Katsuie and died with him at Kitanosho. Famed as a great beauty.
+
+@19004
+Gotoku 1559-1636
+
+@19005
+Oda Nobunaga's daughter; wed Matsudaira Nobuyasu. Reported his misconduct and her mother-in-law's Takeda plot to her father; Nobuyasu was forced to die. She then returned home.
+
+@19006
+Chacha 1567-1615
+
+@19007
+Azai Nagamasa's eldest daughter; Lady Yodo. Taken in by Toyotomi Hideyoshi as a concubine, bore Hideyori. Mighty in Osaka after his death; died with Hideyori when Osaka fell.
+
+@19008
+Hatsu 1569-1633
+
+@19009
+Azai Nagamasa's second daughter; wed Kyogoku Takatsugu. At Osaka strove in vain to make peace between her sisters: Lady Yodo of the Toyotomi and Go of the Tokugawa.
+
+@19010
+Go 1573-1626
+
+@19011
+Azai Nagamasa's third daughter. Married, divorced and remarried at Toyotomi Hideyoshi's whim, then wed Tokugawa Hidetada. Said to be strong-willed like her sister Lady Yodo.
+
+@19012
+Sena 1542-1579
+
+@19013
+Imagawa Yoshimoto's adopted daughter; Lady Tsukiyama. Wed Tokugawa Ieyasu; fell out with him over his Oda alliance after Okehazama. Suspected of a Takeda plot, killed by her husband.
+
+@19014
+Toku 1565-1615
+
+@19015
+Tokugawa Ieyasu's second daughter; wed Hojo Ujinao, then Ikeda Terumasa after the Hojo fell. Said to have tried to kill her stepson Toshitaka with a poisoned bun.
+
+@19016
+Sen 1597-1666
+
+@19017
+Tokugawa Hidetada's daughter; wed Toyotomi Hideyori aged 7. Returned home when Osaka fell and wed Honda Tadatoki; widowed again, went back to Edo and became a nun.
+
+@19018
+Komatsu 1573-1620
+
+@19019
+Honda Tadakatsu's daughter; wed Sanada Nobuyuki. In the Sekigahara war held Numata for her absent husband, said to have barred his father Masayuki and brother Yukimura.
+
+@19020
+Matsu 1561-1616
+
+@19021
+Takeda Shingen's daughter. Betrothed to Oda Nobutada, but the feud between the clans ended it. Never wed; on hearing of his death at Honnoji became the nun Shinshoni.
+
+@19022
+Yoshi 1548-1623
+
+@19023
+Mogami Yoshiaki's sister; wed Date Terumune. A woman of fierce passions, "the Demon Princess of Ou". Bore Masamune and Kojiro, but loathed one-eyed Masamune and tried to poison him.
+
+@19024
+Iroha 1594-1661
+
+@19025
+Date Masamune's daughter; wed Matsudaira Tadateru. Returned home when he was stripped of his lands; lived in the west hall of Sendai, hence Lady Nishidate. Said to be a Christian.
+
+@19026
+Tatsuko ?-1634
+
+@19027
+Kyogoku Takayoshi's daughter; wed Takeda Motoaki. After his death became Toyotomi Hideyoshi's concubine; second only to Lady Yodo at Osaka, she did much for her brother Takatsugu.
+
+@19028
+Tamako 1563-1600
+
+@19029
+Akechi Mitsuhide's third daughter; baptised Gracia. Wed Hosokawa Tadaoki, who doted on her. Refused to be Ishida Mitsunari's hostage before Sekigahara; had a retainer spear her.
+
+@19030
+Justa ?-?
+
+@19031
+Otomo Sorin's daughter. Wed Ichijo Kanesada; returned home when the Ichijo fell. Later wed Kiyota Akitada, a Bungo lord. Baptised around 1582, taking the name Justa.
+
+@19032
+Famed locally for her beauty.
+
+@19032.1
+Her quick wit was the talk of the region.
+
+@19032.2
+A graceful, gentle princess.
+
+@19033
+{v0134} {v65}-?
+
+@19034
+Adopted daughter of {v0232}; raised with his full affection. {C19032}
+
+@19034.1
+Daughter of {v0232}; raised with her father's full affection. {C19032}
+
+@19035
+Cherished by the {v0333} household.
+
+@19035.1
+Her marriage to {v0334} was a happy one.
+
+@19035.2
+Ran the {v0333} household and quietly supported {v0334}.
+
+@19036
+{v0134} {v65}-?
+
+@19037
+Adopted daughter of {v0232}; wed {v0332}. {C19035}
+
+@19037.1
+Daughter of {v0232}; wed {v0332}. {C19035}
+
+@19038
+{v0134} {v65}-?
+
+@19039
+Sister of {v0232}. {C19032}
+
+@19040
+{v0134} {v65}-?
+
+@19041
+Sister of {v0232}; wed {v0332}. {C19035}
+

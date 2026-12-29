@@ -1,0 +1,1461 @@
+@6000
+The confusion in the unit led by {v0132} seems to have subsided.
+
+@6001
+The unit led by {v0132} seems to have come to its senses.
+
+@6002
+The grub's run out... We can't fight like this...
+
+@6002.1
+...I cannot move another step...
+
+@6002.2
+Our rice seems to have run out. If only we could settle this soon...
+
+@6002.3
+Our rice has run out... At this rate the men's discontent will only grow...
+
+@6002.4
+An army cannot fight on an empty stomach...
+
+@6002.5
+Without rice, the men's morale will only fall... We must settle this soon...
+
+@6003
+Don't run! We'll hold this place ourselves!
+
+@6003.1
+...This is getting us nowhere...
+
+@6003.2
+D-Don't run, {C218}! Don't you dare run!
+
+@6003.3
+{C191}... Even I, {v0134}, cannot stop the men from deserting...
+
+@6004
+{v0132}'s {v6f} has risen to {v70}.
+
+@6005
+{v0132} has mastered the "{v6f}" skill.
+
+@6006
+Raise the victory cry!
+
+@6006.1
+{C184}! This tower is ours now!
+
+@6006.2
+The tower has fallen! Raise the victory cry, {C218}!
+
+@6006.3
+The tower has fallen! One more push, {C218}! Don't let your guard down!
+
+@6007
+We've retaken the tower! The fight has only just begun!
+
+@6007.1
+Use this as a foothold and drive the enemy back, {C218}!
+
+@6007.2
+We've retaken the tower! Counterattack, {C218}!
+
+@6008
+{v0132} has shaken off {v0232}'s pursuit.
+
+@6009
+{v0132} has been caught by {v0232}.
+
+@6010
+The supply unit of {v0132}'s corps has retreated.
+
+@6011
+The supply unit of {v0132}'s corps has been wiped out.
+
+@6012
+The commander-in-chief's unit of the Ikko corps has retreated.
+
+@6012.1
+The {v0136} commander-in-chief's unit has retreated.
+
+@6012.2
+The commander-in-chief's unit of {v0132}'s corps has retreated.
+
+@6013
+The commander-in-chief's unit of the Ikko corps has been wiped out.
+
+@6013.1
+The {v0136} commander-in-chief's unit has been wiped out.
+
+@6013.2
+The commander-in-chief's unit of {v0132}'s corps has been wiped out.
+
+@6014
+The commander-in-chief's unit of {v0132}'s corps has defected.
+
+@6015
+The main keep of {v0b32} has been captured.
+
+@6016
+The Ikko corps' morale has fallen to 0.
+
+@6016.1
+The morale of the {v0136} corps has fallen to 0.
+
+@6016.2
+The morale of {v0132}'s corps has fallen to 0.
+
+@6017
+The battle ended without a decision.
+
+@6018
+{v0132} has learnt the {v6f} Formation.
+
+@6019
+Your orders, Lord {v0132}?
+
+@6020
+Direction / target:
+
+@6021
+Please choose.
+
+@6022
+Unit facing:
+
+@6023
+Please choose.
+
+@6024
+Even in an age of war... how sad this is.
+
+@6024.1
+If my foe shares the {v0133} blood, I shall have no regrets.
+
+@6024.2
+We may be kin, but if we meet on the battlefield I will show no mercy! Attack!
+
+@6024.3
+This is a battlefield. I must think of nothing but victory...
+
+@6025
+
+
+@6025.1
+
+
+@6025.2
+
+
+@6025.3
+
+
+@6025.4
+
+
+@6025.5
+
+
+@6026
+What a creepy lot... In these chaotic times, who could rely on the power of Buddha?
+
+@6026.1
+Well? Did you see your Buddha? There's no such thing! Come on, come on! Die! Die!
+
+@6026.2
+Corrupt monks, leading the people astray! Go to paradise, or wherever you please!
+
+@6026.3
+It's that monk over there who's to blame. If you must hate someone, hate him!
+
+@6026.4
+If you hate this world so much, I'll send you to the Pure Land myself!
+
+@6027
+{C184}! Novices like you are no match for me!
+
+@6027.1
+Small fry! Don't get in {v0134}'s way!
+
+@6027.2
+{C184}! Go and spread my name in the next world!
+
+@6027.3
+You lot are no match for me!
+
+@6027.4
+Do not throw your lives away! Be good and clear the road!
+
+@6028
+{C184}! Go and spread my name in the next world!
+
+@6028.1
+Now! Press the attack! Not one of {v0234}'s men goes home alive!
+
+@6028.2
+{C184}! You'll regret living in the same age as me!
+
+@6028.3
+Attack, {C218}! Crush {v0234}'s army utterly!
+
+@6028.4
+What is {v0234}'s army to us? Attack, {C218}!
+
+@6029
+
+
+@6029.1
+
+
+@6030
+Those who use Buddha's name to deceive the people shall be cut down here and now!
+
+@6030.1
+Sham monks are nothing to fear, {C218}! Fight them without mercy!
+
+@6030.2
+Sham monks! Chant your prayers all you like, you won't escape!
+
+@6030.3
+We'll surround them and crush them! Attack!
+
+@6031
+{C184}! There is no escape now. Prepare yourselves!
+
+@6031.1
+Small fry! Don't get in {v0134}'s way!
+
+@6031.2
+We'll surround them and crush them! Attack!
+
+@6031.3
+Make way! Foot soldiers like you are no match for me!
+
+@6032
+We have you completely surrounded, {v0234}! Prepare yourself!
+
+@6032.1
+There's no escape, {v0234}! Attack!
+
+@6032.2
+We'll surround them and crush them! Attack!
+
+@6032.3
+{v0234} is a rat in a trap now! Crush them!
+
+@6032.4
+Now! Don't let this chance slip! Seize {v0234}!
+
+@6033
+If the Buddha truly protects you, these arrows should never hit you!
+
+@6033.1
+If the Buddha truly protects you, then surely these arrows won't hit!
+
+@6033.2
+Sham monks! Try taking these arrows!
+
+@6034
+Loose arrows, {C218}! Rain arrows on the castle's defenders!
+
+@6034.1
+Shoot until your arrows run out, {C218}! The enemy is already wavering!
+
+@6034.2
+Loose arrows, {C218}! They're nothing but a rabble!
+
+@6035
+{C184}! Can you dodge this rain of arrows?
+
+@6035.1
+Loose arrows, {C218}! Rain arrows on {v0234}'s men!
+
+@6035.2
+{C184}, Lord {v0234}! Allow me to greet your men with bow and arrow.
+
+@6035.3
+Loose arrows! We'll break {v0234}'s lines in one go!
+
+@6036
+You lot are lucky to fall beneath the hooves of so splendid a horse!!
+
+@6036.1
+Onward, Matsukaze!! You and I are more than enough for that rabble!
+
+@6036.2
+Take this to the grave: burn into your eyes how a true warrior and his warhorse fight!
+
+@6037
+{v0234}... Take this to the grave: burn my Furinkazan banner into your eyes.
+
+@6038
+I'll scatter you beneath my beloved horse's hooves! Here I come!
+
+@6038.1
+{C184}! Chanting prayers is useless!
+
+@6039
+Foot soldiers, out of my way! This castle is ours for the taking!
+
+@6039.1
+"A rabble" is well said. With no officer of note among them, they're easy prey.
+
+@6040
+Follow close behind me, {C218}! Here we go!
+
+@6040.1
+{v0234}! Feel the righteous wrath of Bishamonten, my guardian god!
+
+@6040.2
+Outta my waaay!! Yer an eyesore!!
+
+@6040.3
+{v0234}... Take this to the grave: burn my Jiki Hachiman banner into your eyes.
+
+@6040.4
+You'll regret in the next world that you stood in {v0132}'s path!
+
+@6040.5
+Out of the way! Anyone who blocks my path gets trampled!
+
+@6040.6
+Charge, {C218}! Scatter every enemy who stands in our way!
+
+@6040.7
+{v0234}! Take this with you to the grave!
+
+@6040.8
+{C184}! I'll turn you into dirt in the wild fields! Follow me, {C218}!
+
+@6040.9
+Charge, {C218}! Follow my banner!
+
+@6041
+I'll show you the power of the gun, herald of a new age! First rank, forward! Fire!
+
+@6041.1
+They've wandered right in front of me without a clue... Fire!
+
+@6041.2
+Draw the enemy in a little closer... Don't rush, aim well... Yes... now! Fire!
+
+@6041.3
+Not yet... Let them come closer... Right, fire!
+
+@6041.4
+They've come all this way just to be targets... Fire as long as you have shot, {C218}!
+
+@6041.5
+We'll give them a storm of lead! Open fire!
+
+@6042
+Behold the power of our pride, the "Kunikuzushi"! Fire!
+
+@6042.1
+{C184}, I can see the enemy panicking! Fire!
+
+@6042.2
+This shot will herald our victory! Fire!
+
+@6042.3
+I'll hit them with everything we've got! Fire!
+
+@6042.4
+Have a good taste of the power of our cannon!
+
+@6043
+{C190}, the cannon's broken!? ...Do Nanban things really wear out this fast?
+
+@6043.1
+The cannon's broken already! It seems we've been sold some cheap rubbish.
+
+@6043.2
+{C190}, the cannon's broken!? At such a crucial moment... what a disaster...
+
+@6044
+Oh no... the ship is sinking! How can this be... glub glub...
+
+@6044.1
+Ah! My... my ship is sinking... How could this happen... glub glub...
+
+@6044.2
+Aah! The ship is going down! Get away, {C218}, quickly! Hurry... glub glub...
+
+@6045
+Change the unit type to Infantry?
+
+@6046
+Change the unit type to Pikes?
+
+@6047
+Change the unit type to Bows?
+
+@6048
+{v0132}'s unit has finished building a fence.
+
+@6049
+{v0132}'s unit has finished building a mound.
+
+@6050
+Open the castle gate?
+
+@6051
+Close the castle gate?
+
+@6052
+Target direction:
+
+@6053
+Please choose.
+
+@6054
+{v6f} Durability: {v65}
+
+@6055
+The castle gate has opened.
+
+@6056
+Attacking nearby enemy units.
+
+@6057
+Holding this position and strengthening our defences.
+
+@6058
+Retreating from the battlefield.
+
+@6059
+Choose a unit to join the battle.
+
+@6060
+Have it join {v0132}'s unit?
+
+@6061
+Joining {C15}'s lines.
+
+@6062
+...Let's go!
+
+@6062.1
+Gentlemen! We advance! Follow me closely!
+
+@6062.2
+We charge the enemy lines, {C218}! Don't fall behind!
+
+@6062.3
+Time to push forward, I think... Advance, {C218}!
+
+@6062.4
+Push on! Show the whole realm the might of the {v0133} clan!
+
+@6062.5
+We must not fall behind our allies. We advance too! Let's go!
+
+@6062.6
+We now march on the enemy lines, {C218}! Win all the glory you can!
+
+@6063
+Order {v0132}'s unit to retreat?
+
+@6064
+End orders?
+
+@6065
+Delegate all units. Is that all right?
+
+@6066
+Cancel delegation for all units. Is that all right?
+
+@6067
+Inspire the morale of the whole army?
+
+@6068
+Everyone! Every step is a step on the road to the Pure Land! Fight without flinching!
+
+@6068.1
+Hang in there, all of you! If we lose to them here, they'll take everything we have!
+
+@6068.2
+We cannot lose this battle, {C218}! Give it every last bit of your strength!
+
+@6068.3
+We're not beaten yet, {C218}! The battle starts now!
+
+@6068.4
+Win glory, {C218}, and your reward is yours to name! Fight with all you have!
+
+@6068.5
+Once more, {C218}, just once more, lend me your strength!
+
+@6069
+That's right! The Buddha himself protects us! What is there to fear!
+
+@6069.1
+Looks like everyone's fired up! That's the spirit! Now we push them back!
+
+@6069.2
+Good! The men's morale seems to have risen.
+
+@6070
+It had no effect.
+
+@6071
+Pull yourselves together!!!
+
+@6072
+Without your strength we cannot hold this castle! {v0234}, pull yourself together!
+
+@6073
+{C13}! You mustn't lose yourself on the battlefield! Pull yourself together!
+
+@6073.1
+Without you, {C13}, we have no chance of victory! Pull yourself together!
+
+@6073.2
+This battle depends on you, {C13}! Wake up!
+
+@6074
+{C15}! You mustn't lose yourself on the battlefield! Pull yourself together!
+
+@6074.1
+Without you, {C15}, we have no chance of victory! Pull yourself together!
+
+@6074.2
+This battle depends on you, {C15}! Wake up!
+
+@6075
+No, no. To lose myself on the battlefield... I must keep a cool head here...
+
+@6075.1
+Huh! What on earth have I been doing all this time...?
+
+@6075.2
+To think I lost myself in the middle of a battle... But I'm all right now!
+
+@6076
+{C184}! My moment has come! From this moment on, I, {v0132}, side with the {v0236}!
+
+@6076.1
+I endured those days of humiliation only to wait for my chance to rise... I, {v0132}, now side with the {v0236}!
+
+@6077
+What! {v0232} has turned on us!? Curse that {C19}... You will be the first to bleed for this...
+
+@6077.1
+{v0232} has gone over to the enemy... I'll show that {C19} how traitors end up.
+
+@6078
+What! {v0232} has turned on us!? Curse that {C19}... You will be the first to bleed for this...
+
+@6078.1
+{v0232} has gone over to the enemy... I'll show that {C19} how traitors end up.
+
+@6078.2
+So this is why they were so bold... But one turncoat like {v0232} will not shake {v0138}!
+
+@6079
+Choose a unit to sortie.
+
+@6080
+Send {v0132}'s unit into battle?
+
+@6081
+My name is {v0132}! I join the battle, late though I am!
+
+@6082
+No officer can carry this out.
+
+@6083
+Choose an officer to send as envoy.
+
+@6084
+Cancel?
+
+@6085
+The defenders' spirit in {v0b32} must be nearly spent. Let's try to persuade them to surrender the castle.
+
+@6085.1
+Having seen our strength, those in {v0b32} should agree to surrender it. Let's send an envoy.
+
+@6085.2
+{v0b32} has as good as fallen. No need to shed more blood: shall we send an envoy to demand its surrender?
+
+@6086
+{v0232}, can you hear me? {v0238} is finished. Will you not surrender the castle quietly?
+
+@6086.1
+Further resistance is pointless. {v0232}, will you hand over {v0238}?
+
+@6086.2
+{v0238} has as good as fallen. {v0232}, will you surrender to us quietly?
+
+@6087
+You in the castle, can you hear me? Further resistance is pointless. Surrender the castle quietly!
+
+@6087.1
+You in the castle, I understand your spirit well. Will you not surrender the castle now?
+
+@6087.2
+The fall of the castle is only a matter of time. You in the castle, stop this useless resistance and hand it over!
+
+@6088
+{v0132} has demanded that the castle surrender.
+
+@6089
+Lost your nerve, {v0232}? We and {v0138} are still standing strong!
+
+@6089.1
+{C184}! Unlike you {v0236} cowards, we will never surrender. Come and attack us fair and square!
+
+@6089.2
+Surrender? Ridiculous! To die here in {v0138} is all we wish for!
+
+@6089.3
+Do not underestimate us. We will fight to the last man to defend this castle!
+
+@6090
+The defenders refused to surrender.
+
+@6091
+Are these all the men we have left...? So {v0138} is finished... There is no choice... we surrender...
+
+@6091.1
+Even {v0138} cannot hold off that great army with so few men... Tell {v0232} we surrender...
+
+@6091.2
+It is bitter, but further resistance is pointless... Tell {v0232} we surrender...
+
+@6092
+The defenders accepted the demand to surrender.
+
+@6093
+Units will wait. Is that all right?
+
+@6094
+Really retreat?
+
+@6095
+Namu Amida Butsu...
+
+@6095.1
+So we are no match for samurai after all... How bitter...
+
+@6096
+Driven back by mere monks... It can't be helped. We retreat for now!
+
+@6096.1
+I never knew the Ikko had such strength... They are not to be taken lightly.
+
+@6096.2
+You can't do anything if you're dead. We withdraw for now!
+
+@6097
+I ain't dying in a place like this... I'm running for it!
+
+@6097.1
+Well, for the likes of us, we fought pretty well... Maybe I'll try serving the enemy next time?
+
+@6097.2
+Damn! I've taken a deep wound... Nothing for it but to go home and rest up...
+
+@6098
+{C191}... To think I'd lose to foot soldiers...
+
+@6098.1
+I was careless, thinking them mere foot soldiers... We withdraw for now!
+
+@6098.2
+I'll not hand my head to mere foot soldiers! Fall back, {C218}!
+
+@6099
+Retreat, {C218}! ...Dear me, not even time for a cup of tea...
+
+@6099.1
+It seems this is as far as we go. In war, knowing when to withdraw is everything... Let us retreat this time.
+
+@6099.2
+I retreat for now, but one day I will have your head! Wait for it!
+
+@6099.3
+We regroup, {C218}! We retreat for now!
+
+@6099.4
+So this is the end... It's bitter, but we withdraw. Fall back, {C218}!
+
+@6099.5
+As the ancients said, of the 36 stratagems, running away is best. Retreat is no disgrace!
+
+@6099.6
+For the sake of all the men who died in this battle, next time I'll defeat them... Fall back!
+
+@6099.7
+You can't do anything if you're dead. We withdraw for now!
+
+@6099.8
+Ugh, it seems the time has come. We withdraw, {C218}!
+
+@6100
+Throw the {v0132} unit into confusion?
+
+@6101
+
+
+@6101.1
+
+
+@6101.2
+
+
+@6101.3
+
+
+@6102
+Cut us down and you will fall into hell! If you would avoid that, chant the nembutsu and walk the path with us!
+
+@6102.1
+What are you fighting for? If you wage war only to feed your greed, nothing but hell awaits you!
+
+@6103
+Your lord cares nothing for the lives of his soldiers. Do not throw yours away for him.
+
+@6103.1
+When my soldiers are angry, even I cannot hold them back... Who knows what they might do!
+
+@6103.2
+Defy us and we will set fire to your homes. Think what will become of your families!
+
+@6103.3
+My soldiers thirst for blood today. What bad luck for you.
+
+@6104
+Confusion, at a time like this! Pull yourselves together, quickly!
+
+@6104.1
+Everyone! Stay calm! Stay calm, I say!
+
+@6105
+Confusion, you say! Hmm... So it is beyond us after all!
+
+@6105.1
+With such confusion in the ranks, can we restore order on our own...?
+
+@6106
+Do not panic! Confusion like this plays right into the enemy's hands!
+
+@6106.1
+N-now then! Stay calm, {C218}! Stay calm, I say!
+
+@6106.2
+Do not waver! Why are you all so jittery? Do something!
+
+@6106.3
+Th-they got us! We can hardly move like this...
+
+@6106.4
+Confusion, at a time like this! Has Heaven forsaken me, {v0134}?
+
+@6106.5
+Confusion, you say! At this crucial moment! Do something, quickly!
+
+@6107
+The {v0132} unit has fallen into confusion.
+
+@6108
+The confusion in the {v0132} unit is spreading to other units.
+
+@6109
+Samurai, and you would fight with your mouths instead of your swords? It seems you lack the wits for it, though.
+
+@6109.1
+Ahahaha... No one among the faithful will fall for the smooth talk of useless samurai!
+
+@6110
+Hmph! Don't you make fools of us! We won't fall for a trick like that!
+
+@6110.1
+No use! We won't be fooled by talk like that! Our castle's too tough for you, so you're trying to confuse us, right?
+
+@6111
+{C184}, what nonsense. Put away your petty tricks and come at us fair and square!
+
+@6111.1
+{C184}, I am afraid there is not a single soldier in my army who would be fooled by the rumours of that {C19}.
+
+@6111.2
+Challenging us with words instead of spears and swords? Cowardly beyond words! One day I will rip out that tongue!
+
+@6111.3
+You're all talk, Lord {v0234}. Were you born mouth first, perhaps?
+
+@6111.4
+Hmm? That {C19} seems to be saying something, but I can't hear a thing!
+
+@6111.5
+They say the weakest dogs bark the loudest, {C218}. Pay it no mind, pay it no mind.
+
+@6111.6
+If they must stoop to such petty tricks, the {v0232} army is nothing to fear.
+
+@6112
+Set the {v0132} unit in ambush?
+
+@6113
+End the {v0132} unit's ambush?
+
+@6114
+Set the fires! Burn everything to the ground!
+
+@6114.1
+Take this!
+
+@6114.2
+I'll wrap you in crimson flames!
+
+@6114.3
+I'll let you taste the fires of hell while you still live!
+
+@6114.4
+I'll burn the lot of you to cinders! Prepare yourselves!
+
+@6115
+Aah! We are surrounded by flames! Somebody, put this fire out, quickly!
+
+@6115.1
+{C6144}! Flames everywhere... What do we do...?
+
+@6115.2
+...Ah! This is no time to stand gaping! Do something, quickly!
+
+@6115.3
+Ho there! Put out this fire at once!
+
+@6116
+The arson succeeded.
+
+@6117
+a toddler with blackened teeth
+
+@6117.1
+a toddler with a beard
+
+@6118
+To those who fear the fires of hell, what is a little blaze like this!
+
+@6118.1
+I take great care with fire at all times. Trying to burn my camp is futile!
+
+@6118.2
+Fire, just as I thought. That's all {v0234}'s head could come up with. {C184}
+
+@6118.3
+Delighting in playing with fire... {v0234} is just like {C6117}.
+
+@6119
+The arson failed.
+
+@6120
+{C185}... S-so this is the power of the Tanegashima gun...
+
+@6120.1
+{C185}... T-to see my dreams end... like this...
+
+@6120.2
+{C185}... So I... I am to die here...?
+
+@6121
+That was close... I was nearly shot dead.
+
+@6121.1
+So this is {v0234}'s doing! Sniping is a coward's game!
+
+@6121.2
+A sniper! {v0234}, you... What a dirty trick!
+
+@6122
+Provoke the {v0132} unit?
+
+@6123
+bastard
+
+@6123.1
+woman
+
+@6124
+Witless {C15}, I have come to pay my respects today... you coward!
+
+@6124.1
+Well, {C15}... or should I call you the greatest coward in the land?
+
+@6125
+False monks! If Buddha protects you, come and fight!
+
+@6125.1
+Chant the nembutsu all you like, you are going to hell! You corrupt monks!
+
+@6126
+Rabble like you will only get cut down on the battlefield. Run home to your villages!
+
+@6126.1
+Small fry! If you value your lives, stay there and tremble!
+
+@6127
+Gutless {v0234}... I don't suppose you have the courage to come at me.
+
+@6127.1
+{v0234} is a coward... I pity the soldiers who serve such a weakling.
+
+@6127.2
+Come on, {v0234}! All talk and no courage, are you? {C184}!
+
+@6127.3
+{C184}, {v0234} is a coward... So scared of me they cannot move!
+
+@6127.4
+{v0234}... have you the nerve to defy me? Oh dear, it seems your legs have given way.
+
+@6128
+
+
+@6128.1
+
+
+@6128.2
+
+
+@6128.3
+
+
+@6129
+I cannot bear it any longer! I will make you regret insulting me!
+
+@6129.1
+Curse you, {C19}! Enough of your mouthing. Wash your neck and wait for me!
+
+@6129.2
+I will tear apart the mouth that spat those insults! Follow me, {C218}!
+
+@6129.3
+I can stand no more... Trap or not, I care not! Follow me, {C218}!
+
+@6129.4
+Even if I walk straight into the enemy's trap, I will avenge this insult... Follow me!
+
+@6129.5
+Wh-why, you {C19}! Don't you move one step! I'll have your head off!
+
+@6130
+{v0132} has taken {v0232}'s bait.
+
+@6131
+Useless samurai! Provoke us all you like, it is no use. We won't fall for that!
+
+@6131.1
+Curse us as foully as you like, it won't work on us faithful!
+
+@6132
+You cannot touch us, so all you can do is bark from afar! Ahahaha!
+
+@6132.1
+Even a baby would not fall for such obvious taunts. Come back when you have a better plan!
+
+@6133
+Hohoho... You cannot touch us, so you attack with words? The howling of a beaten dog.
+
+@6133.1
+Fool, {v0234}! Taunting is your speciality... I know all your tricks.
+
+@6133.2
+Such foul insults... It's no use, {C19}! Come back the day before yesterday.
+
+@6133.3
+That is {v0234}'s favourite taunt... I will not fall for that!
+
+@6133.4
+{C184}! Such an obvious taunt will not work on me.
+
+@6134
+Lower the enemy army's morale?
+
+@6135
+The battle is already decided. Fight on and you will only die in vain.
+
+@6135.1
+The outcome of this battle is as plain as day. You have not one chance in ten thousand!
+
+@6135.2
+Your luck has run out. How wretched a beaten soldier is.
+
+@6136
+H-hey, everyone, don't panic! Oh no, the men are losing heart...
+
+@6136.1
+Do not waver! Why are you all so jittery? Do something!
+
+@6137
+The morale of the Ikko uprising corps has fallen.
+
+@6137.1
+The morale of the {v0137} army has fallen.
+
+@6137.2
+The morale of the {v0132} corps has fallen.
+
+@6138
+{C184}, I am afraid there is not a single soldier in my army who would be fooled by the rumours of that {C19}.
+
+@6138.1
+You're all talk, Lord {v0234}. Were you born mouth first, perhaps?
+
+@6138.2
+Pay it no mind, {C218}. That is just {v0234}'s favourite trick: rumours.
+
+@6138.3
+Fools... My army is not one to be shaken by your rumours.
+
+@6139
+I will send false orders to the enemy units around us and throw their lines into chaos.
+
+@6140
+It worked. The enemy army will be in pieces for a while.
+
+@6140.1
+It worked. I can just picture the confusion in the enemy camp.
+
+@6141
+The false orders succeeded.
+
+@6142
+The false orders failed.
+
+@6143
+My Dear
+
+@6143.1
+you
+
+@6143.2
+you
+
+@6143.3
+you
+
+@6143.4
+you
+
+@6143.5
+My Dear
+
+@6144
+Oh!
+
+@6144.1
+Ah!
+
+@6145
+
+
+@6145.1
+
+
+@6146
+
+
+@6147
+
+
+@6147.1
+
+
+@6147.2
+
+
+@6148
+
+
+@6148.1
+
+
+@6149
+What
+
+@6149.1
+Blast
+
+@6150
+
+
+@6150.1
+
+
+@6151
+It seems the {v0332} unit is the supply unit.
+
+@6152
+Let us show these samurai the strength of the Ikko faithful!
+
+@6152.1
+Bring the Buddha's punishment on those who hinder his teaching! Onward, everyone!
+
+@6153
+Forward! Show them the strength of the {v0137} army!
+
+@6153.1
+Break through {v0234}'s lines! Charge!
+
+@6153.2
+We'll crush them just like this! Forward!
+
+@6154
+The supply unit of the {v0132} corps has defected.
+
+@6155
+{v0b32}'s luck has run out. Surrender to us before you die in vain.
+
+@6155.1
+Further resistance is useless. I, {v0134}, will see you are treated well. Surrender while you can!
+
+@6156
+No one answered the call to surrender.
+
+@6157
+Let us have those corrupt monks lend us a hand.
+
+@6157.1
+Those faithful over there are in confusion. Let us put them to good use.
+
+@6158
+Let us have {v0334}'s unit lend us a hand.
+
+@6158.1
+{v0334} is in confusion. Let us put them to good use.
+
+@6159
+I can't tell friend from foe! Blast it! I don't care! Charge!
+
+@6159.1
+What? Those are enemy soldiers over there? Right! Attack, {C218}!
+
+@6160
+We are on your side! This plays right into the enemy's hands!
+
+@6160.1
+What is this! Why must the faithful fight one another!
+
+@6161
+We are on your side! This plays right into the enemy's hands!
+
+@6161.1
+That is {C13}'s banner! Why are our own allies attacking us!
+
+@6162
+We are on your side! This plays right into the enemy's hands!
+
+@6162.1
+That is {C15}'s banner! Why are our own allies attacking us!
+
+@6163
+Using our confusion to set us at each other's throats... That will not work.
+
+@6163.1
+{v0234}, you wretch! I will not fall for such a scheme!
+
+@6164
+Using our confusion to set us at each other's throats... That will not work.
+
+@6164.1
+{v0234}, you wretch! I am not one to fall for such a scheme!
+
+@6164.2
+Curse you, {v0234}! Trying to set us on each other! What a sneaky trick!
+
+@6165
+I will send spies into {v0334}'s unit and turn them against their strategist.
+
+@6165.1
+I will make the enemy lose faith in their strategist and stop the {v0332} corps' schemes.
+
+@6166
+What! {C13} is in league with the enemy? Surely not...
+
+@6166.1
+{C13} is up to something suspicious? What is the meaning of this?
+
+@6167
+What! {C15} is in league with the enemy? Surely not...
+
+@6167.1
+{C15} is up to something suspicious? What is the meaning of this?
+
+@6167.2
+{C15} is in league with the enemy and plotting to trap us, you say?
+
+@6168
+I am dismissed as strategist? This plays right into the enemy's hands!
+
+@6168.1
+Removing me as strategist!? This is the enemy's scheme...
+
+@6169
+{v0232}, strategist of the {v0132} corps, has been dismissed from the post.
+
+@6170
+{C13}, a traitor... I will not be misled by such a scheme.
+
+@6170.1
+Do not be misled by the enemy's scheme! We must trust {C13} now.
+
+@6171
+{C15}, a traitor... I will not be misled by such a scheme.
+
+@6171.1
+Do not be misled by the enemy's scheme! We must trust {C15} now.
+
+@6172
+I will use my agents to capture every last rider of the Ikko.
+
+@6172.1
+Let us capture their riders and disrupt the Ikko's messages.
+
+@6173
+I will use my agents to capture every last rider of {v0234}'s.
+
+@6173.1
+Let us capture their riders and disrupt {v0234}'s messages.
+
+@6174
+The riders have not come back? Then I cannot even give proper orders!
+
+@6174.1
+{v0234}, you wretch... Hunting our riders so we cannot give orders...
+
+@6175
+The {v0132} unit now has {v65} riders.
+
+@6176
+My army's riders have the finest steeds in the land. They will not be caught so easily.
+
+@6176.1
+{v0234}, you wretch! I will not let you throw our command into disorder.
+
+@6177
+{C191}! Who knew the walls of {v0b32} would be this hard to climb...
+
+@6177.1
+Even for me, getting over this wall is no easy matter...
+
+@6178
+{C191}... Just one more step and I could get over...
+
+@6178.1
+I cannot spend forever struggling with a wall like this!
+
+@6179
+The {v0133} Shinkage school knows no such word as defeat! {v0234}, prepare yourself!
+
+@6179.1
+They call me the strongest swordsman alive. With this sword I will cut you in two with a single stroke!
+
+@6179.2
+Can you withstand the deadly sword I forged on my travels through the provinces? Secret art: the Swallow Cut!
+
+@6179.3
+Can you dodge my two swords, undefeated in every duel? Here I come, {v0234}!
+
+@6179.4
+They say my sword breathes fire... Come, try it for yourself!
+
+@6180
+Hiyaaaaah!
+
+@6180.1
+Haaaaaaah!!!
+
+@6180.2
+Don't underestimate the strength of us Ikko faithful! Here we come!!
+
+@6181
+Let's go! Show them what we can do here and we'll move up in the world!
+
+@6181.1
+We can do it too when it counts!
+
+@6182
+I won't be beaten by that {C19}!
+
+@6182.1
+We will show you what we are made of! Take this!
+
+@6182.2
+Hiyaaaaah!
+
+@6183
+Don't you go lookin' down on us farmers!
+
+@6183.1
+Swift as the wind, fierce as fire! Fall upon the enemy!
+
+@6183.2
+Behold the spirit of a warrior, and take it with you to the grave!
+
+@6183.3
+Anyone who stands in the way of my rule of the realm by force will be cut down!
+
+@6183.4
+Die! Die!! Die!!!
+
+@6183.5
+Men! Fortune lies with Heaven, armour on your chest, and glory in your feet!
+
+@6183.6
+{C184}, you are no match for me yet!
+
+@6183.7
+{C184}, Lord {v0234}, this is no time to go soft-eyed over a lady on the battlefield!
+
+@6183.8
+I, {v0134}, will not lose to a woman!! Do not take me lightly!
+
+@6183.9
+Hiyaaaaah!
+
+@6183.10
+We will show you what the {v0137} army is made of! Take this!
+
+@6183.11
+I will cut your lines to ribbons! Prepare yourselves!
+
+@6184
+{v0234}! Taste the power of Muramasa, the blade they say brings ruin on the {v0233} clan!
+
+@6184.1
+To be cut down by so great a blade is an honour! Have at you!
+
+@6184.2
+{v0234}! To you this sword may be a curse, but to me it looks like a god!
+
+@6185
+The Ikko have attacked {v0136}'s {v0132} corps.
+
+@6186
+{v0136}'s {v0132} corps has attacked {v0236}'s {v0b32}.
+
+@6187
+{v0136}'s {v0132} corps has attacked {v0236}'s {v0232} corps.
+
+@6188
+{v0136}'s {v0132} corps has attacked the independent power at {v0b32}.
+
+@6189
+{v0136}'s {v0132} corps has attacked the Ikko.
+
+@6190
+Lord {v0132}, please decide the make-up of the units to sortie.
+
+@6191
+Lord {v0132}, please decide where to deploy the units.
+
+@6192
+Namu Amida Butsu...
+
+@6192.1
+Damn it! Why do I have to die...?
+
+@6192.2
+{C185}... So this is my end... How bitter...
+
+@6192.3
+{C185}... T-to see my dreams end... like this...
+
+@6192.4
+Next time I would like to be born in an age of peace... {C185}
+
+@6193
+{v0132} was beheaded by {v0232}.
+
+@6194
+Namu Amida Butsu...
+
+@6194.1
+{C185}... I guess I... was never cut out for war...
+
+@6194.2
+{C185}... S-so this is the power of the Tanegashima gun...
+
+@6194.3
+I never knew war could be so terrifying... {C185}
+
+@6194.4
+{C185}... So I... I am to die here...?
+
+@6194.5
+{C185}... Hit by a stray bullet, how careless... Am I to die in a place like this...?
+
+@6195
+{v0132} was hit by a bullet and died.
+
+@6196
+Now you know! The Buddha's punishment will surely fall on all who stand in our way!
+
+@6196.1
+Namu...
+
+@6197
+We did it! We held this castle all by ourselves!
+
+@6197.1
+Hey, we won! Even without strong officers, you can pull through if you try hard enough!
+
+@6198
+You thought it was only a small castle and let your guard down! That is what you get for taking us lightly!
+
+@6198.1
+This land is ours. We will not hand it over so easily!
+
+@6198.2
+Even if an army of tens of thousands comes, we will never yield!
+
+@6199
+Now they all know the strength of the {v0136}...
+
+@6199.1
+The enemy commander-in-chief's unit is destroyed! Raise the victory cry, {C218}!
+
+@6199.2
+{C184}! Once their commander-in-chief falls, the enemy must withdraw...
+
+@6200
+Such is the way of this warring age. If you must blame someone, blame {C15}.
+
+@6200.1
+Making a turncoat their commander-in-chief... The {v0336} must have no worthy men at all...
+
+@6200.2
+{C184}! With the commander-in-chief changing sides, this is no longer a battle.
+
+@6201
+At last the main keep has fallen... Now {v0b32} belongs to the {v0136} as well.
+
+@6201.1
+{C184}! I, {v0132}, have taken {v0b32}!
+
+@6201.2
+We've taken the main keep! Raise the victory cry, {C218}!
+
+@6202
+Pursue them! Capture every enemy officer!
+
+@6202.1
+The enemy is starting to flee! Victory is ours!
+
+@6202.2
+{C184}! The enemy has lost the will to fight. Victory is ours!
+
+@6202.3
+{C184}! The enemy is fleeing in disarray. Victory is ours!
+
+@6203
+{v0132} has retreated.
+
+@6204
+{v0132} has been captured.
+

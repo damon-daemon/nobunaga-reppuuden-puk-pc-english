@@ -1,0 +1,471 @@
+@18000
+Play as a registered new officer?
+
+@18001
+Choose the officers to join the rebellion.
+
+@18002
+Make registered new officers your retainers?
+
+@18003
+Choose the officers to make your retainers.
+
+@18004
+Bring registered new officers into the game?
+
+@18005
+Bring registered new treasures into the game?
+
+@18006
+Some main castles have no ruling daimyo. Assign daimyo automatically?
+
+@18007
+Choose the castle to move the officer to.
+
+@18008
+Move to {v0b32}. Is that all right?
+
+@18009
+Choose the ruling daimyo of {v0b32}.
+
+@18010
+Take over the castles {v0132} rules?
+
+@18011
+All changes will be erased. Is that all right?
+
+@18012
+Unify {v2932} under {v3d32}. Is that all right?
+
+@18013
+Make {v0b32} an independent power. Is that all right?
+
+@18014
+{v0132} is using this face. Swap faces?
+
+@18015
+Choose the officer who is the father.
+
+@18016
+Delete {v0132}. Is that all right?
+
+@18017
+Delete {v6f}. Is that all right?
+
+@18018
+Everywhere warlords rose to claim the land. In Owari, Oda Nobuhide died of illness before he could unify the province. His heir was Nobunaga, an 18-year-old known as a fool. His father's foes took heart, and some vassals plotted to set up his brother Nobuyuki; to the east, Imagawa Yoshimoto watched for his chance. And so Nobunaga rose to finish what his father could not: the unification of Owari.
+
+@18019
+At last Uesugi Kenshin, the Dragon of Echigo, moved. His old enemy Shingen was dead, and Shingen's heir Katsuyori had been crushed at Nagashino. At peace with the Ikko and answering the call of Shogun Yoshiaki, Kenshin joined the ring around Nobunaga and pushed west. Nobunaga marched east to contain him. Across the Tedori River, the two greatest of the age met for the first and last time.
+
+@18020
+With the realm almost his, Oda Nobunaga fell. Akechi Mitsuhide's revolt succeeded, but he was killed before he could take power, and the flames of war rose again. Who will put them out? Hashiba Hideyoshi, avenger of Nobunaga, stands behind his infant grandson Sanboshi; Shibata Katsuie, mightiest of the old vassals, behind his third son Nobutaka. The Oda split in two over the realm.
+
+@18021
+After Honnoji, Hashiba Hideyoshi destroyed Akechi Mitsuhide and Shibata Katsuie and made himself Nobunaga's heir in all but name. Wary, Nobunaga's second son Nobukatsu joined with Tokugawa Ieyasu, lord of five provinces, and both sides sought allies all over Japan. In March 1584 Nobukatsu and Ieyasu chose war. Ieyasu advanced to Mt. Komaki: the duel of the two great men was about to begin.
+
+@18022
+Having crushed the Otomo at Mimikawa and killed Ryuzoji Takanobu at Okitanawate, the Shimazu marched north to conquer Kyushu and drove Otomo Sorin back into Bungo. Helpless, Sorin begged Toyotomi Hideyoshi for aid. Hideyoshi ordered peace; Shimazu Yoshihisa refused and attacked all the harder. At last Hideyoshi resolved on war, and sent the lords of Chugoku and Shikoku ahead.
+
+@18023
+Granted the name Toyotomi and made Regent, Hideyoshi brought the Chosokabe, the Shimazu and the Tokugawa to submit and was master of the realm. He forbade the daimyo to wage private war. In 1589, when a Hojo vassal broke the ban and invaded Kozuke, he resolved to destroy the Hojo, who had never submitted, and marched on Odawara with a great army. The endless age of war was nearing its end.
+
+@18024
+The chosen father is less than 16 years older, so the setting will be cancelled. Is that all right?
+
+@18025
+{v0132} had been seeking closer ties with the {v0333} clan.
+
+@18026
+But many {v0133} vassals were unhappy with {v0134}'s policy, and the clan was in danger of splitting. It was then...
+
+@18027
+{C15}... What do you make of our lord's conduct of late?
+
+@18028
+He does whatever the {v0336} tell him... He does not look at all as if he truly wants the realm...
+
+@18029
+Yes... That worries me too. At this rate the {v0133} clan will be made to bow to {v0333}.
+
+@18030
+It seems we have no choice but to ask {C24} to take the lead.
+
+@18031
+Some days later... {v0434} and {v0534} called on {v0234}.
+
+@18032
+...That is how matters stand. At this rate the {v0133} clan is as good as {v0333}'s vassal. We cannot bear it!
+
+@18033
+{C15}! You are the only one left we can rely on! Please, about the {v0333} clan...
+
+@18034
+Hmm... I understand what you are saying. But I too think we should keep up friendly ties with the {v0236}...
+
+@18035
+Friendship and submission are not the same. As things are, the {v0333} merely use us as they please... while our neighbours steadily build up their strength.
+
+@18036
+Hmm... Is that so... But if I were to take the lead, would there not be some who resent it?
+
+@18037
+Have no fear. No one would question all you have achieved, {C14}.
+
+@18038
+Hmm... Better than letting time drag on... It cannot be helped, we will ask our lord to retire. I will persuade him, so do nothing on your own. Understood?
+
+@18039
+At once!
+
+@18040
+Sensing unrest among his vassals, {v0134} at once summoned {v0234}.
+
+@18041
+{v0234}, it seems you are plotting something behind my back. What do you mean by it? Have you forgotten all I have done for you?
+
+@18042
+I have never forgotten... But, {C14}... we ask that you retire. This is the wish of all your vassals. I beg you, grant it.
+
+@18043
+Wh-what are you saying, {C13}! Why should I have to retire!?
+
+@18044
+All of us vassals are unhappy with the way {C14} deals with the {v0333}. There is no way out of this but for {C14} to retire.
+
+@18045
+Grrr... And if I say that I will never retire, what will you do?
+
+@18046
+All is for the sake of the house... Please understand.
+
+@18047
+...V-very well. I shall retire and hand the headship to you... Do as you please.
+
+@18048
+{v0234} took over the headship and became head of the {v0233} clan. Now {v0234}'s quest to rule the realm begins...
+
+@18049
+Some years had passed since {v0234} entered {v0132}'s service, and {v0234} was well thought of by those below. Then one day...
+
+@18050
+{C13}... In truth, there is something I wish to talk over with you.
+
+@18051
+?... What might it be?
+
+@18052
+You have served me a long time. By now you must know all there is to know about this house.
+
+@18053
+You are too kind. I have done all I could, small as my powers are. But what has that to do with...
+
+@18054
+Mm, I am glad to hear it... Now, what I wanted to say is this: I mean to leave the clan to you and retire.
+
+@18055
+What!? What did you say? B-but why...
+
+@18056
+No, I am tired now. It is about time.
+
+@18057
+What are you saying...? You are still in such good health!
+
+@18058
+It will be too late once I am senile.
+
+@18059
+But...
+
+@18060
+We have no time to waste on such talk. My mind is made up.
+
+@18061
+Hmm... Very well. I, {v0134}, will unite the realm in your place, {C14}!
+
+@18062
+Ohh! That's my {C13}!
+
+@18063
+{v0132} retired and {v0234} took over the headship. Now {v0234}'s quest to rule the realm begins...
+
+@18064
+Some years had passed since {v0234} entered {v0132}'s service, and {v0234} was well thought of by those below. Then one day...
+
+@18065
+{C13}... In truth, there is something I wish to talk over with you.
+
+@18066
+?... What might it be?
+
+@18067
+You have served me a long time. By now you must know all about this house.
+
+@18068
+You are too kind. I have done all I could, small as my powers are. But what has that to do with...
+
+@18069
+Mm, I am glad to hear it... Now, what I wanted to say is this: I mean to leave the clan to you and retire.
+
+@18070
+What!? What did you say? B-but why...
+
+@18071
+No, I am tired now. It is about time.
+
+@18072
+What are you saying...? You are still in such good health! Besides, the other vassals will never accept someone like me.
+
+@18073
+It will be too late once I am senile. Besides, I have already told the others. {v0434}, {v0534}, come in.
+
+@18074
+{C15}, I trust you are in good health.
+
+@18075
+Never mind the greetings. Stop our lord, I beg you.
+
+@18076
+We too have pleaded with him time and again, but it seems his mind is made up.
+
+@18077
+So there it is. Will you not grant this, my last request?
+
+@18078
+But...
+
+@18079
+We will serve you just as before. Such hesitation breeds strife in the house and gives other clans an opening. I beg you...
+
+@18080
+Hmm... Very well. I, {v0134}, will unite the realm in your place, {C14}!
+
+@18081
+Ohh! That's my {C13}! {v0434}, {v0534}, I count on you as well.
+
+@18082
+At once!
+
+@18083
+{v0132} retired and {v0234} took over the headship. Now {v0234}'s quest to rule the realm begins...
+
+@18084
+{v0132}, who served {v0232}, harboured a secret ambition: one day he would surely be a daimyo himself...
+
+@18085
+He waited patiently for his chance. Then one day... {v0232} was to leave the castle.
+
+@18086
+What fine weather today. Let us go hawking. What do you say, {C13}? Will you come too?
+
+@18087
+I am very sorry. I have felt unwell since this morning, so I shall stay behind and guard the castle.
+
+@18088
+Hmm... I see. Then we shall go without you. Take care of yourself.
+
+@18089
+Yes, my lord. You are very kind.
+
+@18090
+Well, I am off.
+
+@18091
+As soon as {v0134} saw {v0234} depart, he set to work.
+
+@18092
+Shut all the gates! Put up every banner we have! Cut down anyone who resists!
+
+@18093
+Oh, at last the time has come. Leave it to us.
+
+@18094
+What is this? Can it be rebellion? You there, wait... Ugh!... How...
+
+@18095
+Hear me well, everyone! I, {v0134}, have taken this castle! From here I shall reach for the realm!
+
+@18096
+Anyone unhappy, speak up. You are free to go to {C14}; I will not stop you. But in the next battle we will be enemies.
+
+@18097
+Now it has come to this, there is no helping it. Let us stake our lot on Lord {v0134}'s dream...
+
+@18098
+Meanwhile {v0234}, absorbed in hawking, had no idea what was happening at the castle. But on his return...
+
+@18099
+Hm? Is that not {C13}'s banner? What has happened?
+
+@18100
+{v0134} has taken this castle. Leave at once! Or we shall treat you to our arrows!
+
+@18101
+What!? What is the meaning of this?
+
+@18102
+Just what I said. With this castle as a foothold, I too shall make my bid for the realm.
+
+@18103
+Grr, the gall of it... There is no help for it. It seems I must withdraw... You will pay for this...
+
+@18104
+Ha ha ha, farewell.
+
+@18105
+So {v0132} took {v0238} and at last became lord of his own castle. His bid to rule the realm begins.
+
+@18106
+{v0132}, who served {v0232}, harboured a secret ambition: one day he would surely be a daimyo himself...
+
+@18107
+He waited patiently for his chance. And at last...
+
+@18108
+Shut all the gates! Put up every banner we have! Cut down anyone who resists!
+
+@18109
+Oh, at last the time has come. Leave it to us.
+
+@18110
+What is this? Can it be rebellion? You there, wait... Ugh!... How...
+
+@18111
+Hear me well, everyone! I, {v0134}, have taken this castle! From here I shall reach for the realm!
+
+@18112
+Anyone unhappy, speak up. You are free to go to {C14}; I will not stop you. But in the next battle we will be enemies.
+
+@18113
+Now it has come to this, there is no helping it. Let us stake our lot on {C15}'s dream...
+
+@18114
+Now it has come to this, there is no helping it. Let us stake our lot on Lord {v0134}'s dream...
+
+@18115
+Hmm... I must report this to {C14}...
+
+@18116
+{C14}, forgive me. {v0b32} has been taken.
+
+@18117
+What happened? Calm down and tell me.
+
+@18118
+{v0134} rebelled, seized {v0b32} and declared his independence...
+
+@18119
+What!? And you came running back in disgrace?
+
+@18120
+Ah, no...
+
+@18121
+Well, never mind. But that {C13}, I cannot forgive... Grrr...
+
+@18122
+.........
+
+@18123
+{C14}! {v0334} has raised the banner of revolt at {v0b32}!
+
+@18124
+Lord {v0132}! {v0234} has raised the banner of revolt at {v0b32}!
+
+@18125
+What!? Is this true? {C13}, the wretch, I will not forgive him...
+
+@18126
+So {v0132} took {v0b32} and at last became lord of his own castle. His bid to rule the realm begins.
+
+@18127
+Nobunaga Comes of Age
+
+@18128
+Battle of Okehazama
+
+@18129
+Encircling Nobunaga
+
+@18130
+The Honnoji Incident
+
+@18131
+Nobunaga Takes Over
+
+@18132
+Battle of Tedorigawa
+
+@18133
+Battle of Shizugatake
+
+@18134
+Komaki-Nagakute
+
+@18135
+Kyushu Campaign
+
+@18136
+Odawara Campaign
+
+@18137
+Choose the daimyo you will play.
+
+@18138
+Japan has been unified, so the short scenario's goal is cleared.
+
+@18139
+This marks the end of a chapter. On this occasion, I shall style myself {v6f}...
+
+@18140
+{v0132} has taken the title of {v6f}.
+
+@18141
+There is no new officer born in or before {v65} who has not passed his lifespan, so you cannot play as a new officer.
+
+@18142
+Register or edit new officers.
+
+@18143
+Register or edit new treasures.
+
+@18144
+Choose the officer who is the father.
+
+@18145
+Stop Short Play and switch to normal play (unifying Japan). Is that all right?
+
+@18146
+The officer editor cannot be used while playing a short scenario.
+
+@18147
+The daimyo editor cannot be used while playing a short scenario.
+
+@18148
+The castle editor cannot be used while playing a short scenario.
+
+@18149
+You cannot add player daimyo while playing a short scenario.
+
+@18150
+Leave {v3d32} as it is and create a new {v0133} clan at {v0138}?
+
+@18151
+Move the other officers to {v0b32}?
+
+@18152
+Choose the new officer to place in {v0b32}.
+
+@18153
+Give the officer at least one formation.
+
+@18154
+The Honnoji Incident has occurred, so the chronology is cleared once.
+
+@18155
+The ruling daimyo cannot be changed in a castle where the daimyo is present.
+
+@18156
+A daimyo can only move to his own power's main castles.
+

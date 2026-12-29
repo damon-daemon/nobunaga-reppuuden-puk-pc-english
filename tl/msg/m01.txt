@@ -1,0 +1,1173 @@
+@1000
+Lord {v0132}, your orders?
+
+@1001
+...My life ends here... Before it runs out, {C7}, there is something I must give you...
+
+@1002
+{C7}, do not say such things. Be strong! We must go on working together for the clan.
+
+@1003
+Ugh... I am finished... Our ancestral treasure, {v6f}, I leave to {C13}. Do your utmost for the clan...
+
+@1004
+{C7}, I, {v0132}, gladly accept this {v6f}... {C7}?... {C7}!...
+
+@1005
+Along with the headship of the {v0133} clan, I leave our ancestral treasure, {v6f}, to you, {C13}. Do your utmost for the clan.
+
+@1006
+{C7}, I, {v0134}, gladly accept this {v6f}.
+
+@1007
+As things stand, I cannot go on imposing on the {v0233}. I, {v0134}, shall shave my head and enter the way of the Buddha.
+
+@1007.1
+With Lord {v0234} gone, there is nothing left for me in this world. I, {v0134}, shall shave my head and enter the way of the Buddha.
+
+@1007.2
+To pray for my husband's soul, I, {v0134}, shall shave my head and become a nun.
+
+@1008
+With Lord {v0234} gone, I cannot go on imposing on the {v0233}. I wish to return to my family this very day.
+
+@1008.1
+As things stand, I cannot go on imposing on the {v0233}. I wish to return to my family this very day.
+
+@1009
+Please choose a successor.
+
+@1010
+Lord {v0132}, please choose a successor.
+
+@1011
+Let {v0132} succeed?
+
+@1012
+{v0132} has succeeded {v0232} and become daimyo.
+
+@1013
+An envoy has arrived from the Imperial Court.
+
+@1014
+We wish to grant you {v6f}, the title held by the late daimyo. Please accept it.
+
+@1015
+Nothing could please me more. I gratefully accept.
+
+@1016
+Choose a new commander-in-chief for {v0132}'s corps.
+
+@1017
+{v6f}, led by {v0132}, has defected.
+
+@1018
+Me, stand in the shadow of {C13}? Never! I will show {v0234} a thing or two!
+
+@1018.1
+{v0234} as head of the clan... I cannot accept that! I will bring {C13} to heel!
+
+@1018.2
+Why is that {C13} the head of the clan and not me? I refuse, I utterly refuse!
+
+@1019
+Me, stand in the shadow of that {C19}? Never! I will show {v0234} a thing or two!
+
+@1019.1
+{v0234} as head of the clan... I will never accept that! I will bring that {C19} to heel!
+
+@1019.2
+Why is that {C19} the head of the clan and not me? I refuse, I utterly refuse!
+
+@1020
+{v0132}, discontented, has rebelled at {v0b32}.
+
+@1021
+{v0132} has rebelled and become an independent power at {v0138}.
+
+@1022
+{v0132} has rebelled and become a daimyo at {v0138}.
+
+@1023
+The {v3d32} clan has been destroyed.
+
+@1024
+Up to 8 players can play.
+
+@1025
+No daimyo has been chosen. Continue anyway?
+
+@1026
+Quit the game?
+
+@1027
+There is no save data.
+
+@1028
+Branch castles cannot be delegated on their own.
+
+@1029
+Castles in other provinces cannot be delegated.
+
+@1030
+The main castle of the province with the daimyo's seat cannot be delegated.
+
+@1031
+\s\n      No delegation
+
+@1032
+Delegate to take the chosen castle. Castles of unallied daimyo and of independent powers can be targeted.
+
+@1033
+Delegate to weaken the chosen castle with plots. Castles of unallied daimyo can be targeted.
+
+@1034
+Delegate to develop the domain as a supply base and send goods to the chosen castle. Your own castles can be targeted.
+
+@1035
+Delegate to send reinforcements when enemy corps near the chosen castle; otherwise build up arms. Your own castles can be targeted.
+
+@1036
+No target has been chosen. Choose a target, then execute.
+
+@1037
+Without delegation, there is no need to choose a target.
+
+@1038
+The {v3d32} clan's Prestige rose by {v65}.
+
+@1039
+The {v3d32} clan's Prestige fell by {v65}.
+
+@1040
+It seems {v6f} against the {v3d32} is no longer needed. I shall return to {v0138}.
+
+@1040.1
+It seems {v6f} against the {v3d32} is no longer needed. I will return to {v0138}.
+
+@1041
+It seems {v6f} against the {v3d32} is no longer needed.
+
+@1041.1
+It seems {v6f} against the {v3d32} is no longer needed, then.
+
+@1042
+Things seem to have changed. I shall call off the {v6f} at {v0b32}.
+
+@1042.1
+Things seem to have changed. I will call off the {v6f} at {v0b32}.
+
+@1043
+Things seem to have changed. I shall stop hindering the castle works of {v0232} of the {v0236}.
+
+@1043.1
+Things seem to have changed. I will stop hindering the castle works of {v0232} of the {v0236}.
+
+@1044
+Things seem to have changed. The {v6f} with {v0232}'s corps is called off.
+
+@1044.1
+Things seem to have changed. I will call off the {v6f} with {v0232}'s corps.
+
+@1045
+Things seem to have changed. I shall call off the {v6f}.
+
+@1045.1
+Things seem to have changed. I will call off the {v6f}.
+
+@1046
+It seems {v6f} against {v0232}'s corps is no longer needed.
+
+@1046.1
+It seems {v6f} against {v0232}'s corps is no longer needed, then.
+
+@1047
+{v6f} is no longer needed. I shall return to {v0138}.
+
+@1047.1
+{v6f} is no longer needed. I will return to {v0138}.
+
+@1048
+{v6f} for {v0232} is no longer needed. I shall return to {v0138}.
+
+@1048.1
+{v6f} for {v0232} is no longer needed. I will return to {v0138}.
+
+@1049
+Things seem to have changed. I'll call off the {v6f} at {v0b32} and return to {v0138}.
+
+@1049.1
+Things seem to have changed. I will call off the {v6f} at {v0b32} and return to {v0138}.
+
+@1050
+Things seem to have changed. I'll stop the move to {v0b32} and head for {v0b32}.
+
+@1050.1
+Things seem to have changed. I will stop the move to {v0b32} and head for {v0b32}.
+
+@1051
+{v0132} has died, so the planned {v6f} has been called off.
+
+@1052
+{v0134}, the wife, has taken holy vows.
+
+@1053
+Princess {v0134} has returned to the {v3d32}.
+
+@1054
+I, {v0134}, am Lord {v0234}'s wife above all. Wherever Lord {v0234} goes, I will follow.
+
+@1054.1
+I, {v0134}, live for Lord {v0234}. I would gladly forsake my family. I will go with Lord {v0234}.
+
+@1055
+Princess {v0134} of the {v3d32} has cut ties with her family.
+
+@1056
+{v0132} has newly become {v6f}.
+
+@1057
+{v0132}'s {v6f} has been disbanded.
+
+@1058
+{v0b32} now belongs to the {v0133} clan.
+
+@1059
+{v0b32} has become independent.
+
+@1060
+{v0132} has become daimyo, so {v0132} is now commander-in-chief of {v0232}'s {v6f}.
+
+@1061
+There seems to be no point in attacking {v0b32} now. Let us send everyone back to their villages.
+
+@1062
+The Ikko uprising targeting {v0b32} has disbanded.
+
+@1063
+Lord {v0134}... {v6f}... There is no point in continuing the uprising. Let us send everyone back to their villages.
+
+@1064
+With the head temple fallen... there is no point in continuing the uprising. Let us send everyone back to their villages.
+
+@1065
+The {v0136} clan has demolished {v0b32}.
+
+@1066
+So our target, {v0b32}, has fallen to the {v0236}... The {v6f} is called off.
+
+@1066.1
+Our target, {v0b32}, has fallen to the {v0236}, so I will call off the {v6f}.
+
+@1067
+So our target, {v0b32}, has fallen to {v0232}... The {v6f} is called off.
+
+@1067.1
+Our target, {v0b32}, has fallen to {v0232}, so I will call off the {v6f}.
+
+@1068
+So our target, {v0b32}, is now ungoverned... The {v6f} is called off.
+
+@1068.1
+Our target, {v0b32}, is now ungoverned, so I will call off the {v6f}.
+
+@1069
+So our target, {v0b32}, has been demolished... The {v6f} is called off.
+
+@1069.1
+Our target, {v0b32}, has been demolished, so I will call off the {v6f}.
+
+@1070
+Choose treasures to buy. Items %-3d Gold %5d
+
+@1071
+Choose treasures to sell. Items %-3d Gold %5d
+
+@1072
+The {v3d32} clan's Prestige rose by {v65}.
+
+@1073
+{C14}, rejoice! Our lands have had a good harvest this year!
+
+@1073.1
+{C14}, good news! Thanks to kind weather, some areas have reaped more than in a usual year.
+
+@1073.2
+{C14}, listen! Happily, some areas have had a good harvest, and the people have begun festivals to thank the land.
+
+@1074
+Oh, is that so! Then we can expect more rice. Splendid news.
+
+@1074.1
+{C192}, {C13}, that is cause for celebration. Heaven has blessed our {v0133} clan.
+
+@1074.2
+Good. The troops will eat their fill and be full of vigour.
+
+@1075
+Our lands have had a good harvest this year. We can expect more rice. Splendid.
+
+@1075.1
+Thanks to kind weather, the crops have been plentiful. Happy news indeed...
+
+@1075.2
+Parts of our lands have had a good harvest, it seems. Wonderful! A rich harvest, truly a gift from Heaven.
+
+@1076
+{C14}, terrible news! Our lands seem to have suffered a poor harvest this year.
+
+@1076.1
+{C14}, foul weather has left the crops poor in some areas of our lands.
+
+@1076.2
+{C14}, {C14}! The people are suffering from the poor harvest!
+
+@1077
+{C192}, what a calamity! We cannot count on this year's rice tax... The {v0133} clan is in peril. Something must be done.
+
+@1077.1
+A poor harvest in our lands... When there is nothing to eat, nothing else can be done. We must take measures...
+
+@1077.2
+What! That is grave news. Food is the foundation of people and country. We must act, or the {v0133} clan will founder.
+
+@1078
+Our lands seem to have had a poor harvest. We cannot count on this year's rice tax... The {v0133} clan is in peril. I must do something.
+
+@1078.1
+Some of our lands seem to have had a poor harvest. An army marches on its stomach. For our troops' sake, I must find a way...
+
+@1078.2
+In this weather the crops must be growing badly. Even so, on the honour of the {v0133}, I cannot let the troops starve...
+
+@1079
+{C14}, terrible news! Heavy snow has struck our lands!
+
+@1079.1
+{C14}, {C14}! A cold snap has hit our lands; some roads are almost impassable!
+
+@1079.2
+{C14}! Snow across our lands is causing serious damage, I hear.
+
+@1080
+{C192}, snow, snow! Come along, {C13}! Let us get ready for a snowball fight!
+
+@1081
+{C192}, how dreadful! We cannot move this winter. Then I shall wait calmly for spring.
+
+@1081.1
+{C13}, do not panic so. Resting and waiting is needed now and then.
+
+@1081.2
+Grr, the snow blocks my path... Perhaps Heaven is telling me to keep quiet this winter.
+
+@1082
+{C192}, snow, snow! Build snow huts, everyone! Build snowmen!
+
+@1083
+Heavy snow in our lands, is it? We cannot move this winter. Then I shall wait calmly for spring.
+
+@1083.1
+Our lands are buried in snow, are they? A good chance. I shall rest the troops until spring.
+
+@1083.2
+A cold snap seems to have struck our lands. Sending out troops under this freezing sky would be hard indeed.
+
+@1084
+The strife that began with the Onin War spread ever wider. Takeda Harunobu (Shingen) drove out his father to head his clan; Saito Dosan rose from oil seller to lord of Mino; Imagawa Yoshimoto held Suruga and Totomi, with the Matsudaira of Mikawa under him. In Owari, Oda Nobuhide's heir Kipposhi came of age and took the name Nobunaga: a wind born to blow the age of war to its end.
+
+@1085
+The wars went on without end. The Ashikaga shoguns, once the summit of the warrior houses, barely clung to life around Kyoto. Some lords, grown strong on their neighbours' lands, dreamed of marching on the capital. One was Imagawa Yoshimoto of Suruga, "the finest archer of the Tokaido". He raised 40,000 men and set out for Kyoto. In his path lay Owari, the land of Oda Nobunaga.
+
+@1086
+Raised to shogun by Oda Nobunaga, Ashikaga Yoshiaki came to fear the Oda and secretly wove a ring of enemies around them: the Azai and Asakura, beaten at Anegawa, the Ikko sect, Mt. Hiei, and Takeda Shingen, the Tiger of Kai. In September Honganji Kennyo, pressed by Nobunaga for money and for Ishiyama itself, called on his followers to strike him down. War returned to the Kinai.
+
+@1087
+The Oda now held 21 provinces, and Nobunaga's rule over the realm was in sight. The Kinai was his; Shibata Katsuie fought on in Hokuriku and Hashiba Hideyoshi in Chugoku. In February 1582 Nobunaga judged the time ripe to destroy the Takeda and sent his heir Nobutada against them with the main army. Their fall was only a matter of time. But of the fate that lay beyond it, he knew nothing.
+
+@1088
+Leave strategy to the computer?
+
+@1089
+Leave the strategy of every daimyo to the computer?
+
+@1090
+Show province names
+
+@1091
+Show castle names
+
+@1092
+Close the window
+
+@1093
+Show help
+
+@1094
+Scroll the screen
+
+@1095
+Show province info
+
+@1096
+Show castle info
+
+@1097
+Show daimyo info
+
+@1098
+Show officer info
+
+@1099
+Save the game
+
+@1100
+Load the game
+
+@1101
+Show info on all daimyo
+
+@1102
+Show info on all castles
+
+@1103
+Show info on all officers
+
+@1104
+Show the small map
+
+@1105
+Show the medium map
+
+@1106
+Show our officers yet to act
+
+@1107
+Go to the home base
+
+@1108
+End this month's orders and wait
+
+@1109
+Show by crest
+
+@1110
+Show by alliance
+
+@1111
+Show by province
+
+@1112
+Show by castle
+
+@1113
+Show disasters
+
+@1114
+Show disaster details
+
+@1115
+Choose the castle to move from
+
+@1116
+Choose the castle to move to
+
+@1117
+Dispatch and continue
+
+@1118
+Dispatch and finish
+
+@1119
+Cancel the dispatch
+
+@1120
+Summon and continue
+
+@1121
+Summon and finish
+
+@1122
+Cancel the summons
+
+@1123
+Show the officer's biography
+
+@1124
+List treasures owned
+
+@1125
+List princesses
+
+@1126
+Show the daimyo's Prestige details
+
+@1127
+List allies
+
+@1128
+List castles held
+
+@1129
+List retainers
+
+@1130
+List castles in the province
+
+@1131
+Choose the officer to act
+
+@1132
+Choose the ronin to recruit
+
+@1133
+Recruit
+
+@1134
+Cancel recruiting
+
+@1135
+Recruit the prisoner
+
+@1136
+Release the prisoner
+
+@1137
+Behead the prisoner
+
+@1138
+Choose a treasure to sell
+
+@1139
+Choose a treasure to buy
+
+@1140
+Make the trade
+
+@1141
+Cancel the trade
+
+@1142
+Set the amount of rice to trade
+
+@1143
+Set the number of horses to trade
+
+@1144
+Set the number of guns to trade
+
+@1145
+Reset the amount of rice to trade
+
+@1146
+Reset the number of horses to trade
+
+@1147
+Reset the number of guns to trade
+
+@1148
+Cancel choosing a target
+
+@1149
+Choose the magistrate
+
+@1150
+Create the building unit
+
+@1151
+Cancel the building unit
+
+@1152
+List the officers taking part
+
+@1153
+Carry out flood control
+
+@1154
+Cancel flood control
+
+@1155
+Choose the commander-in-chief
+
+@1156
+Choose officers to join as staff
+
+@1157
+Set troops to maximum
+
+@1158
+Choose the unit type
+
+@1159
+Create the corps unit
+
+@1160
+Cancel the corps unit
+
+@1161
+Toggle taking cannon
+
+@1162
+Toggle taking ironclads
+
+@1163
+Set the number of troops
+
+@1164
+Set the rice
+
+@1165
+Set the gold to transport
+
+@1166
+Set the horses to transport
+
+@1167
+Set the troops to transport
+
+@1168
+Set the guns to transport
+
+@1169
+List the staff officers
+
+@1170
+Split
+
+@1171
+Restore the initial state
+
+@1172
+Move to the right corps
+
+@1173
+Move to the left corps
+
+@1174
+Merge both corps
+
+@1175
+Cancel the placement
+
+@1176
+Choose the successor
+
+@1177
+Retire
+
+@1178
+Cancel retiring
+
+@1179
+Order the development unit into the castle
+
+@1180
+Develop
+
+@1181
+Cancel developing
+
+@1182
+Play BGM
+
+@1183
+Turn BGM off
+
+@1184
+Play sound effects
+
+@1185
+Turn sound effects off
+
+@1186
+Show cloud and hawk animations
+
+@1187
+Turn cloud and hawk animations off
+
+@1188
+Fast messages
+
+@1189
+Normal messages
+
+@1190
+Slow messages
+
+@1191
+Watch all our battles
+
+@1192
+Choose each time whether to watch our battles
+
+@1193
+Watch only battles in directly ruled provinces
+
+@1194
+Watch all other clans' battles
+
+@1195
+Choose each time whether to watch other battles
+
+@1196
+Switch screens to view other clans' battles
+
+@1197
+Only view info on other clans' battles
+
+@1198
+Apply the settings
+
+@1199
+Cancel the settings
+
+@1200
+Build the road
+
+@1201
+Cancel building the road
+
+@1202
+Cancel saving
+
+@1203
+Cancel loading
+
+@1204
+Switch to the list
+
+@1205
+Switch to the medium map
+
+@1206
+Confirm the target
+
+@1207
+Cancel choosing a target
+
+@1208
+Delegate
+
+@1209
+Cancel delegating
+
+@1210
+Naming
+
+@1211
+Name the branch castle
+
+@1212
+Cancel naming the branch castle
+
+@1213
+Choose the officer to reward or punish
+
+@1214
+Grant a reward
+
+@1215
+Confiscate
+
+@1216
+Switch to court titles
+
+@1217
+Switch to treasures
+
+@1218
+Carry out the reward
+
+@1219
+Cancel the reward
+
+@1220
+Choose the officer to banish
+
+@1221
+Banish
+
+@1222
+Cancel banishing
+
+@1223
+Choose the officer to adopt
+
+@1224
+Adopt
+
+@1225
+Cancel adopting
+
+@1226
+Switch to monthly balance
+
+@1227
+Switch to yearly balance
+
+@1228
+Name the woman warrior
+
+@1229
+Cancel naming the woman warrior
+
+@1230
+Name the princess
+
+@1231
+Cancel naming the princess
+
+@1232
+Choose the daimyo
+
+@1233
+Choose the goal
+
+@1234
+Return to the starting settings?
+
+@1235
+Ending "%s".
+
+@1236
+An alliance of the {v0233} and the {v0333}... {C24} will surely agree.
+
+@1236.1
+Knowing {C24}, an alliance of the {v0233} and the {v0333} should appeal...
+
+@1236.2
+{C24} will likely refuse an alliance of the {v0233} and the {v0333}, but it is worth a try.
+
+@1236.3
+An alliance of the {v0233} and the {v0333} would mean much to us, but winning over {C24} is probably impossible.
+
+@1237
+Leave it to me. I will win over {C24} and see the alliance of the {v0233} and the {v0333} sealed.
+
+@1237.1
+I am confident I can seal the {v0233}-{v0333} alliance. Still, things may go awry; please bear that in mind.
+
+@1237.2
+I am not very confident... but I will do what I can. If we show sincerity, they may yet agree.
+
+@1237.3
+I have no confidence at all this time. I cannot imagine {C24} agreeing to this.
+
+@1238
+A marriage between the {v0233} and the {v0333}... {C24} will surely agree.
+
+@1238.1
+Knowing {C24}, a marriage with our house should appeal...
+
+@1238.2
+{C24} will likely refuse a marriage between the {v0233} and the {v0333}, but it is worth a try.
+
+@1238.3
+A marriage with the {v0333} would mean much to us, but winning over {C24} is probably impossible.
+
+@1239
+Leave it to me. I will win over {C24} and see the marriage of the {v0233} and the {v0333} sealed.
+
+@1239.1
+I am confident I can arrange the {v0233}-{v0333} marriage. Still, things may go awry; please bear that in mind.
+
+@1239.2
+I am not very confident... but I will do what I can. If we show sincerity, they may yet agree.
+
+@1239.3
+I have no confidence at all this time. I cannot imagine {C24} agreeing to this.
+
+@1240
+Even {v0332} must feel the might of our house, known far and wide. Submission to us is certain.
+
+@1240.1
+If we show our strength, even {v0332} should submit to us, barring something unforeseen.
+
+@1240.2
+Knowing {v0332}, I doubt they will submit to us so readily... but it may be worth a try.
+
+@1240.3
+{v0332} openly declares we cannot share the same sky. They will never submit to us.
+
+@1241
+Leave it to me. I will persuade {C24} to become our vassal without fail.
+
+@1241.1
+I am confident I can bring {C24} to submit. Still, things may go awry; please bear that in mind.
+
+@1241.2
+I am not very confident... but I will do what I can. On the right terms, they may yet agree.
+
+@1241.3
+I have no confidence at all this time. {C24} seems to see us as a mortal enemy.
+
+@1242
+The gap in power between the {v0233} and the {v0333} is plain. Even {C24} must submit to us.
+
+@1242.1
+{C24} must know to the bone how far the {v0233} outmatch the {v0333}. They may well submit to us.
+
+@1242.2
+The {v0333} still have plenty of fight in them... yet our might seems to have shaken them a little. They may submit to us.
+
+@1242.3
+The {v0233} far outmatch the {v0333}, but even a worm will turn. They will surely refuse.
+
+@1243
+Leave it to me. I will persuade {C24} to become our vassal without fail.
+
+@1243.1
+I am confident I can bring {C24} to submit. Still, things may go awry; please bear that in mind.
+
+@1243.2
+I am not very confident... but I will do what I can. On the right terms, they may yet agree.
+
+@1243.3
+I have no confidence at all this time. I fear it will only rub {C24} the wrong way.
+
+@1244
+If I go in person, {C24} will surely accept, and friendship between the {v0233} and the {v0333} will grow.
+
+@1244.1
+{C24} dislikes us more than you might think. They would refuse even a gift.
+
+@1245
+Leave it to me. I will be the bridge that deepens the friendship of the {v0233} and the {v0333}.
+
+@1245.1
+I have no confidence at all this time. {v0334} is not one to be swayed by gifts.
+
+@1246
+Given our ties with the {v0333}, they will surely send reinforcements.
+
+@1246.1
+Our ties with the {v0333} promise help, but their own troubles may keep them from sending any.
+
+@1246.2
+The {v0333} are plainly in no state to send us reinforcements... but if we appeal to them in good faith, perhaps...
+
+@1246.3
+In their present state the {v0333} cannot possibly spare troops for us. They will refuse.
+
+@1247
+Leave it to me. I will persuade {C24} to send reinforcements without fail.
+
+@1247.1
+I am confident I can win their aid. Still, things may go awry; please bear that in mind.
+
+@1247.2
+I am not very confident... but I will do what I can. If I tell them of our plight, they may agree.
+
+@1247.3
+I have no confidence at all this time. {C24} is not one to spare troops for our sake.
+
+@1248
+If I go, we will surely gain a new title.
+
+@1248.1
+We will very likely gain a new title... though our gifts to the Court may not be enough.
+
+@1248.2
+I know our gifts to the Court fall short, but a new title is not out of the question.
+
+@1248.3
+The Court seems to think our present title suits our power. A trip to the Palace would be wasted.
+
+@1249
+Leave it to me. I will obtain a new court title for {C14} without fail.
+
+@1249.1
+I am confident I can obtain a new title for {C14}. Still, things may go awry; please bear that in mind.
+
+@1249.2
+I am not very confident... but I will do what I can. On the right terms, they may lend an ear.
+
+@1249.3
+I have no confidence at all this time. I cannot imagine the Palace granting us a title.
+
+@1250
+If I go, we will surely obtain an imperial permit.
+
+@1250.1
+We will almost certainly obtain the permit... though our gifts to the Court may not be enough.
+
+@1250.2
+I know our gifts to the Court fall short, but a permit is not out of the question.
+
+@1250.3
+The Court seems to think us too weak to be given a permit. A trip to the Palace would be wasted.
+
+@1251
+Leave it to me. I will return with the permit without fail.
+
+@1251.1
+I am confident I can obtain the permit. Still, things may go awry; please bear that in mind.
+
+@1251.2
+I am not very confident... but I will do what I can. If I explain our situation, they may lend an ear.
+
+@1251.3
+I have no confidence at all this time. I cannot imagine the Palace granting us a permit.
+
+@1252
+If I go, we will surely obtain an order to punish the {v0333}.
+
+@1252.1
+We will likely obtain an order to punish the {v0333}... though our gifts to the Court may not be enough.
+
+@1252.2
+I know our gifts to the Court fall short, but an order to punish the {v0333} is not out of the question.
+
+@1252.3
+The Court has no thought of punishing the {v0333}. A trip to the Palace would be wasted.
+
+@1253
+Leave it to me. I will return with an imperial order to punish {v0332} without fail.
+
+@1253.1
+I am confident I can obtain an order to punish the {v0333}. Still, things may go awry; please bear that in mind.
+
+@1253.2
+I am not very confident... but I will do what I can. If I list {v0334}'s misdeeds, they may lend an ear.
+
+@1253.3
+I have no confidence at all this time. I hear the Palace trusts {v0334}.
+
+@1254
+If I go, we will surely obtain an edict naming the {v0333} enemies of the Court.
+
+@1254.1
+We will likely obtain an edict against the {v0333}... though our gifts to the Court may not be enough.
+
+@1254.2
+I know our gifts fall short, but the Court naming the {v0333} its enemies is not out of the question.
+
+@1254.3
+The Court has no thought of naming the {v0333} its enemies. A trip to the Palace would be wasted.
+
+@1255
+Leave it to me. The Palace will surely declare {v0332} an enemy of the Court.
+
+@1255.1
+I am confident I can have the {v0333} named enemies of the Court. Still, things may go awry; please bear that in mind.
+
+@1255.2
+I am not very confident... but I will do what I can. If I list {v0334}'s misdeeds, they may lend an ear.
+
+@1255.3
+I have no confidence at all this time. I hear the Palace trusts {v0334}.
+
+@1256
+If I go, they will surely lift the unjust stain of "enemy of the Court".
+
+@1256.1
+I think our gifts are enough to clear the unjust charge of being enemies of the Court... but I cannot be sure.
+
+@1256.2
+I know our gifts fall short, but we must clear our name as enemies of the Court at any cost.
+
+@1256.3
+The Court seems to bear us great ill will. Seeking a pardon at the Palace would be wasted effort.
+
+@1257
+Leave it to me. I will soothe the Palace's anger without fail.
+
+@1257.1
+I am confident I can soothe the Palace's anger. Still, things may go awry; please bear that in mind.
+
+@1257.2
+I am not very confident... but I will do what I can. If I plead our sincerity, they may lend an ear.
+
+@1257.3
+I have no confidence at all this time. I hear the Palace is quite angry with us.
+
+@1258
+If I go, they will surely accept our recommendation of the {v0333}.
+
+@1258.1
+They will likely accept our recommendation of the {v0333}... though our gifts to the Court may not be enough.
+
+@1258.2
+I know our gifts fall short, but having the {v0333} recommended is not out of the question.
+
+@1258.3
+The Court does not seem to think the {v0333} worthy of recommendation. A trip to the Palace would be wasted.
+
+@1259
+Leave it to me. I will win the recommendation for Lord {v0334} without fail.
+
+@1259.1
+I am confident I can win the recommendation for the {v0333}. Still, things may go awry; please bear that in mind.
+
+@1259.2
+I am not very confident... but I will do what I can. If I speak of the {v0333}'s loyalty to the Palace, it may work.
+
+@1259.3
+I have no confidence at all this time. The Palace does not seem to trust Lord {v0334} much.
+
+@1260
+If I go, they will surely accept it, and the Court will think better of us.
+
+@1260.1
+I doubt such a sum will satisfy the Court. They may even refuse to accept it.
+
+@1261
+Leave it to me. I will be the bridge between the Palace and our house.
+
+@1261.1
+I have no confidence at all this time. I cannot see the Court accepting such a paltry sum.
+
+@1262
+If I go and speak, the Court's trust in the {v0333} is sure to waver.
+
+@1262.1
+The Court's trust in the {v0333} will likely waver... though they may not believe my words.
+
+@1262.2
+The Court trusts the {v0333} more than us; I doubt they will believe me, but it is not impossible.
+
+@1262.3
+The Court seems to trust the {v0333} deeply. A trip to the Palace would be wasted.
+
+@1263
+Leave it to me. I will spread ill words of {v0332} throughout the Palace.
+
+@1263.1
+I am confident I can blacken {v0332}'s name at the Palace. Still, things may go awry; please bear that in mind.
+
+@1263.2
+I am not very confident... but I will do what I can. With the right slander, it may work.
+
+@1263.3
+I have no confidence at all this time. The Court seems to trust {v0332} greatly.
+
+@1264
+Why... why must we break with {C24}...? Has {C14} not a scrap of honour? I will not serve such a lord!
+
+@1264.1
+Does {C14} think anything is allowed, so long as it suits...? I will not serve such a lord!
+
+@1264.2
+Break with Lord {v0333}!? What has {C24} ever done? Can such selfishness be allowed? I will not serve such a lord!
+
+@1265
+I never thought
+
+@1265.1
+I never would have thought
+
+@1266
+{C1265} {C14} could be so selfish. Such a person cannot be left to run wild. I, {v0134}, will destroy them!
+
+@1266.1
+Lord {v0333} is not to blame. The blame lies with my own lord! Such a person cannot be left to run wild. I, {v0134}, will send them to hell!
+
+@1266.2
+Betrayal is the way of this warring age, they say, but has {C14} neither blood nor tears? I, {v0134}, will send such a person to the grave!
+
+@1267
+Choose a new magistrate to replace {v0132}.
+
+@1268
+There are no commands to carry out here, so it cannot be a target.
+

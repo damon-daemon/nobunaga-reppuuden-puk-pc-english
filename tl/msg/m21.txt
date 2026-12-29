@@ -1,0 +1,189 @@
+@21000
+{v0132} has found the famed Horyuji Incense in {v2932}.
+
+@21001
+{C192}, this can only be the famed Horyuji Incense, brought from India and given to Horyuji by Prince Shotoku himself!
+
+@21002
+I must report this to {C14} at once...
+
+@21003
+...Horyuji Incense, is it? This could serve to show the Prestige of my {v0136} clan.
+
+@21004
+Thanks to the Horyuji Incense, the {v0136} clan's Prestige has risen.
+
+@21005
+{v0132} has found the famed Kojin Incense in {v2932}.
+
+@21006
+{C192}, could this be some precious incense wood!? Perhaps I should report it to {C14}...
+
+@21007
+!?... Is this not the famed Kojin Incense, said to have been offered up in the reign of Emperor Shomu!!
+
+@21008
+{C13}, well done! Now we can raise the {v0136} clan's Prestige!
+
+@21009
+Thanks to the Kojin Incense, the {v0136} clan's Prestige has risen.
+
+@21010
+{v0136}'s {v0138} has surrendered without a fight before the might of the {v0236}.
+
+@21011
+So they have surrendered in fear of the {v0136}... Shown such a gap in strength, what else could they do?
+
+@21011.1
+{C14}, {v0332} fears our house and has offered to surrender! Your authority must have reached them.
+
+@21012
+...Attacked by so many troops, even {v0138} would not last a moment. There was no other choice to make.
+
+@21012.1
+...With so great a corps advancing right up to {v0138}, this is the only path left to us...
+
+@21012.2
+...My duty is to protect the people in this castle. We cannot win against that corps. This is the best course.
+
+@21013
+{v0132} has discovered a new gold mine in {v2932}.
+
+@21014
+{C192}! ...This is gold indeed. Let us open the mine at once.
+
+@21014.1
+{C192}! ...This is gold indeed. I must report it to {C14}.
+
+@21015
+This will fill the {v0136} clan's coffers!
+
+@21015.1
+{C13}, well done! This will fill the {v0136} clan's coffers!
+
+@21016
+The gold mine near {v0b32} in {v2932} has been worked hard and its reserves are shrinking. Its level has fallen by 1.
+
+@21017
+{C14}! The gold mine near {v0b32} seems to be yielding less.
+
+@21018
+{C191}... It cannot be helped... But let us dig until the reserves run dry.
+
+@21019
+The gold mine near {v0b32} in {v2932} has been dug out, and its reserves have run dry.
+
+@21020
+{C14}! The gold mine near {v0b32} seems to have been dug out.
+
+@21021
+{C191}... Money will be tight from now on, but it cannot be helped...
+
+@21022
+{v0132} has held a tea ceremony.
+
+@21023
+{C14}, to be invited to such a tea ceremony is the greatest of honours.
+
+@21024
+Let us do without such stiff greetings. Today, {C218}, forget the war and take your ease.
+
+@21025
+Mm... This is good indeed...
+
+@21025.1
+Then I shall partake. A splendid cup of tea. {C192}... I feel my heart washed clean...
+
+@21026
+The Politics of the tea masters who took part has risen.
+
+@21027
+{v0132} has held a tournament.
+
+@21028
+I cannot let a day like this slip by. It is a fine chance to win {C14}'s recognition.
+
+@21029
+{C184}, that is the spirit! Do not let your guard down, {C218}!
+
+@21030
+As expected of {C15}. But the real contest starts now. I will not lose!
+
+@21031
+You seem short of breath. I can see your sword clearly now. I will not lose to {C15} yet! Hya! There!
+
+@21032
+{C184}, {C218}, well done today. I expect great things of your spears from tomorrow on!
+
+@21033
+The War of the swordsmen who took part has risen.
+
+@21034
+{v0132} of the {v0136} clan has defected to the {v0236}.
+
+@21035
+I will not throw my life away for a castle like this! From now on my troops will fight for {C14}!
+
+@21035.1
+To resist any longer only sends soldiers to a useless death. I can no longer serve {v0332}, who does not see that...
+
+@21036
+{C192}! An enemy officer has come over to us! Now is the time to attack, {C183}!
+
+@21036.1
+With {C14} on our side, a castle like this is as good as fallen. Attack in one great rush!
+
+@21037
+{v0132}, lord of {v0138}, has decided to surrender the castle.
+
+@21038
+{C14}... I come with a request. I will hand over the castle... but in exchange, please give my men time to withdraw.
+
+@21039
+Accept {v0132}'s offer and let the enemy withdraw in exchange for the castle?
+
+@21040
+{v0132} has handed over {v0138} and withdrawn.
+
+@21041
+Then there is no choice... We of the {v0136} will fight with all our might to the last soldier.
+
+@21042
+{v0132}, lord of {v0138}, has decided to take his own life.
+
+@21043
+The battle is decided... I cannot sacrifice any more soldiers... My death alone is enough.
+
+@21044
+{C14}... I come with a request. I will cut my belly and hand over the castle... In exchange, please give my men time to withdraw.
+
+@21045
+Accept {v0132}'s offer and let the enemy withdraw in exchange for the castle and {v0132}'s head?
+
+@21046
+{v0132} died by his own hand... The troops gave up the castle and withdrew. {v0138} now belongs to the {v0236}.
+
+@21047
+{v0132} has charged straight at {v0232}'s position.
+
+@21048
+Follow me, {C218}! Our target is {v0234}'s head! Yaah!
+
+@21049
+Wait, {C14}! It can't be helped... Follow, {C183}!
+
+@21050
+{v0234} charging in in person? Bold indeed! I, {v0134}, will be your opponent!
+
+@21050.1
+Do not panic, {C183}! As long as our lines hold, there is nothing to fear. Meet them head-on!
+
+@21050.2
+? Is that {v0234} over there? {C193} Coming straight at us! Do something!
+
+@21051
+{C14}, there may be an untapped gold mine near {v0b32} in {v6f}.
+
+@21051.1
+{C14}, rumour has it that gold lies sleeping near {v0b32} in {v6f}.
+

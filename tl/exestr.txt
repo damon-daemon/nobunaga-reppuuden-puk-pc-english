@@ -1,0 +1,3096 @@
+# Nobu8.exe strings: VA<TAB>English (tools/exestr.py; "-" = keep the original)
+875370	The castle is under siege.
+875388	No merchant here.
+8753c4	Ungoverned
+87540c	Aid From
+875414	%s's Prestige\nhas fallen.
+87542c	%s's Prestige\nhas fallen.
+875444	Aid From
+87544c	%s's Prestige\nhas fallen.
+875464	%s's Prestige\nhas fallen.
+87547c	Capt. %s
+875488	Captain
+875490	No more units can be formed: cannot sortie.
+8754c0	Lord %s, choose a daimyo to ask for aid.
+875914	E
+875918	D
+87591c	C
+875920	B
+875924	A
+875928	S
+87592c	-
+875dec	Name
+875df4	Family
+875df8	Given
+875dfc	Face No.
+875e04	Daimyo
+875e10	Daimyo
+875e1c	Castle
+875e24	Status
+875e2c	Kin
+875e34	Age
+875e3c	Service
+875e44	Merit
+875e4c	Loyal
+875e54	Politics
+875e5c	War
+875e64	Intel
+875e6c	Cmd.
+875e74	Inf.
+875e7c	Cav.
+875e84	Guns
+875e8c	Navy
+875e94	Action
+875e9c	Sex
+875ea4	Calling
+875eac	Court Title
+875eb4	Duty
+875ebc	Compat.
+875ec4	Kin
+875ed4	Speech
+875edc	Lifespan
+875ee4	Incite
+875eec	Incite Clan
+875ef8	Female
+875efc	Male
+875f00	Daimyo ID
+875f08	Castle ID
+875f10	Likes Inf.
+875f18	Likes Cav.
+875f20	Likes Guns
+875f28	Ninja
+875f30	Tea Master
+875f38	Swordsman
+875f40	Monk
+875f48	Ninja (Item)
+875f54	Tea M. (Item)
+875f60	Swords. (Item)
+875f6c	Monk (Item)
+875f78	Ninja (Skill)
+875f84	Tea M. (Skill)
+875f90	Swords. (Skill)
+875f9c	Monk (Skill)
+875fa8	Volley
+875fb0	Charge
+875fb8	M. Guns
+875fc0	Fire Pot
+875fc8	Rebellion
+875fd0	Crane
+875fd8	Scale
+875fe0	Geese
+875fe8	Moon
+875ff0	Yoke
+875ff8	Snake
+876000	Arrow
+876008	Circle
+876010	Views
+87601c	Outlook
+876028	Christian
+876034	Farming XP
+876040	Commerce XP
+87604c	Building XP
+876058	Military XP
+876064	Dom. Counter
+876070	In Unit
+876078	Domestic Unit
+876084	Corps Unit
+876090	Famous
+876098	Farm
+8760a0	Comm.
+8760a8	Build
+8760b0	Recruit
+8760b8	Diplomacy
+8760c0	Served Under
+8760d0	Dead
+8760d8	Birth Parent
+8760e4	In-law Officer
+8760f0	Lord
+876100	Defect To
+87610c	Unit
+876118	Corps
+876124	Domestic
+876130	In-law ID
+876138	Father ID
+876140	Year Joined
+876148	Max Duty
+876154	Unit Type
+87615c	Task
+876168	Target
+876170	Target Type
+876178	Born
+876180	Kyoto Drive
+87618c	Movement
+876194	Confusion
+87619c	Formations
+8761a4	Troops
+8761ac	DW Data
+8761b8	Escort Troops
+8761c0	Aptitude
+8761c8	Cannon
+8761d0	Ironclad
+8761d8	C-in-C
+8761e0	Gold
+8761e4	Rice
+8761ec	Horses
+8761f4	Guns
+8761fc	Road Start
+876204	Road End
+87620c	None
+876214	Attack
+87621c	Organise
+876224	Transport
+87622c	Pursue
+876234	Split
+87623c	Hinder
+876244	Cultivate
+87624c	Build Town
+876254	Build Village
+87625c	Build Smithy
+876264	Speciality
+87626c	Free Market
+876274	Flood Control
+87627c	Build Castle
+876284	Repair
+87628c	Build Road
+876294	Demolish
+87629c	Incite
+8762a4	Rebellion
+8762ac	Rumours
+8762b4	Sway
+8762bc	Assassinate
+8762c4	Ploy
+8762cc	Alliance
+8762d4	Marriage
+8762dc	Absorb
+8762e4	Demand
+8762ec	Tribute
+8762f4	Break Pact
+8762fc	Aid
+876304	Court Title
+87630c	Imp. Permit
+876314	Punish
+87631c	Enemy of Court
+876324	Pardon
+87632c	Recommend
+876334	Present
+87633c	Slander
+876344	Move
+87634c	Return
+876354	Corps
+87635c	Develop
+876364	Build
+87636c	Diplomacy
+876374	Court
+87637c	Spy
+876384	Move
+87638c	Delegate
+876394	Daimyo
+87639c	Recruit
+8763a4	Trade
+8763ac	Betroth
+8763b4	Adopt
+8763bc	Retire
+8763c4	Reward
+8763cc	Info
+8763d4	Alliance
+8763dc	Prestige
+8763e4	Inf.
+8763ec	Cav.
+8763f4	Guns
+8763fc	Navy
+876404	Mtd. Gunners
+876410	Daimyo
+876418	Sr. Elder
+876420	Elder
+876428	Cmdr.
+876430	General
+876438	Captain
+876440	Independent
+87644c	Ronin
+876454	Princess
+876458	Minor
+876460	Unborn
+876468	Ikko Uprising
+876474	Peasant Uprising
+876480	Retire
+876488	Dead
+876490	None
+876498	Ninja
+8764a0	Tea Master
+8764a8	Swordsman
+8764b0	Monk
+8764b8	None
+8764c0	Low
+8764c8	High
+8764d0	Absolute
+8764d8	Taciturn
+8764e0	Polite
+8764e8	Rough
+8764f0	Noble
+8764f8	Cocky
+876500	Dignified
+876508	Talkative
+876510	Normal
+876518	To Kyoto
+876520	Unify Region
+87652c	Very Cons.
+876538	Conservative
+876544	Progressive
+876550	Very Prog.
+87655c	Hostile
+876564	Wary
+87656c	Neutral
+876574	Open
+87657c	Crane
+876584	Scale
+87658c	Geese
+876594	Moon
+87659c	Yoke
+8765a4	Snake
+8765ac	Arrow
+8765b4	Circle
+8765bc	-
+8765c0	-
+8765c4	-
+8765c8	-
+8765cc	-
+8765d0	-
+8765d4	-
+8765d8	-
+8765dc	-
+8765e0	-
+8765e4	-
+8765e8	-
+8765ec	-
+8765f0	-
+8765f4	-
+8765f8	-
+8765fc	-
+876600	-
+876604	-
+876608	-
+87660c	-
+876610	-
+876614	-
+876618	-
+87661c	-
+876620	-
+876624	-
+876628	-
+87662c	-
+876630	-
+876634	-
+876638	-
+87663c	-
+876640	-
+876644	-
+876648	-
+87664c	-
+876650	-
+876658	-
+87665c	-
+876660	-
+876664	-
+876668	-
+87666c	-
+876670	-
+876674	-
+876678	-
+87667c	-
+876680	-
+876684	-
+8766ec	Castle
+8766f0	Daimyo
+8766f8	Unit
+876704	Corps Unit
+876714	Domestic Unit
+876724	Coords
+876760	Not set
+876768	has retired
+876778	has passed away
+876788	Tokitsugu
+876790	Yamashina
+876800	Farm
+876808	Comm.
+876810	Build
+876818	No officer set.
+87682c	Already acted.
+876844	In confusion.
+876864	Kin
+87686c	Kinship
+876874	Adopt
+87687c	%dyr
+876884	%d
+8768ac	Decide what to do with the prisoners.
+876964	Status
+87696c	Stats
+876974	Skills
+87697c	Formation
+876984	Origin
+8769c4	Units
+876a38	Invalid target castle.
+876a4c	Not your own castle.
+876b1c	Assassinate
+876b28	Cancel Assassination
+876b34	Carry Out Ploy
+876b48	Sway
+876b54	Cancel Sway
+876b60	Choose the officer to send.
+876b7c	Carry Out Ploy
+876b90	Carry Out Ploy
+876b9c	Cancel Ploy
+876ba8	Carry Out Ploy
+876bbc	Rebellion
+876bc8	Cancel Rebellion
+876bd4	Carry Out Ploy
+876be0	Incite
+876be8	Rebellion
+876bf8	Incite
+876c04	Cancel Incite
+876c10	Carry Out Ploy
+876c1c	Incite
+876c24	Rebellion
+876c34	Spread Rumours
+876c40	Cancel Rumours
+876c4c	Carry Out Ploy
+876d78	Imp. Permit
+876d84	Cancel Imp. Permit
+876d90	Choose the officer to send.
+876dac	Court Diplomacy
+876dc0	Enemy of Court
+876dcc	Cancel Enemy of Court
+876dd8	Punish
+876de0	Enemy of Court
+876de8	Punish
+876df0	Tokitsugu
+876df8	Yamashina
+876e08	Lift Enemy of Court
+876e14	Cancel Lifting
+876e20	Court Diplomacy
+876e34	Court Title
+876e40	Cancel Court Title
+876e4c	Court Diplomacy
+876f00	Court Diplomacy
+876f14	Recommend
+876f20	Cancel Recommend
+876f34	Punish
+876f40	Cancel Punish
+876f4c	Court Diplomacy
+876f60	Slander
+876f6c	Cancel Slander
+876f78	Court Diplomacy
+876f84	Kipposhi comes of age as Nobunaga
+876fa0	Night Battle of Kawagoe
+876fbc	Ashikaga Yoshiteru becomes Shogun
+876fd8	Ouchi Yoshitaka sends ships to Ming
+876ff4	Takeda Harunobu issues his House Laws
+87700c	Ashikaga Yoshiteru flees to Omi
+877024	Nobunaga and Motoyasu first meet
+877040	Yoshiteru returns to Kyoto from Omi
+87705c	Date Tanemune, Harumune make peace
+877078	Saito Dosan makes peace with Nobuhide
+877094	Oda Nobunaga weds Kicho
+8770ac	Nagao Kagetora becomes clan head
+8770c4	Guns are first used in battle
+8770e0	Yoshiteru flees to Higashi-Sakamoto
+8770fc	Xavier lands in Kagoshima
+877114	Motoyasu becomes an Imagawa hostage
+877130	The Otomo Upstairs Collapse
+877144	Portuguese ship first visits Hirado
+877160	Takeda's rout at Toishi
+877170	Shimazu Takahisa enters Kagoshima
+877188	Oda Nobunaga becomes clan head
+8771a0	Sue Harukata rebels
+8771b8	Ouchi Yoshitaka dies by his own hand
+8771d0	Kakizaki Suehiro and Ainu make peace
+8771e8	Uesugi Norimasa driven from his castle
+877204	Francis Xavier dies in Ming China
+877220	Japan's first Christmas, in Yamaguchi
+87723c	Hirate Masahide dies in protest
+87724c	Meeting at Shotokuji
+87725c	Ashikaga Yoshiteru banished from Kyoto
+877278	First Battle of Kawanakajima
+87728c	Kai-Sagami-Suruga Alliance formed
+8772a0	Amago Haruhisa purges the Shinguto
+8772b8	Hojo Ujiyasu confines the Koga Kubo
+8772d4	Date Harumune is Oshu Commissioner
+8772f0	Oda Nobunaga enters Kiyosu Castle
+877304	Second Battle of Kawanakajima
+877318	Battle of Itsukushima
+877324	Era name changes to Koji
+877330	Saito Dosan dies at Nagara River
+877348	Mori Motonari takes Iwami Silver Mine
+877364	Nagao Kagetora tries to retire
+877378	Matsudaira Motoyasu weds Sena
+877390	Third Battle of Kawanakajima
+8773a4	Emperor Go-Nara passes away
+8773b8	Emperor Ogimachi accedes
+8773cc	Nobunaga has his brother Nobuyuki slain
+8773e8	Mori Motonari's letter to his sons
+877404	Era name changes to Eiroku
+877410	Amago Haruhisa takes Iwami Silver Mine
+87742c	Ashikaga Yoshiteru returns to Kyoto
+877444	Oda Nobunaga meets Shogun Yoshiteru
+877460	Nagao Kagetora meets Shogun Yoshiteru
+87747c	Otomo Sorin is Kyushu Commissioner
+877498	Emperor Ogimachi pardons Masashige
+8774b4	Battle of Okehazama
+8774c4	Motoyasu independent at Okazaki
+8774dc	Azai Nagamasa beats Rokkaku in debut
+8774f8	Nagao Kagetora becomes Kanto Kanrei
+877514	Nagao Kagetora takes the name Uesugi
+87752c	Hashiba Hideyoshi weds Nene
+877544	Fourth Battle of Kawanakajima
+877558	Kiyosu Alliance
+877564	Mori Motonari retakes Iwami Silver Mine
+877580	Hojo Gen'an writes his Memorandum
+877598	Rokkaku clan's Kannonji Disturbance
+8775b4	Ikko uprising breaks out in Mikawa
+8775cc	Omura Sumitada, first Christian daimyo
+8775e8	Second Battle of Konodai
+8775fc	Ieyasu quells the Mikawa Ikko uprising
+877618	Fifth Battle of Kawanakajima
+87762c	Matsunaga Hisahide slays Yoshiteru
+877648	Kikkawa Motoharu copies the Taiheiki
+877664	Hideyoshi builds Sunomata overnight
+877680	Mori Motonari takes Gassan-Toda Castle
+87769c	Matsudaira Nobuyasu weds Gotoku
+8776b4	Imagawa Ujizane's salt embargo
+8776c8	Oda Nobunaga takes Inabayama Castle
+8776e4	Inabayama Castle is renamed Gifu
+8776fc	Ashikaga Yoshihide, 14th Shogun
+877718	Azai Nagamasa weds Ichi
+877730	Oda Nobunaga marches to Kyoto
+877740	Ashikaga Yoshiaki, 15th Shogun
+87775c	Yamanaka Shikanosuke fights for Amago
+877778	Battle of Mimasetoge
+877788	Azai Nagamasa turns on Oda Nobunaga
+8777a4	Era name changes to Genki
+8777b0	Battle of Anegawa
+8777bc	Battle of Imayama
+8777c8	Ishiyama Honganji turns on Nobunaga
+8777e4	Mori Motonari dies at Yoshida-Koriyama
+877800	Oda Nobunaga burns Mt. Hiei
+87781c	Hojo Ujiyasu dies at Odawara Castle
+877838	Hosokawa Fujitaka receives the Kokin
+877854	Battle of Mikatagahara
+877864	Takeda Shingen dies at Komaba, Shinano
+877880	Fall of the Muromachi shogunate
+877890	Era name changes to Tensho
+87789c	Asakura Yoshikage dies in Echizen
+8778b4	Azai Nagamasa dies at Odani Castle
+8778cc	Nobunaga is granted the Ranjatai
+8778e4	Nobunaga quells Nagashima Ikko
+877900	Battle of Nagashino
+87790c	Chosokabe Motochika unites Tosa
+877928	Oda Nobunaga moves to Azuchi Castle
+877940	First Battle of Kizugawaguchi
+877958	Matsunaga Hisahide dies at Shigisan
+877974	Nobunaga becomes Minister of the Right
+87798c	Uesugi Kenshin dies at Kasugayama
+8779a8	The Otate Disturbance
+8779b4	Second Battle of Kizugawaguchi
+8779cc	Battle of Mimigawa
+8779d8	Azuchi Castle keep is completed
+8779ec	Ieyasu has his wife Sena slain
+877a08	Matsudaira Nobuyasu dies at Futamata
+877a20	Nobunaga makes peace with Honganji
+877a3c	Oda Nobunaga banishes several vassals
+877a58	Oda Nobunaga holds a cavalry parade
+877a70	Hashiba Hideyoshi starves out Tottori
+877a88	Tensho Embassy sets out for Rome
+877aa4	Takeda Katsuyori dies at Mt. Tenmoku
+877abc	The Honnoji Incident
+877ac8	Battle of Yamazaki
+877ad4	The Kiyosu Conference is held
+877ae8	Hideyoshi holds Nobunaga's funeral
+877b04	Battle of Shizugatake
+877b14	Hashiba Hideyoshi starts Osaka Castle
+877b2c	Frois writes his "History of Japan"
+877b48	Battle of Okitanawate
+877b58	Battle of Komaki-Nagakute
+877b6c	Hashiba Hideyoshi becomes Regent
+877b84	First Battle of Ueda Castle
+877b98	Nihonmatsu Yoshitsugu takes Terumune
+877bb4	Battle of Hitotoribashi
+877bc4	Tokugawa Ieyasu weds Asahi
+877bdc	Takahashi Joun dies at Iwaya Castle
+877bf4	Emperor Ogimachi abdicates
+877c08	Emperor Go-Yozei accedes
+877c1c	Hashiba Hideyoshi takes name Toyotomi
+877c34	Hideyoshi's great Kitano tea ceremony
+877c50	Tokushima Castle done; first Awa Odori
+877c6c	Emperor Go-Yozei visits Jurakudai
+877c88	Toyotomi Hideyoshi's sword hunt
+877ca0	Toyotomi Hideyoshi bans Christianity
+877cbc	Battle of Suriagehara
+877ccc	Tensho Embassy returns home
+877ce4	Toyotomi Hideyoshi's Odawara Campaign
+877cfc	Tokugawa Ieyasu is moved to the Kanto
+877d14	Sen no Rikyu dies by his own hand
+877d24	Toyotomi Hidetsugu becomes Regent
+877d3c	The Bunroku Campaign begins
+877d4c	Era name changes to Bunroku
+877d58	Toyotomi Hideyori is born
+877d68	Ishikawa Goemon is boiled alive
+877d84	Toyotomi Hidetsugu dies at Mt. Koya
+877d9c	Era name changes to Keicho
+877da8	Hideyoshi executes 26 Christians
+877dc4	The Keicho Campaign begins
+877dd4	Hideyoshi's blossom viewing at Daigo
+877df0	Toyotomi Hideyoshi dies at Fushimi
+877e08	Maeda Toshiie dies in Osaka
+877e20	Ishida Mitsunari retires to Sawayama
+877e3c	Ishida Mitsunari raises an army
+877e4c	The Western Army takes Fushimi Castle
+877e64	Battle of Sekigahara
+877e74	Ishida Mitsunari beheaded in Kyoto
+877e8c	Kumamoto Castle keep is completed
+877ea0	Uesugi Kagekatsu is moved to Yonezawa
+877eb8	Yamanouchi Kazutoyo quells Urado revolt
+877ed4	Elephant and peacock arrive from Annam
+877eec	Kobayakawa Hideaki dies at Okayama
+877f08	Sendai Castle is completed
+877f18	Tokugawa Ieyasu becomes Shogun
+877f34	Izumo no Okuni performs Kabuki dance
+877f50	Toyotomi Hideyori weds Sen
+877f68	Shogunate sets up silk thread guild
+877f80	Tokugawa Hidetada, 2nd Shogun
+877f9c	Edo Castle's inner citadel completed
+877fb0	The Owari domain is founded
+877fc4	Sunpu Castle is completed
+877fd4	Shogunate bans use of Eiraku coins
+877ff0	Shimazu Iehisa invades the Ryukyus
+878008	The Ryukyus surrender to Iehisa
+878020	Shogunate bans tobacco
+878038	The Mito domain is founded
+87804c	Brown sugar making begins on Amami
+878064	Emperor Go-Yozei abdicates
+878078	Emperor Go-Mizunoo is enthroned
+87808c	Tokugawa Ieyasu meets Hideyori
+8780a8	The Okamoto Daihachi Incident
+8780bc	The duel on Ganryujima
+8780cc	Hasekura Tsunenaga leaves for Europe
+8780e4	Edict banning Christianity
+8780fc	Winter Siege of Osaka
+878108	Tokugawa and Toyotomi make peace
+878120	Summer Siege of Osaka
+87812c	Osaka Castle burns; Toyotomi clan falls
+878144	Shogunate issues Laws for Warriors
+87815c	Era name changes to Genna
+878168	Shogunate issues Laws for Court Nobles
+878180	Dotonbori canal is completed
+878190	Tokugawa Ieyasu dies at Sunpu
+8781a8	Nikko Toshogu Shrine is built
+8781bc	Shogunate issues rules for the Ooku
+8781d4	Fukushima Masanori loses his domain
+8781ec	The Kii domain is founded
+878200	Rebuilding of Osaka Castle begins
+878218	Travel on foreign ships is banned
+878230	Export of weapons is banned
+878244	Trade in people is banned
+878254	The Great Genna Martyrdom
+878264	The Utsunomiya Ceiling Incident
+878278	Matsudaira Tadanao exiled to Bungo
+878290	Tokugawa Iemitsu, 3rd Shogun
+8782a8	Sakai Tadakatsu becomes Elder
+8782c0	Kan'eiji Temple is founded in Ueno
+8782d4	The Purple Robe Incident
+8782e0	Tokugawa Hidetada dies
+8782f0	Tokugawa Tadanaga loses his domain
+878308	First Seclusion Edict
+878318	Matsudaira Nobutsuna becomes Elder
+878330	Tokugawa Tadanaga dies by his own hand
+878340	Third Seclusion Edict
+878350	Alternate attendance becomes law
+878364	The Shimabara Rebellion begins
+878378	The Shimabara Rebellion is put down
+878390	National seclusion is complete
+87839c	Daimyo fire brigades are set up
+8783ac	The Keian Proclamation
+8783bc	Tokugawa Iemitsu dies
+8783cc	Yui Shosetsu's Rebellion
+8783dc	Tokugawa Ietsuna, 4th Shogun
+8783f4	The Great Fire of Meireki
+8784ac	%d/%02d
+8784b8	%d
+8784d4	Could not open the file [%s].
+8784fc	Nobunaga no Yabou: Reppuuden with Power-Up Kit\n
+87852c	Scenario %d  %s  Chronicle of %s\n
+87857c	%d/%02d   
+878588	%d      
+8785a8	An error occurred during file access.\nThe operation is stopped.
+8786c0	Corps %d, developing %d, building %d, in castle %d
+8786e8	Command failed: No. %d, %s.\n
+878714	No castle set.
+87b630	Province
+87b638	Owner
+87b640	Main
+87b650	Speciality
+87b658	Spec. Income
+87b664	Forts
+87b66c	Snow
+87b674	Uprising
+87b67c	Harvest
+87b688	Rice Supply
+87b694	Rice Growth
+87b6a0	Rice Price
+87b6ac	Horse Supply
+87b6b8	Horse Growth
+87b6c4	Horse Price
+87b6d0	Gun Supply
+87b6dc	Gun Growth
+87b6e8	Gun Price
+87b6f4	Heavy Snow Rate
+87b700	-
+87b708	-
+87b710	-
+87b718	-
+87b720	-
+87b728	-
+87b730	-
+87b738	-
+87b740	-
+87b748	-
+87b750	-
+87b758	-
+87b760	-
+87b768	-
+87b770	-
+87b778	-
+87b780	-
+87b788	-
+87b790	-
+87b798	-
+87b7a0	-
+87b7a8	-
+87b7b0	-
+87b7b8	-
+87b7c0	-
+87b7c4	-
+87b7cc	-
+87b7d4	-
+87b7dc	-
+87b7e4	-
+87b7ec	-
+87b7f4	-
+87b7fc	-
+87b804	-
+87b80c	-
+87b814	-
+87b81c	-
+87b824	-
+87b82c	-
+87b834	-
+87b83c	-
+87b844	-
+87b84c	-
+87b854	-
+87b858	-
+87b860	-
+87b868	-
+87b870	-
+87b878	-
+87b880	-
+87b888	-
+87b890	-
+87b898	-
+87b8a0	-
+87b8a8	-
+87b8b0	-
+87b8b8	-
+87b8c0	-
+87b8c8	-
+87b8d0	-
+87b8d8	-
+87b8e0	-
+87b8e8	-
+87b8f0	-
+87b8f8	-
+87b900	-
+87b908	-
+87b910	-
+87b918	-
+87b920	-
+87b928	-
+87b92c	-
+87b934	-
+87b93c	-
+87b944	-
+87b94c	-
+87b954	-
+87b958	-
+87b960	-
+87b968	-
+87b970	-
+87b978	-
+87b980	-
+87b988	-
+87b990	-
+87b998	-
+87b99c	-
+87b9a4	-
+87b9ac	-
+87b9b4	-
+87b9bc	-
+87b9c4	-
+87b9cc	-
+87b9d4	-
+87b9dc	-
+87b9e4	-
+87b9ec	-
+87b9f4	-
+87b9fc	-
+87ba04	-
+87ba0c	-
+87ba14	-
+87ba1c	-
+87ba24	-
+87ba2c	-
+87ba34	-
+87ba3c	-
+87ba44	-
+87ba4c	-
+87ba54	-
+87ba5c	-
+87ba64	-
+87ba6c	-
+87ba74	-
+87ba7c	-
+87ba84	-
+87ba8c	-
+87ba94	-
+87ba9c	-
+87baa4	-
+87baac	-
+87bab4	-
+87babc	-
+87bac4	-
+87bacc	-
+87bad4	-
+87badc	-
+87bae4	-
+87baec	-
+87baf4	-
+87bafc	-
+87bb04	-
+87bb08	-
+87bb10	-
+87bb1c	-
+87bb24	-
+87bb2c	-
+87bb34	-
+87bb3c	-
+87bb40	-
+87bb48	-
+87bb50	-
+87bb58	-
+87bb60	-
+87bb68	-
+87bb70	-
+87bb78	-
+87bb84	-
+87bb8c	-
+87bb94	-
+87bb9c	-
+87bba4	-
+87bbac	-
+87bbb4	-
+87bbbc	-
+87bbc4	-
+87bbcc	-
+87bbd4	-
+87bbdc	-
+87bbe4	-
+87bbec	-
+87bbf4	-
+87bbfc	-
+87bc04	-
+87bc0c	-
+87bc14	-
+87bc1c	-
+87bc24	-
+87bc28	-
+87bc30	-
+87bc38	-
+87bc40	-
+87bc48	-
+87bc50	-
+87bc58	-
+87bc60	-
+87bc68	-
+87bc70	-
+87bc78	-
+87bc80	-
+87bc88	-
+87bc90	-
+87bc98	-
+87bca0	-
+87bca8	-
+87bcb0	-
+87bcb8	-
+87bcc0	-
+87bcc8	-
+87bcd0	-
+87bcd8	-
+87bce0	-
+87bce8	-
+87bcf0	-
+87bcf8	-
+87bd00	-
+87bd08	-
+87bd10	-
+87bd18	-
+87bd20	-
+87bd28	-
+87bd30	-
+87bd38	-
+87bd40	-
+87bd48	-
+87bd50	-
+87bd58	-
+87bd64	-
+87bd6c	-
+87bd74	-
+87bd7c	-
+87bd84	-
+87bd8c	-
+87bd94	-
+87bd9c	-
+87bda4	-
+87bdac	-
+87bdb0	-
+87bdb8	-
+87bdc0	-
+87bdc8	-
+87bdd0	-
+87bdd8	-
+87bde0	-
+87bde8	-
+87bdf0	-
+87bdf8	-
+87be00	-
+87be08	-
+87be10	-
+87be18	-
+87be20	-
+87be24	-
+87be2c	-
+87be34	-
+87be3c	-
+87be44	-
+87be4c	-
+87be54	-
+87be5c	-
+87be64	-
+87be6c	-
+87be74	-
+87be7c	-
+87be80	-
+87be88	-
+87be90	-
+87be98	-
+87bea0	-
+87beac	-
+87beb4	-
+87bec0	-
+87bec8	-
+87bed0	-
+87bed8	-
+87bee0	-
+87bee8	-
+87bef0	-
+87bef8	-
+87bf00	-
+87bf08	-
+87bf10	-
+87bf18	-
+87bf20	-
+87bf28	-
+87bf30	-
+87bf38	-
+87bf40	-
+87bf48	-
+87bf50	-
+87bf54	-
+87bf5c	-
+87bf64	-
+87bf6c	-
+87bf74	-
+87bf7c	-
+87bf84	-
+87bf8c	-
+87bf94	-
+87bf9c	-
+87bfa4	-
+87bfac	-
+87bfb4	-
+87bfbc	-
+87bfc4	-
+87bfcc	-
+87bfd4	-
+87bfdc	-
+87bfe4	-
+87bfec	-
+87bff4	-
+87bffc	-
+87c004	-
+87c00c	-
+87c014	-
+87c01c	-
+87c024	-
+87c02c	-
+87c034	-
+87c03c	-
+87c044	-
+87c04c	-
+87c054	-
+87c05c	-
+87c064	-
+87c06c	-
+87c078	-
+87c080	-
+87c088	-
+87c090	-
+87c098	-
+87c0a0	-
+87c0a8	-
+87c0b4	-
+87c0bc	-
+87c0c4	-
+87c0cc	-
+87c0d4	-
+87c0dc	-
+87c0e4	-
+87c0ec	-
+87c0f4	-
+87c0fc	-
+87c104	-
+87c10c	-
+87c114	-
+87c11c	-
+87c124	-
+87c12c	-
+87c134	-
+87c13c	-
+87c144	-
+87c14c	-
+87c154	-
+87c15c	-
+87c164	-
+87c16c	-
+87c174	-
+87c17c	-
+87c184	-
+87c18c	-
+87c194	-
+87c19c	-
+87c1a4	-
+87c1ac	-
+87c1b4	-
+87c1bc	-
+87c1c4	-
+87c1cc	-
+87c1d4	-
+87c1dc	-
+87c1e4	-
+87c1ec	-
+87c1f4	-
+87c1fc	-
+87c204	-
+87c20c	-
+87c214	-
+87c218	-
+87c220	-
+87c228	-
+87c230	-
+87c238	-
+87c240	-
+87c248	-
+87c254	-
+87c25c	-
+87c264	-
+87c26c	-
+87c274	-
+87c27c	-
+87c284	-
+87c28c	-
+87c294	-
+87c29c	-
+87c2a4	-
+87c2ac	-
+87c2b4	-
+87c2bc	-
+87c2c4	-
+87c2cc	-
+87c2d4	-
+87c2dc	-
+87c2e4	-
+87c2ec	-
+87c2f4	-
+87c2fc	-
+87c304	-
+87c30c	-
+87c314	-
+87c31c	-
+87c320	-
+87c328	-
+87c330	-
+87c338	-
+87c344	-
+87c34c	-
+87c354	-
+87c360	-
+87c368	-
+87c370	-
+87c378	-
+87c380	-
+87c388	-
+87c390	-
+87c398	-
+87c3a0	-
+87c3a8	-
+87c3b0	-
+87c3b8	-
+87c3c0	-
+87c3c8	-
+87c3d0	-
+87c3d8	-
+87c3e0	-
+87c3e8	-
+87c3f0	-
+87c3f8	-
+87c400	-
+87c408	-
+87c410	-
+87c418	-
+87c420	-
+87c428	-
+87c430	-
+87c438	-
+87c440	-
+87c448	-
+87c450	-
+87c458	-
+87c460	-
+87c468	-
+87c470	-
+87c478	-
+87c480	-
+87c488	-
+87c490	-
+87c498	-
+87c4a0	-
+87c4a8	-
+87c4b0	-
+87c4b8	-
+87c4c0	-
+87c4c8	-
+87c4d0	-
+87c4d8	-
+87c4e0	-
+87c4e8	-
+87c4f0	-
+87c4f8	-
+87c500	-
+87c508	-
+87c50c	-
+87c514	-
+87c51c	-
+87c524	-
+87c52c	-
+87c534	-
+87c53c	-
+87c544	-
+87c54c	-
+87c554	-
+87c55c	-
+87c564	-
+87c56c	-
+87c574	-
+87c57c	-
+87c584	-
+87c58c	-
+87c594	-
+87c59c	-
+87c5a4	-
+87c5ac	-
+87c5b4	-
+87c5bc	-
+87c5c4	-
+87c5cc	-
+87c5d4	-
+87c5dc	-
+87c5e4	-
+87c5ec	-
+87c5f4	-
+87c5fc	-
+87c604	-
+87c60c	-
+87c614	-
+87c61c	-
+87c624	-
+87c62c	-
+87c634	-
+87c63c	-
+87c644	-
+87c64c	-
+87c654	-
+87c65c	-
+87c664	-
+87c66c	-
+87c674	-
+87c67c	-
+87c684	-
+87c68c	-
+87c694	-
+87c69c	-
+87c6a4	-
+87c6a8	-
+87c6b0	-
+87c6b8	-
+87c6c0	-
+87c6c8	-
+87c6d0	-
+87c6d8	-
+87c6e0	-
+87c6ec	-
+87c6f4	-
+87c6fc	-
+87c704	-
+87c70c	-
+87c714	-
+87c71c	-
+87c724	-
+87c72c	-
+87c734	-
+87c738	-
+87c73c	-
+87c744	-
+87c74c	-
+87c754	-
+87c75c	-
+87c764	-
+87c76c	-
+87c774	-
+87c778	-
+87c780	-
+87c788	-
+87c790	-
+87c798	-
+87c7a0	-
+87c7a8	-
+87c7b0	-
+87c7b8	-
+87c7c0	-
+87c7c8	-
+87c7d0	-
+87c7d8	-
+87c7e0	-
+87c7e8	-
+87c7f0	-
+87c7f8	-
+87c800	-
+87c808	-
+87c810	-
+87c818	-
+87c820	-
+87c828	-
+87c830	-
+87c838	-
+87c840	-
+87c848	-
+87c850	-
+87c858	-
+87c860	-
+87c868	-
+87c870	-
+87c878	-
+87c880	-
+87c888	-
+87c890	-
+87c898	-
+87c8a0	-
+87c8a8	-
+87c8b0	-
+87c8b8	-
+87c8c0	-
+87c8c8	-
+87c8d0	-
+87c8d8	-
+87c8e0	-
+87c8e8	-
+87c8f0	-
+87c8f8	-
+87c900	-
+87c908	-
+87c910	-
+87c918	-
+87c920	-
+87c928	-
+87c930	-
+87c938	-
+87c940	-
+87c944	Kyushu
+87c94c	Shikoku
+87c954	Chugoku
+87c95c	Kinai
+87c964	Koshinetsu
+87c96c	Tokai
+87c974	Kanto
+87c97c	Tohoku
+87c98c	Poor Crop
+87c994	Good Crop
+87c99c	Famine
+87c9e0	Not set
+87ca18	Could not open COUNTDAT.NB8.
+87ca60	Gold income, month %d
+87ca70	Rice income, month %d
+87cc84	Status
+87cc8c	Price
+87ccb8	Creation state error.
+87ccd0	The target tile is not in your realm.
+87ccf0	The target tile is outside your domain.
+87cd0c	Invalid target position.
+87cd98	Out of memory.
+87cdb4	Out of memory.
+87cf60	Clan
+87cf6c	Clan
+87cf78	Daimyo
+87cf84	Hostile Clan
+87cf90	Hostile Clan
+87cf9c	Daimyo
+87cfa4	Base
+87cfac	Enemy of Court
+87cfb4	Imp. Letter
+87cfbc	Recommend
+87cfc4	Punish
+87cfcc	Aid From
+87cfd4	Amity
+87cfdc	Alliance
+87cfe4	Marriage
+87cfec	Court
+87cff4	Crest No.
+87cffc	Castles
+87d004	Ofcrs.
+87d00c	Troops
+87d014	Horses
+87d01c	Guns
+87d024	Ironclad
+87d02c	Cannon
+87d034	Prestige
+87d03c	Gold
+87d044	Gold Balance
+87d050	Gold Income
+87d05c	Gold Expense
+87d068	Rice
+87d070	Rice Balance
+87d07c	Rice Income
+87d088	Rice Expense
+87d094	Court Title
+87d09c	Post
+87d0a4	Player
+87d0b8	Aid To
+87d0c0	Provinces
+87d0c8	Daimyo Title
+87d12c	%s
+87d134	Not set
+87d13c	No daimyo set.
+87d150	Invalid daimyo officer.
+87d358	Choose the officer who will be the groom.
+87d378	Betroth
+87d380	Choose the princess who will marry.
+87d39c	Betroth
+87d54c	Prestige cut to 1/2
+87d560	Prestige cut to 3/4
+87d574	Main %2d  Forts %3d
+87d588	%s Prestige
+87d5e4	Status
+87d5ec	Power
+87d5f4	Diplomacy
+87d620	No retainers.
+87d634	No officers to reward.
+87d650	No retainers.
+87d898	You cannot adopt any more sons.
+87d8b4	No idle officer can be adopted.
+87d9bc	Adopt
+87d9c4	Choose the officer to adopt.
+87d9e4	Could not open the file [%s].
+87da0c	Wrong file length. The data may be damaged.
+87da48	Could not allocate memory.
+87da68	The data may be damaged.\nIf reinstalling the game does not help,\nplease contact user support.
+87dae4	Could not create the file [%s].
+87db84	-
+87db98	Alliance
+87dba4	Cancel Alliance
+87dbb0	Diplomacy
+87dbbc	Ask Alliance
+87dbd0	Ask for Aid
+87dbdc	Cancel Aid
+87dbe8	Diplomacy
+87dbf4	Ask Aid
+87dc08	Demand
+87dc14	Cancel Demand
+87dc20	Diplomacy
+87dc2c	Demand
+87dd08	Diplomacy
+87dd14	Ask Marriage
+87de04	Diplomacy
+87de18	Break Pact
+87de24	Cancel Break Pact
+87de30	Diplomacy
+87de44	Absorb
+87de50	Cancel Absorb
+87de5c	Diplomacy
+87deb4	-
+87dec0	Close the window
+87ded4	Show help
+87deec	CGraphicManager could not allocate %ld bytes of memory.
+87e1bc	Invalid target.
+87e1cc	Divine wrath!
+87e1d4	Invalid target.
+87e1e4	No castle is being built there.
+87e200	Cannot hinder an ally's building.
+87e220	Invalid target position.
+87e234	Needs two or more officers.
+87e24c	No more corps units can be formed.
+87e274	No more corps units can be formed.
+87e490	Castle being built by %s
+87e4a0	%s: %s
+87e4c8	No corps set.
+87e4dc	Already acted.
+87e4f4	On %s orders
+87f1b4	Form Corps
+87f1c0	No officers available.
+87f1dc	Form Corps
+87f1e8	Form Corps
+87f1f4	There is only one officer.
+87f20c	E
+87f210	D
+87f214	C
+87f218	B
+87f21c	A
+87f220	S
+87f224	-
+87f228	No castle set.
+87f238	Invalid target position.
+87f25c	Invalid destination.
+87f270	Cannot transport to its own castle.
+87f408	War Council
+87f410	Choose the strategist.
+87f430	War Council
+87f438	Choose the officers for the supply units.
+87f45c	War Council
+87f464	Choose up to %d officers to march out.
+87f488	War Council
+87f490	Choose %2d officers.
+87f4b4	End War Council
+87f4c0	Choose Officers
+87f4d0	Choose Aides
+87f4dc	Choose Supply Units
+87f4ec	Choose Strategist
+87f4f8	Aides' Formation
+87f50c	Commander's Formation
+87fd08	Name
+87fd10	Family
+87fd14	Given
+87fd18	Face No.
+87fd20	Daimyo
+87fd2c	Daimyo
+87fd38	Castle
+87fd40	Status
+87fd48	Kin
+87fd50	Age
+87fd58	Service
+87fd60	Merit
+87fd68	Loyal
+87fd70	Politics
+87fd78	War
+87fd80	Intel
+87fd88	Cmd.
+87fd90	Inf.
+87fd98	Cav.
+87fda0	Guns
+87fda8	Navy
+87fdb0	Acted
+87fdb8	Sex
+87fdc0	Calling
+87fdc8	Court Title
+87fdd0	Duty
+87fdd8	Compat.
+87fde0	Kin
+87fdf0	Speech
+87fdf8	Lifespan
+87fe00	Incite
+87fe08	Defector
+87fe14	Female
+87fe18	Male
+87fe1c	Daimyo ID
+87fe24	Castle
+87fe2c	Likes Inf.
+87fe34	Likes Cav.
+87fe3c	Likes Guns
+87fe44	Is Ninja
+87fe4c	Is Tea M.
+87fe54	Is Swords.
+87fe5c	Is Monk
+87fe64	Ninja (Item)
+87fe70	Tea M. (Item)
+87fe7c	Swords. (Item)
+87fe88	Monk (Item)
+87fe94	Ninja (Skill)
+87fea0	Tea M. (Skill)
+87feac	Swords. (Skill)
+87feb8	Monk (Skill)
+87fec4	Volley
+87fecc	Charge
+87fed4	M. Guns
+87fedc	Fire Pot
+87fee4	Rebellion
+87feec	Crane
+87fef4	Scale
+87fefc	Geese
+87ff04	Moon
+87ff0c	Yoke
+87ff14	Snake
+87ff1c	Arrow
+87ff24	Circle
+87ff2c	Views
+87ff38	Outlook
+87ff44	Christian
+87ff50	Farming XP
+87ff5c	Commerce XP
+87ff68	Building XP
+87ff74	Military XP
+87ff80	Dom. Counter
+87ff8c	In Unit
+87ff94	Army Unit
+87ffa0	Domestic Unit
+87ffac	Famous
+87ffb4	Married
+87ffbc	Born
+87ffc4	Lifespan
+87ffcc	Father
+87ffd0	Husband
+8801b0	-
+8801b8	-
+8801bc	-
+8801c4	-
+8801cc	-
+8801d0	-
+8801d4	-
+8801dc	-
+8801e0	-
+8801e4	-
+8801ec	-
+8801f0	-
+8801f4	-
+8801fc	-
+880204	-
+88020c	-
+880218	-
+88021c	-
+880220	-
+880224	-
+880228	-
+88022c	-
+880230	-
+880234	-
+880238	-
+88023c	-
+880240	-
+880244	-
+880248	-
+88024c	-
+880250	-
+880254	-
+880258	-
+88025c	-
+880260	-
+880264	-
+880268	-
+88026c	-
+880270	-
+880274	-
+880278	-
+88027c	-
+880280	-
+880284	-
+880288	-
+88028c	-
+880290	-
+880294	-
+880298	-
+88029c	-
+8802a0	-
+8802a4	-
+8802a8	-
+8802ac	-
+8802b0	-
+8802b4	-
+8802b8	-
+8802bc	-
+8802c0	-
+8802c4	-
+8802c8	-
+8802cc	-
+8802d0	-
+8802d4	-
+8802d8	-
+8802dc	-
+8802e0	-
+8802e4	-
+8802e8	-
+8802ec	-
+8802f0	-
+8802f4	-
+8802f8	-
+8802fc	-
+880300	-
+880304	-
+880308	-
+88030c	-
+880310	-
+880314	-
+880318	-
+88031c	-
+880320	-
+880324	-
+880328	-
+88032c	-
+880330	-
+880334	-
+880338	-
+88033c	-
+880340	-
+880344	-
+880348	-
+88034c	-
+880350	-
+880354	-
+880358	-
+88035c	-
+880360	-
+880364	-
+880368	-
+88036c	-
+880370	-
+880374	-
+880378	-
+88037c	-
+880380	-
+880384	-
+880388	-
+88038c	-
+880390	-
+880394	-
+880398	-
+88039c	-
+8803a0	-
+8803a4	-
+880414	Not set
+880510	-
+8805dc	Princess Info
+8806a8	-
+880794	Choose the officer who will be heir.
+8807b8	Retire
+880898	Treasure
+8808a0	Owner
+8808ac	Type
+8808b4	Grade
+8808bc	Effect
+8808c4	Aptitude Effects
+8808d0	CG No.
+8808dc	Politics
+8808e4	War
+8808ec	Cmd.
+8808f4	Intel
+8808fc	Inf.
+880904	Cav.
+88090c	Guns
+880914	Navy
+88091c	Nanban
+880924	Wreck
+88092c	Price
+88093c	Stats
+880944	Unit Type
+88094c	Calling
+880954	Skills
+88095c	Special
+880968	Lifespan
+880970	Movement
+880978	Tea Ware
+880984	Raises max Duty
+880998	Blade
+8809a0	Ranged
+8809ac	Matchlock
+8809b4	Pistol
+8809bc	Arms
+8809c4	Horse
+8809cc	Always escapes battle
+8809e4	Hawk
+8809e8	Sword Book
+8809f0	Gunnery Book
+8809f8	Strategy Book
+880a00	All formations usable
+880a18	Medical Book
+880a20	Longer life
+880a30	Ninja Book
+880a38	Navy Book
+880a40	Learning Book
+880a48	Farming Book
+880a50	Commerce Book
+880a58	Building Book
+880a60	Imported Book
+880a68	Favours Christianity
+880a80	Literature Book
+880a88	Buddhism Book
+880a90	War Chronicle
+880a9c	Map
+880aa4	Corps moves farther
+880abc	Painting
+880ac4	Abacus
+880acc	Shogi Board
+880ad4	All formations usable
+880aec	Go Board
+880af4	All formations usable
+880b0c	Compass
+880b14	Nanban Clock
+880b20	Cross
+880b28	Favours Christianity
+880b40	Telescope
+880b48	Tobacco
+880b50	Shorter life
+880b5c	Instrument
+880b64	Karuta
+880b6c	Incense Wood
+880b74	Raises prestige
+880b84	Grade %d
+880ba4	Not set
+880bac	Farm
+880bb4	Comm.
+880bbc	Build
+880bc4	Diplomacy
+880bcc	Recruit
+880bd4	Volley
+880bdc	Charge
+880be4	M. Guns
+880bec	Fire Pot
+880cf8	Grade %d
+880d00	%s +%d
+880d08	%s +%d
+880d10	%s
+880d1c	%s
+880d28	Sell
+880d30	Buy
+880d38	Treasures to %s: %d in all (%d gold)
+880d58	Sell
+880d60	Buy
+880d68	Choose the treasures to %s.
+880db4	Treasure List
+880e10	Title
+880e18	Rank
+880e20	Holder
+880e34	Sr. 8th Lower
+880e40	Sr. 8th Upper
+880e4c	Jr. 7th Lower
+880e58	Jr. 7th Upper
+880e64	Sr. 7th Lower
+880e70	Sr. 7th Upper
+880e7c	Jr. 6th Lower
+880e88	Jr. 6th Upper
+880e94	Sr. 6th Lower
+880ea0	Sr. 6th Upper
+880eac	Jr. 5th Lower
+880eb8	Jr. 5th Upper
+880ec4	Sr. 5th Lower
+880ed0	Sr. 5th Upper
+880edc	Jr. 4th Lower
+880ee8	Sr. 4th Lower
+880ef4	Sr. 4th Upper
+880f00	Jr. 3rd Rank
+880f08	Sr. 3rd Rank
+880f10	Jr. 2nd Rank
+880f18	Sr. 2nd Rank
+880f20	Jr. 1st Rank
+880f28	Sr. 1st Rank
+880f34	Not set
+880f64	Title Info
+881888	Corps
+881890	Develop
+881898	Build
+8818a0	Ploys
+8818a8	Incite
+8818b0	Rebellion
+8818b8	Rumours
+8818c0	Sway
+8818c8	Assassinate
+8818d0	Ploy
+8818d8	Diplomacy
+8818e0	Alliance
+8818e8	Marriage
+8818f0	Absorb
+8818f8	Demand
+881900	Tribute
+881908	Break Pact
+881910	Aid
+881918	Court
+881920	Court Title
+881928	Imp. Permit
+881930	Punish
+881938	Enemy of Court
+881940	Pardon
+881948	Recommend
+881950	Present
+881958	Slander
+881960	Move
+881968	Send
+881970	Summon
+881978	Castle
+88197c	Recruit
+881984	Trade
+88198c	Delegate
+881994	Daimyo
+88199c	Retire
+8819a4	Betroth
+8819ac	Adopt
+8819b4	Reward
+8819bc	Banish
+8819d4	%d ronin are in the castle town.
+8819ec	A merchant is visiting.
+881a00	Damaged by a typhoon.
+881a18	??
+881a20	%s delegated: %s
+881a2c	Independent
+881a54	Battle Record (&W)
+881ae0	-
+881af4	-
+881b08	-
+881b6c	-
+881b94	Unruled %s
+881ba0	Independent %s
+881bb8	Result: time %d.%03d
+881bd4	Choose a unit.
+881bf0	Info
+882b78	Sea
+882b7c	Mountains
+882b84	Hills
+882b8c	Plains
+882b94	Marsh
+882b9c	Beach
+882ba4	Temple
+882ba8	Palace
+882bb4	Kyoto
+882bbc	Sakai
+882bc0	Hakata
+882bc8	Port
+882bcc	River
+882bd0	Sea
+882bd4	Lake
+882bd8	Lake Aoki
+882be0	Lake Ashi
+882be8	Lake Biwa
+882bf0	Hachirogata
+882bf8	Lake Hamana
+882c00	Lake Ikeda
+882c08	Lake Inawashiro
+882c14	Kasumigaura
+882c1c	Kitaura
+882c24	Nakaumi
+882c2c	Lake Ogawara
+882c38	Lake Shinji
+882c40	Lake Suwa
+882c48	Lake Tazawa
+882c50	Lake Towada
+882c5c	Mountains
+882c64	Mt. Tsurugi
+882c6c	Mt. Azuma-Kofuji
+882c78	Mt. Akagi
+882c80	Mt. Akaishi
+882c88	Mt. Amagi
+882c90	Mt. Arafune
+882c98	Mt. Arakawa
+882ca0	Mt. Arakai
+882ca8	Mt. Asahi
+882cb0	Mt. Asama
+882cb8	Mt. Asa
+882cc0	Lake Wada, Mt. Aso
+882cd0	Mt. Bandai
+882cd8	Mt. Chokai
+882ce0	Mt. Daibosatsu
+882cec	Mt. Daimonji
+882cf8	Mt. Daisen
+882d00	Mt. Ena
+882d08	Mt. Fuji
+882d10	Mt. Futago
+882d18	Mt. Gassan
+882d20	Mt. Gomadan
+882d2c	Mt. Shirane (Gunma)
+882d3c	Hachimantai
+882d44	Mt. Hakkoda
+882d50	Mt. Hakone
+882d58	Mt. Hakuba
+882d60	Mt. Haku
+882d68	Mt. Haruna
+882d70	Mt. Hashikami
+882d78	Mt. Hayachine
+882d84	Mt. Heike
+882d8c	Mt. Hiba
+882d94	Mt. Hijiri
+882d9c	Mt. Hiko
+882da4	Mt. Hiruzen
+882dac	Mt. Hiuchi
+882db4	Mt. Hodaka
+882dbc	Mt. Hotaka
+882dc4	Mt. Horaiji
+882dd0	Mt. Hyonosen
+882dd8	Mt. Ibuki
+882de0	Mt. Ichifusa
+882de8	Mt. Iide
+882df0	Mt. Iimori
+882df8	Mt. Ikoma
+882e00	Mt. Ishizuchi
+882e08	Mt. Iwaki
+882e10	Mt. Iwate
+882e18	Mt. Jinkichi
+882e20	Mt. Kaikoma
+882e2c	Mt. Kaimon
+882e34	Mt. Kanmuri
+882e3c	Mt. Kashimayari
+882e48	Mt. Katamuki
+882e50	Mt. Katsuragi
+882e58	Mt. Kinpoku
+882e60	Mt. Kinka
+882e68	Mt. Kinpu
+882e70	Mt. Kirishima
+882e78	Mt. Kisokoma
+882e84	Mt. Kobushi
+882e90	Mt. Kongo
+882e98	Mt. Koya
+882ea0	Mt. Kumoso
+882ea8	Mt. Kunimi
+882eb0	Mt. Kurikoma
+882eb8	Mt. Kyo
+882ec0	Mt. Mahiru
+882ec8	Mt. Mikagura
+882ed4	Mt. Mimuro
+882edc	Mt. Minobu
+882ee4	Mt. Myogi
+882eec	Mt. Myoko
+882ef4	Mt. Naeba
+882efc	Mt. Nantai
+882f04	Mt. Nasu
+882f0c	Mt. Norikura
+882f14	Mt. Nogo-Haku
+882f20	Mt. Shirane
+882f28	Mt. Ontake
+882f30	Odaigahara
+882f3c	Mt. Oe
+882f44	Mt. Okue
+882f4c	Mt. Omine
+882f54	Mt. Otakine
+882f60	Mt. Oto
+882f68	Mt. Osorakan
+882f74	Mt. Osore
+882f7c	Mt. Ogi
+882f84	Mt. Rokko
+882f8c	Mt. Ryozen
+882f94	Sakurajima
+882f9c	Mt. Sanbe
+882fa4	Sasagamine
+882fac	Mt. Sefuri
+882fb4	Mt. Senjo
+882fbc	Mt. Shaka
+882fc8	Mt. Shiomi
+882fd0	Mt. Sobo
+882fd8	Mt. Suga
+882fe4	Mt. Taihei
+882fec	Mt. Taishaku
+882ff4	Mt. Takahara
+882ffc	Mt. Takami
+883004	Mt. Tanigawa
+88300c	Mt. Tanzawa
+883014	Mt. Tate
+88301c	Mt. Togakushi
+883024	Mt. Shirane (Tochigi)
+883034	Mt. Tsukuba
+88303c	Mt. Adatara
+883048	Mt. Unzen
+883050	Mt. Ushimawari
+883058	Mt. Yamizo
+883060	Mt. Yari
+883068	Yatsugatake
+883070	Mt. Yone
+883078	Mt. Yoshino
+883080	Mt. Zao
+883088	Hills
+883090	Plains
+883098	Marsh
+8830a0	Beach
+8830a8	Temple
+8830ac	Palace
+8830b8	River Mouth
+8830c0	Kyoto
+8830c8	Sakai
+8830cc	Hakata
+8830d4	Port
+8830d8	River 1
+8830e0	River 2
+8830e8	River 3
+8830f0	River 4
+8830f8	River 5
+883100	River 6
+883108	River 7
+883110	River 8
+883118	River 9
+883120	River 10
+883128	River 11
+883130	River 12
+883138	River 13
+883140	River 14
+883148	Road
+883150	Road 1
+883158	Road 2
+883160	Road 3
+883168	Road 4
+883170	Road 5
+883178	Road 6
+883180	Road 7
+883188	Road 8
+883190	Road 9
+883198	Road 10
+8831a4	Road 11
+8831b0	Bridge 1
+8831b8	Bridge 2
+8831c0	Field
+8831c4	Paddy Lv1
+8831d0	Paddy Lv2
+8831dc	Paddy Lv3
+8831e8	Town Lv1
+8831f0	Town Lv2
+8831f8	Town Lv3
+883200	Gunsmith Village
+88320c	Gold Mine Lv1
+883218	Gold Mine Lv2
+883224	Gold Mine Lv3
+883230	Village Lv1
+883238	Village Lv2
+883240	Village Lv3
+883248	Free Market
+883250	Main
+883258	Forts
+883260	Levee
+883268	Speciality
+883270	Battlefield
+883278	Horse Pasture
+883280	Kyoto
+883288	Sakai
+88328c	Hakata
+883294	Field
+883298	Paddy Lv1
+8832a4	Paddy Lv2
+8832b0	Paddy Lv3
+8832bc	Town Lv1
+8832c4	Town Lv2
+8832cc	Town Lv3
+8832d4	Gunsmith Village
+8832e0	Gold Mine 1
+8832e8	Gold Mine 2
+8832f0	Gold Mine 3
+8832f8	Village Lv1
+883300	Village Lv2
+883308	Village Lv3
+883310	Free Market
+883318	Main Castle Lv1
+883324	Main Castle Lv2
+883330	Main Castle Lv3
+88333c	Azuchi Castle
+883344	Forts
+88334c	Levee 1
+883354	Levee 2
+88335c	Levee 3
+883364	Levee 4
+88336c	Levee 5
+883374	Levee 6
+88337c	Levee 7
+883384	Levee 8
+88338c	Levee 9
+883394	Levee 10
+8833a0	Levee 11
+8833ac	Levee 12
+8833b8	Levee 13
+8833c4	Levee 14
+8833d0	Radishes
+8833d8	Radishes
+8833e0	Sulphur
+8833e8	Swords
+8833f0	Swords
+8833f8	Taro
+8833fc	Sake
+883400	Sulphur
+883408	Sulphur
+883410	Cotton
+883418	Salt
+88341c	Perilla
+883424	Oil
+883428	Cattle
+88342c	Salt
+883430	Sake
+883434	Perilla
+88343c	Tea
+883440	Salt
+883444	Farm Tools
+88344c	Farm Tools
+883454	Swords
+88345c	Koji
+883460	Silk
+883468	Mandarins
+883470	Silk
+883478	Vinegar
+88347c	Sake
+883480	Vinegar
+883484	Tea
+883488	Melons
+88348c	Melons
+883490	Koji
+883494	Taro
+883498	Koji
+88349c	Somen
+8834a4	White Cloth
+8834ac	White Cloth
+8834b4	White Cloth
+8834bc	Timber
+8834c4	Pears
+8834c8	Pears
+8834cc	Grapes
+8834d4	Oil
+8834d8	Melons
+8834dc	Perilla
+8834e4	Cotton
+8834ec	Natto
+8834f4	Tea
+8834f8	Mandarins
+883500	Cotton
+883508	Konjac
+883510	Silk
+883518	Soy Sauce
+883520	Oil
+883524	Natto
+88352c	Timber
+883534	Timber
+88353c	Candles
+883544	Candles
+88354c	Purple Dye
+883550	Purple Dye
+883554	Lacquer
+883558	Lacquer
+88355c	Ozawahara
+883564	Azukizaka
+88356c	Daishoji
+883574	Eguchi
+88357c	Gongenyama
+883584	Iidagawara
+883590	Itsukushima
+883598	Kawanakajima
+8835a0	Kizakibaru
+8835a8	Konodai
+8835b0	Kumeda
+8835b8	Mikatagahara
+8835c4	Mimase Pass
+8835cc	Mimikawa
+8835d4	Moribe
+8835dc	Nagahama
+8835e4	Nagamorihara
+8835ec	Nagashino
+8835f4	Okehazama
+8835fc	Osakabe
+883604	Oshikibata
+88360c	Anegawa
+883614	Saikagawa
+88361c	Seibagahara
+883628	Shiojiri Pass
+883630	Tadenawate
+883638	Tedorigawa
+883640	Uedahara
+883648	Watarigawa
+883650	Yanagare
+883658	Yasugawa
+883660	Horse Pasture
+883668	Osaka Castle
+883670	Odawara Castle
+88367c	Kyoto
+883684	Sakai
+883688	Hakata
+883694	No paddies on sea, mountains or ports.
+8836b4	Cannot build on a castle.
+8836cc	The level cannot be raised further.
+8836f0	Paddies need a river nearby.
+883714	Paddies need a river nearby.
+883738	Paddies need plains or marsh.
+88375c	Cannot build on this terrain.
+883770	No fields on sea, mountains or ports.
+883790	Cannot build on a castle.
+8837a8	Paddies need a river nearby.
+8837cc	No fields next to a river.
+8837f0	Fields need plains or hills.
+883814	There is already a field here.
+883834	Cannot build on this terrain.
+883848	No flood control on sea, mountains or ports.
+883868	Cannot build on a castle.
+883880	Flood control is already done.
+883894	Flood control needs a river.
+8838b0	Cannot build on this terrain.
+8838c4	No roads on sea, mountains or ports.
+8838e4	Cannot build on a castle.
+8838fc	The level cannot be raised further.
+883920	Cannot build on this terrain.
+883934	No villages on sea, mountains or ports.
+883954	Cannot build on a castle.
+88396c	Villages need plains or hills.
+883990	The level cannot be raised further.
+8839b4	Cannot build on this terrain.
+8839c8	No villages on sea, mountains or ports.
+8839e8	Cannot build on a castle.
+883a00	There is already a speciality here.
+883a18	Specialities need plains or hills.
+883a40	Cannot build on this terrain.
+883a54	No villages on sea, mountains or ports.
+883a74	Cannot build on a castle.
+883a8c	A road cannot be built here.
+883aac	No bridge can be built next to a bridge.
+883acc	There is already a road here.
+883ae4	Roads need plains, hills or a river.
+883b10	Cannot build on this terrain.
+883b24	No villages on sea, mountains or ports.
+883b44	Cannot build on a castle.
+883b5c	Province data is corrupted.
+883b74	No more castles can be built in this province.
+883b94	Cannot build in another castle's domain.
+883bb8	Cannot build in another castle's domain.
+883bdc	Castles need plains or hills.
+883c00	A castle's domain cannot cross a province border.
+883c2c	Cannot build on this terrain.
+883c40	No villages on sea, mountains or ports.
+883c60	Cannot build on a castle.
+883c78	Battlefields cannot be demolished.
+883c90	There is nothing to demolish.
+883cac	Cannot build on this terrain.
+883cc0	No villages on sea, mountains or ports.
+883ce0	Not next to a castle: cannot repair.
+883d08	Cannot build on this terrain.
+883d1c	No villages on sea, mountains or ports.
+883d3c	Cannot build on a castle.
+883d54	There is already a gunsmith village.
+883d70	Gunsmith villages need plains.
+883d94	Cannot build on this terrain.
+883da8	No villages on sea, mountains or ports.
+883dc8	Cannot build on a castle.
+883de0	There is already a free market.
+883df8	Free markets need plains.
+883e54	Endless loop
+883e60	Endless loop
+883e6c	Endless loop
+883e78	Endless loop
+883e84	Endless loop
+883e90	. ErrorCode[%d]. .
+883ea4	. ErrorCode[%d]. .
+883eb8	Could not allocate memory (stringmessagebuffer).
+883eec	Could not open the message file.
+883f14	Could not allocate memory.
+883f34	Could not allocate memory (valuebuffer).
+883f60	Could not allocate memory (stackbuffer).
+884024	Well found! But this is all there is.
+88404c	Unruled Castle
+8841f4	Snow
+8841fc	Typhoon
+884204	Dearth
+88420c	Famine
+884214	Bounty
+884268	%d/%02d Spring
+884278	%d/%02d Summer
+884288	%d/%02d Autumn
+884298	%d/%02d Winter
+8842d0	Honganji
+8842d8	Ganshoji
+8842e0	Yoshizaki Gobo
+8842ec	Honrenji
+8842f4	Zuisenji
+8842fc	Honpukuji
+884304	Joguji
+88430c	Gansenji
+884314	Shorenji
+88431c	Saginomori Gobo
+884328	Ikko
+884330	Build Smithy
+884338	Guns
+884340	Missionary
+884348	-
+88442c	No more castles can be built here.
+884450	No more castles can be built here.
+884474	Invalid target position.
+884488	No more branch castles can be built in this province.
+8844b4	Cannot work here.
+8844c4	Invalid target position.
+8844d8	A corps is adjacent: cannot command.
+884500	No free adjacent tile.
+88451c	Cannot repair another clan's castle.
+88453c	Defence cannot be raised further.
+88455c	Not next to a castle.
+884574	Invalid target position.
+884588	No free adjacent tile.
+8845a4	Cannot repair another clan's castle.
+8845c4	Defence cannot be raised further.
+8845e4	Not next to a castle.
+8845fc	Invalid target position.
+884610	Not your own castle.
+884628	Invalid target position.
+88463c	No domestic unit set.
+884658	Already acted.
+884670	The target tile is not in your realm.
+884690	The target tile is outside your domain.
+8846ac	Invalid target position.
+8847ac	On duty
+884a04	Plan your domestic affairs.
+884a20	Choose Officers
+884a2c	Choose Magistrate
+884a5c	%s %s Gold: %d
+884a70	%s Gold: %d
+884c24	The unit data is invalid.
+884c40	On duty
+884d0c	No officers.
+884d1c	Choose Magistrate
+884d28	Choose Officers
+884d34	No more domestic units can be formed.
+884d58	Choose a castle to command.
+884d78	Failed to get the commanding daimyo.
+884da0	No officers.
+884db0	Not your own castle.
+884dc8	No officer can carry this out.
+884e78	There is no CD, or the CD device could not be initialised.\nThere will be no music.
+884ecc	Sound effects will not play on this system,\nbut you can play the game.
+884f40	-
+884fb4	Startup check
+884fc4	Initialising the graphics manager
+884fe4	Allocating message memory
+885000	Initialising the message manager
+885018	Allocating officer message memory
+885038	Could not initialise the officer message manager.
+885078	A file needed to start the game is missing.
+88509c	%s failed.
+8850bc	%s failed.
+885124	-
+885174	            Wins       Losses     Draws       Win rate\n
+8851a8	Field  %10d  %10d  %10d  %3d.%d%% %s\n
+8851d0	Siege  %10d  %10d  %10d  %3d.%d%% %s\n
+8851f8	Total  %10d  %10d  %10d  %3d.%d%% %s\n
+885220	User interrupts: %d
+885238	Choose the daimyo you will play.
+885260	Quit "%s"?
+885350	Yes
+885354	No
+885358	M
+88535c	F
+885360	Unknown
+885368	0
+88536c	1
+885370	2
+885374	3
+885378	4
+88537c	5
+885380	6
+885384	7
+885388	8
+88538c	9
+885390	E
+885394	D
+885398	C
+88539c	B
+8853a0	A
+8853a4	S
+8853a8	N
+8853ac	E
+8853b0	S
+8853b4	W
+8853b8	-
+8853bc	--
+8853c4	---
+8853cc	----
+8853d8	-----
+8853e4	------
+885410	%d mo.
+885418	%dyr
+885420	%d mo.
+885428	%dyr
+8854f4	%s, near %s
+885504	Officer buffer set error
+885520	Officer buffer set error
+88553c	Officer buffer set error
+885558	Officer buffer set error
+885574	Officer buffer set error
+885590	Officer buffer set error
+8855ac	Officer buffer set error
+8855c8	Officer buffer set error
+8855e4	Officer buffer set error
+885600	Officer buffer set error
+88561c	Officer buffer set error
+885638	Officer buffer set error
+885654	Officer buffer set error
+885670	Officer buffer set error
+88568c	Officer buffer set error
+8856a8	Officer buffer set error
+8856c4	Officer buffer set error
+8856e4	Out of memory.
+8856f8	Out of memory.
+88570c	Out of memory.
+885720	Out of memory.
+885734	Out of memory.
+885748	Out of memory.
+88575c	Out of memory.
+885770	Out of memory.
+885784	Out of memory.
+885798	Out of memory.
+8857ac	Out of memory.
+8857c0	Out of memory.
+88595c	Tokitsugu
+885964	Yamashina
+88596c	Show the chronicle of %s
+8859a8	Please update the scenario file.
+8859cc	Could not open the scenario file.
+885a08	The version of the data file [%s] is not supported.
+885a48	Could not open the data file [%s].
+885a78	-
+885b90	Cancel Load
+885ba4	Cancel Save
+885bb8	Beginner
+885bc0	Advanced
+885bc8	Sc.%s %s %4d/%02d
+885c04	Unused
+885c0c	This saved game cannot be used.
+885c30	Unused
+885c38	This saved game cannot be used.
+885c5c	Unused
+885c64	This saved game cannot be used.
+885c88	Overwrite this saved game?
+885d9c	Saved.
+885dac	Wrong scenario number.
+885dd8	Saved.
+885df8	Saved.
+885e08	Unused
+885f84	Castle
+885f8c	Castle
+885f94	Ruler
+885fa0	Lord
+885fa8	Officers
+885fb0	Not Acted
+885fb8	Defence
+885fc0	Gold
+885fc8	Rice
+885fd0	Horses
+885fd8	Guns
+885fe0	Ironclad
+885fe8	Cannon
+885ff0	Troops
+885ff8	Control
+886000	Gold Balance
+88600c	Gold Income
+886018	Gold Expense
+886024	Rice Balance
+886030	Rice Income
+88603c	Rice Expense
+886048	Trader
+886050	Empty Castle
+886058	Hurt
+886060	Castle Type
+886068	Rice Month
+886074	Officers In
+886080	Units
+886090	Province
+886098	Main
+8860a0	Delegation
+8860ac	Troop Income
+8860b8	Horse Income
+8860c4	Gun Income
+8860d0	Recovered
+8860d8	Towers
+8860e0	Max Towers
+8860ec	Ronin
+8860f4	Ronin
+8860fc	Troop Cap
+886108	Cannon Used
+886114	Castle
+886118	Hall
+88611c	Gobo
+886124	Palace
+88612c	Temple
+886130	Fort
+886134	Town
+886198	Aggressive
+8861a4	Cautious
+8861b0	Domestic
+8861b8	Support
+8861e4	Not set
+8861ec	Unit
+886480	Choose the officer who will trade.
+8864a0	Trade
+8864a8	Choose the treasures to sell.
+8864c8	You would not have enough gold: cannot undo.
+8864fc	Choose the treasures to buy.
+88655c	Sell Treasures
+886568	Buy Treasures
+88657c	No castle set.
+88658c	No officer can act.
+8869c4	Main
+8869c8	Fort
+8869cc	%s Province, %s Castle
+8869e8	Switch to %s
+8869f8	Yearly Balance
+886a04	Monthly Balance
+886aec	No castle set.
+886b5c	Status
+886b64	Military
+886b6c	Economy
+886d34	Recruit
+886d3c	Choose the ronin to hire.
+886d5c	No ronin here.
+886e00	Unify Japan
+886e0c	Unify Japan
+886e18	Unify Japan
+886e24	Unify %s
+886e2c	Other Clans
+886e38	Defeat %s
+886e40	Take %s
+886e48	Kyoto: Meet Shogun
+886e5c	Kyoto: Aid Shogun
+886e70	Kyoto: Oust Shogun
+886e84	Other Clans
+886e90	Encircle %s
+886ea0	Break Encirclement
+886eb0	Court Title
+886ebc	Gain War Talent
+886ecc	Gain Political Talent
+886edc	Gain Intellect Talent
+886eec	Hold Tea Ceremony
+886ef8	Hold Tournament
+886f08	Strengthen %s
+886f14	Secure Rice
+886f20	Secure Troops
+886f2c	Build Ironclads
+886f38	Raise Prestige
+886f44	Unify %s Province
+886f50	Honganji Rises
+886f5c	Unify Japan
+886f68	Unite the whole country
+886f78	Goal Achieved
+886f84	Take the other main castles in %s.\n
+886fb0	Take the other main castles in %s.\n
+886fdc	and %d more
+886fe4	 must be taken.\n
+886ff4	Form a corps led by %s\nwith %d or more troops.\n
+887024	Bring the corps of commander %s\nto %d or more troops.\n
+88704c	Move the corps of commander %s\nto a tile next to %s.
+88707c	Take the other main castles in the Home Provinces.\n
+8870ac	Take the other main castles\nof the %s shogunate.\n
+8870e0	and %d more
+8870e8	Take %s in Yamashiro.\n
+8870fc	Take the other main castles in %s.\n
+887128	and %d more
+887130	Take the other main castles in %s.\n
+88715c	and %d more
+887164	Raise Prestige to %d.\n
+887180	Gain a court title of %s or higher.
+8871a0	Gain the title of Regent.
+8871b8	Gain %d more officers with War or\nCommand of 75+, or with War and\nCommand of 140+ in total.\n(%d such officers in all.)
+88723c	Gain %d more officers\nwith Politics of 75+.\n(%d such officers in all.)
+887290	Gain %d more officers\nwith Intellect of 75+.\n(%d such officers in all.)
+8872e4	Station 10 officers who own tea\nutensils of grade 4 or better\nin the daimyo's home castle.
+88732c	Station 5 officers with the calling\n"Swordsman" in the daimyo's home castle.
+887364	Fill every tile in the domains of all\ncastles in %s with developed land.\nLv1 paddies, towns and villages do not\ncount, nor do buildings.\nRivers need no flood control.
+8873e8	Stockpile %d+ rice in total.\n(Current total: %d)
+887418	Muster %d+ troops in total.\n(Current total: %d)
+887448	Gain an officer with Gun aptitude A or better.\n
+887470	Gain an officer with Navy aptitude A or better.\n
+887498	Take control of a castle with a port.\n
+8874b4	Station officers with Gun aptitude A+\nand Navy aptitude A+ in one of your\ncastles with a port, and have\n5000 gold ready there.
+887514	Station an officer with Navy aptitude A+\nin one of your castles with a port,\nand have 5000 gold ready there.
+88755c	Station an officer with Gun aptitude A+\nin one of your castles with a port,\nand have 5000 gold ready there.
+8875a4	Have 5000 gold ready in one of\nyour castles with a port.
+8875cc	Raise Prestige to %d+.\n(Current Prestige: %d)
+8875f8	Take the other castles in %s.\n
+887624	Take the other main castles in %s.\n
+887650	and %d more
+887658	* Unite by force\nRule all 64 main castles in the country.\n* Unite by alliance\nBecome Shogun, hold %d or more main\ncastles and ally with all other daimyo.
+887778	Unify Region
+887784	Defeat a Clan
+887790	Shogun and Court
+8877a0	Personnel
+8877ac	Development
+8877b8	Other
+887c80	Items
+887c88	Items
+887c90	Court Title
+887c98	Court Title
+887ca0	Choose the officer to reward or punish.
+887cc0	Reward
+887cc8	Give Treasure
+887cd4	Seize Treasure
+887ce0	Give Title
+887cec	Strip Title
+887cf8	Give the treasures.
+887d08	No treasure to give is chosen.
+887d28	Seize the treasures.
+887d3c	No treasure to seize is chosen.
+887d60	Titles
+887d6c	Titles
+887d78	Give the title.
+887d88	No title to give is chosen.
+887da8	Strip the title.
+887dbc	The title cannot be stripped.
+887dd8	Treasures
+887de4	Treasures
+887df0	Treasures
+8882c8	Creating the sound effect object failed.
+8882f0	Initialising sound effects failed.
+888308	Creating the music object failed.
+888330	Initialising music failed.
+888354	Please insert the DVD-ROM of "Nobunaga no Yabou: Reppuuden with Power-Up Kit".
+8883a0	Nobunaga no Yabou: Reppuuden with Power-Up Kit
+88856c	Click a mouse button.
+888610	Choose the officer to banish.
+888630	Banish
+888724	Name
+88872c	Leader
+888738	Direction
+888740	Corps
+888748	Domestic
+888750	Task
+888758	Target
+888760	Work time left
+888770	Troops
+888778	Type
+888780	Ofcrs.
+888788	Daimyo
+888794	Castle
+88879c	Target Pos.
+8887a8	Coords
+8887b0	Province
+8887b8	Gold
+8887c0	Rice
+8887c8	Horses
+8887d0	Guns
+8887d8	Rice Months
+8887e4	Movement
+8887f4	Escort Troops
+8887fc	Action
+888804	Troops
+88880c	Ofcrs.
+888814	Corps
+88881c	Build
+888824	Develop
+888848	?
+888858	?
+888860	Yes
+888864	No
+888874	Not set
+8888cc	Status
+8888d4	Develop
+8888dc	Military
+88890c	Choose a castle to command.
+88892c	Not your castle.
+888948	Choose a castle to command.
+888968	Not your castle.
+888984	Court Title
+88898c	Imp. Permit
+888994	Punish
+88899c	Enemy of Court
+8889a4	Recommend
+8889ac	Punish
+8889b4	Enemy of Court
+8889bc	-
+8889c0	Choose a castle to command.
+8889e0	Not your castle.
+8889fc	You rule only one castle,\nso you cannot move.
+888a24	You rule only one castle,\nso you cannot summon.
+888a4c	No officer can move.
+888a68	No officers can be summoned.
+888a84	Wait and see?
+888a94	Unset Officer
+888aa0	Beginner
+888aa8	Advanced
+888ab0	Sc.%s %s  %4d/%2d      %-16s %sP  %02d/%02d/%02d %02d:%02d:%02d
+888b14	Saved game of the base Reppuuden
+888b30	This saved game cannot be used.
+888b54	Unset Officer
+888b60	%-16s %sP
+888d3c	%d/%d
+888d48	Independent
+888d54	Ikko Uprising
+888d68	Independent
+888d74	Ikko Uprising
+888d88	Effect
+888d9c	Height
+888db0	Gate (%s) %d 
+888de8	Post
+888df0	Daimyo
+888df8	Level
+888e0c	Not set
+888e3c	Post Info
+8890d8	Year
+8890dc	Month
+8890e0	Month Counter
+8890f0	Start Year
+889100	Start Month
+889110	Scenario No.
+889120	Play Sound Effects
+88912c	Can Play Sound Effects
+889144	Play Music
+889150	Can Play Music
+889180	Not set
+889188	-
+889194	-
+889198	Not enough memory.
+889360	The application could not be initialised.
+889474	-
+88947c	-
+889484	-
+889490	-
+889498	-
+88949c	-
+8894a4	-
+8894ac	-
+8894b4	-
+8894c0	-
+8894c8	-
+8894d0	-
+8894d8	-
+8894dc	-
+8894e4	-
+8894ec	-
+8894f4	-
+8894fc	-
+889504	-
+88950c	-
+889514	-
+88951c	-
+889524	-
+88952c	-
+889534	-
+88953c	-
+889544	-
+88954c	-
+889554	-
+88955c	-
+889564	-
+88956c	-
+889574	-
+88957c	-
+889584	-
+88958c	-
+889594	-
+88959c	-
+8895a4	-
+8895ac	-
+8895b4	-
+8895bc	-
+8895c4	-
+8895cc	-
+8895d4	-
+8895dc	-
+8895e8	-
+8895f4	-
+889600	-
+889608	-
+889614	-
+88961c	-
+889628	-
+889630	-
+889634	-
+889640	-
+889648	-
+889650	-
+889658	-
+889660	-
+889668	-
+889670	-
+889678	-
+889680	-
+889688	-
+889690	-
+889698	-
+8896a0	-
+8896a8	-
+8896b4	-
+8896bc	-
+8896c4	-
+8896cc	-
+8896d4	-
+8896dc	-
+8896e4	-
+8896ec	-
+8896f4	-
+8896fc	-
+889708	-
+88970c	-
+889714	-
+88971c	-
+889724	-
+88972c	-
+889734	-
+88973c	-
+889744	-
+88974c	-
+889754	-
+88975c	-
+889764	-
+88976c	-
+889774	-
+889780	-
+889788	-
+889790	-
+88979c	-
+8897a4	-
+8897b0	-
+8897b8	-
+8897c4	-
+8897cc	-
+8897d4	-
+8897dc	-
+8897e8	-
+8897f0	-
+8897f8	-
+889800	-
+889808	-
+889810	-
+889818	-
+889820	-
+889828	-
+889834	-
+88983c	-
+889844	-
+88984c	-
+889854	-
+88985c	-
+889864	-
+88986c	-
+889874	-
+88987c	-
+889884	-
+88988c	-
+889894	-
+88989c	-
+8898a4	-
+8898b0	-
+8898b8	-
+8898c4	-
+8898d0	-
+8898d8	Dewa
+8898e0	Kyushu
+8898e8	Chugoku
+8898f0	Mutsu
+8898f8	Kanto
+889900	Kinki
+889908	many provinces
+889914	-
+88991c	-
+889924	-
+88992c	-
+889934	-
+889ac0	Christian
+889acc	Kyoto Drive
+889ad8	Outlook
+889ae4	Views
+889af0	Speech
+889af8	Max Duty
+889b04	Duty
+889b0c	Compat.
+889b14	Lifespan
+889b1c	Birth Parent
+889b28	Monk
+889b30	Swordsman
+889b38	Tea Master
+889b40	Ninja
+889b48	Born
+889b50	Sex
+889b58	Circle
+889b60	Arrow
+889b68	Snake
+889b70	Yoke
+889b78	Moon
+889b80	Geese
+889b88	Scale
+889b90	Crane
+889b98	M. Guns
+889ba0	Charge
+889ba8	Fire Pot
+889bb0	Volley
+889bb8	Diplomacy
+889bc0	Recruit
+889bc8	Build
+889bd0	Comm.
+889bd8	Farm
+889be0	Navy
+889be8	Guns
+889bf0	Cav.
+889bf8	Inf.
+889c00	Intel
+889c08	Cmd.
+889c10	War
+889c18	Politics
+889c20	Face No.
+889c28	Given
+889c2c	Family
+889c30	Name
+889c38	Not set
+889d50	Princess
+889d58	Historical Officer
+889d64	New Woman
+889d70	New Man
+889d7c	This face is used by\n%s.\nSwap them?
+889f54	Origin 2
+889f5c	Origin
+889f64	Formation
+889f6c	Skills
+889f74	Stats
+88a110	There is no scenario data.\nIf reinstalling the game does not help,\nplease contact user support.
+88a1e8	CG No.
+88a1f4	Owner
+88a200	Aptitude Effects
+88a20c	Effect
+88a214	Special
+88a220	Calling
+88a228	Unit Type
+88a230	Grade
+88a238	Type
+88a240	Treasure
+88a248	Grade %d
+88a250	Retainer
+88a294	Build Free Market
+88a2a0	Gunsmith Visit
+88a2b0	Missionary Visit
+88a2bc	Shogunate Post
+88a2cc	Hold Tea Ceremony
+88a2d8	Hold Tournament
+88a2e8	The Eccentric's Prank: Cold Bath
+88a304	The Eccentric's Prank: Go
+88a320	Becoming Shogun
+88a330	Sword Lessons
+88a33c	End of the Tenbun War
+88a34c	The Furious Incense
+88a358	Birth of the Dragon of Echigo
+88a368	Sunset of a Great House
+88a374	Death in Protest
+88a37c	The Ten Sanada Braves
+88a38c	Lesson of the Three Arrows
+88a398	Pact at Zentokuji
+88a3a8	A True Kuroda Warrior
+88a3bc	Parting at Hitotoribashi
+88a3cc	Mogami Father and Son
+88a3dc	Nagamasa Weds Ichi
+88a3ec	The New Zhuge Liang
+88a3fc	Kannonji Disturbance
+88a408	A Mediocre Lord Steps Down
+88a414	Nikai Kuzure Incident
+88a424	Heroes Know Heroes
+88a438	Kanto Kanrei
+88a448	A Young Lord's Troubles
+88a458	Fathers, Sons, Brothers
+88a464	Yoshinobu's Treason
+88a470	The Tonsure
+88a478	Ieyasu's Agonising Choice
+88a488	Nobuyasu Weds Gotoku
+88a498	Kiyosu Alliance
+88a4a4	Ieyasu Weds Sena
+88a4b4	From Hashiba to Toyotomi
+88a4c4	Three Cups of Tea
+88a4d0	From Kinoshita to Hashiba
+88a4e0	Divided Labour
+88a4e8	Sandals Kept Warm
+88a4f4	Nanban Wisdom: The Globe
+88a510	Nanban Wisdom: The Clock
+88a52c	The Honnoji Incident
+88a538	Building Azuchi
+88a544	Building Azuchi Castle
+88a554	Burning of Mt. Hiei
+88a560	Burning of Mt. Hiei: Prologue
+88a574	Renaming Gifu
+88a580	Battle of Okehazama
+88a590	Farewell, Viper
+88a5a0	Meeting at Shotokuji
+88a5b0	Nobunaga Weds Kicho
+88a5c0	The Ranjatai Gift
+88a5cc	Christianity Arrives
+88a75c	Choose the officer who will be daimyo in %s.
+88a780	No officer to move is chosen.
+88a81c	Back
+88a824	Start as Adopted Son
+88a834	Start with Rebellion
+88a844	Fictional Start
+88a95c	Start from November 1589
+88a978	Start from January 1586
+88a990	Start from March 1584
+88a9a8	Start from April 1583
+88a9c0	Start from September 1577
+88a9d8	Start from March 1551
+88a9f0	Start from March 1582
+88aa08	Start from September 1570
+88aa20	Start from May 1560
+88aa38	Start from March 1546
+88aa64	Saved.
+88ab18	Event Gallery
+88ab28	New officers and treasures
+88ab3c	New daimyo mode
+88ab50	Short play mode
+88ab68	Normal play mode
+88ab7c	Resume from a saved game
+88ad3c	Could not allocate memory.
+88ad5c	Wrong file length. The data may be damaged.
+88ad98	Could not create the file [%s].
+88adec	Treasure List
+88af78	Karuta
+88af80	Instrument
+88af88	Tobacco
+88af90	Telescope
+88af98	Cross
+88afa0	Nanban Clock
+88afac	Compass
+88afb4	Go Board
+88afbc	Shogi Board
+88afc4	Abacus
+88afcc	Painting
+88afd4	Map
+88afdc	War Chronicle
+88afe8	Buddhism Book
+88aff0	Literature Book
+88aff8	Imported Book
+88b000	Building Book
+88b008	Commerce Book
+88b010	Farming Book
+88b018	Learning Book
+88b020	Navy Book
+88b028	Ninja Book
+88b030	Medical Book
+88b038	Strategy Book
+88b040	Gunnery Book
+88b048	Sword Book
+88b050	Hawk
+88b054	Horse
+88b05c	Arms
+88b064	Pistol
+88b06c	Matchlock
+88b074	Ranged
+88b080	Blade
+88b088	Tea Ware
+88b094	%s +%d
+88b09c	%s
+88b148	The map data may be damaged.
+88b51c	Ironclad
+88b524	Atakebune
+88b52c	Sekibune
+88b534	Bows
+88b538	Pikes
+88b540	No
+88b548	Yes
+88b54c	No
+88b550	Amb.
+88b558	Taunt
+88b560	Conf.
+88b568	Fine
+88b570	None
+88b578	Crane/Geese
+88b584	Moon/Yoke
+88b590	Yoke/Circle
+88b59c	Arrow/Snake
+88b5a8	Rice
+88b5b0	Strat.
+88b5b8	Aide
+88b5c0	C-in-C
+88b5c8	Mound
+88b5d0	Fence
+88b5d4	Hill
+88b5d8	Citadel
+88b5e0	Tower
+88b5e4	Sea
+88b5e8	Sand
+88b5f0	Paddy
+88b5f8	Marsh
+88b600	Village
+88b604	Forest
+88b608	Town
+88b60c	Bailey
+88b614	River
+88b618	Bare Land
+88b620	Moat
+88b624	Woods
+88b628	Field
+88b62c	Shallows
+88b634	Grassland
+88b63c	W
+88b640	S
+88b644	E
+88b648	N
+88b64c	Join
+88b654	Retire
+88b65c	Guard
+88b664	Attack
+88b66c	Gate
+88be1c	Ikko Uprising
+88be28	Independent
+88be34	?
+88c108	Cancel the command
+88c120	Retreat from the battlefield
+88c134	Order a retreat
+88c14c	Order to join the formation
+88c168	Order to hold the position
+88c184	Order to attack the enemy
+88c1a0	Change the policy of your units
+88c1bc	Rearm as bowmen
+88c1d0	Rearm as spearmen
+88c1e8	Rearm as foot soldiers
+88c200	Change the unit's arms
+88c218	Climb over the castle wall
+88c234	Destroy an adjacent fence or bank
+88c250	Build an earth bank of height 1
+88c268	Build a fence that stops charges
+88c280	Build, destroy, climb walls etc.
+88c29c	Tempt an enemy officer to defect
+88c2bc	Call over an enemy officer who promised to defect
+88c2e0	Send out the reserves
+88c2f8	Raise the morale of your corps
+88c310	Demand the castle's surrender
+88c328	End confusion or taunting
+88c344	Change the formation's type or facing
+88c360	Send a fast horse to a unit
+88c374	Reduce an enemy unit's fast horses
+88c38c	Have the enemy strategist dismissed
+88c3a8	Make enemy units fight each other
+88c3c0	Confuse the units in the enemy formation
+88c3dc	Lower the morale of the enemy corps
+88c3f4	Set fire to an adjacent tile
+88c408	Taunt an enemy unit
+88c41c	Confuse an enemy unit
+88c430	Use a stratagem
+88c440	Attack an enemy unit
+88c530	Cancel the attack
+88c540	Attack with every unit in the formation
+88c55c	Attack from afar with cannon
+88c574	Attack with several units at once
+88c590	Attack from afar with guns
+88c5a8	Attack from afar with bows
+88c5c0	Charge an enemy unit with cavalry
+88c5d8	Make a normal attack
+88c6cc	Surrender the castle?
+88c8e8	Could not open the file [%s].
+88c920	Ironclad
+88c928	Cannon
+88c930	Status
+88c938	Policy
+88c940	Troops
+88c948	Action
+88c950	Duty
+88c958	Daimyo
+88c96c	Def.
+88c974	Atakebune
+88c97c	Regular
+88c984	-
+88cf34	Skill
+88cf3c	Info
+88dbe0	-

@@ -1,0 +1,777 @@
+@9000
+To arms, to arms! An intruder! Seize them!
+
+@9000.1
+Like a moth flying into the flame! An intruder! To arms, to arms!
+
+@9000.2
+My eyes are not so easily fooled! An intruder! To arms, to arms!
+
+@9000.3
+An intruder! Seize them at all costs!
+
+@9000.4
+Guards! An intruder!
+
+@9001
+To be caught in a place like this... the worst blunder of my life.
+
+@9001.1
+H-How bitter...
+
+@9001.2
+Caught here and not on a battlefield... how bitter.
+
+@9001.3
+Such tight security... I misjudged the enemy's strength.
+
+@9001.4
+Now that it has come to this... there is nothing to be done...
+
+@9002
+To escape from {C219}... a skilled one indeed... It can't be helped... Let's turn back.
+
+@9002.1
+Ugh... they got away. When they show up next time, {C219} will catch them for sure!
+
+@9003
+Not bad.
+
+@9003.1
+Not bad at all.
+
+@9004
+Not bad.
+
+@9004.1
+Not bad at all.
+
+@9005
+To think I would fail... It can't be helped. I'll withdraw to {v0138}.
+
+@9005.1
+A blunder... Now it has come to this, there is no choice. I'll withdraw to {v0138}.
+
+@9005.2
+They're quite good... I'll make myself scarce for now.
+
+@9006
+A daimyo cannot be targeted.
+
+@9007
+This officer has already promised to defect. They cannot be targeted.
+
+@9008
+This officer has already promised to rebel. They cannot be targeted.
+
+@9009
+Spreading more rumours about this officer will have no effect.
+
+@9010
+Will you side with the {v0136}, led by {C2}, in this coming battle?
+
+@9010.1
+Will you promise to side with the {v0136}, whom {C2} serves, in this coming battle?
+
+@9010.2
+The {v0236} have no future. Side with us, the {v0136}, in the coming battle, and serve me.
+
+@9010.3
+Serving the {v0236}, you will never raise the {v0233} name. Will you come over to us in the coming battle?
+
+@9010.4
+The {v0136} are certain to win the coming battle. You will be treated well. Will you not turn to the {v0136} when we fight?
+
+@9010.5
+{C15}, side with us in the coming battle and the highest honours in the attack on the {v0237} will be yours.
+
+@9011
+{v0132} seems to have been invited to defect by another clan.
+
+@9012
+{v0132}, who has already promised {v6f}, seems to have been invited to defect by another clan.
+
+@9013
+{C184}! My chance has come at last. From this moment my heart belongs to the {v0236}. Look forward to the coming battle.
+
+@9013.1
+{C184}! My chance has come at last. From this moment my heart belongs to the {v0236}. Until the battle, {C214}.
+
+@9013.2
+I was sick of my pointless days with the {v0136}. I, {v0132}, will side with the attackers.
+
+@9013.3
+I understand. From the next battle, I, {v0132}, will show what {v0134} of the {v0236} can do.
+
+@9014
+{C192}! I am counting on you! Join the {v0136}, and fight to your heart's content in the coming battle.
+
+@9014.1
+{C192}! I am counting on you! Then keep this secret until the battle...
+
+@9015
+So {v0332} has agreed to turn? With that, the coming battle is as good as decided.
+
+@9015.1
+Well done, {v0234}. Now we can attack the {v0336} without a care.
+
+@9016
+When your master changes, blood ties no longer matter. Whatever you may say, {C15}, I cannot accept such an offer.
+
+@9016.1
+I cannot believe Lord {v0234} is better than my lord. Is it not the {v0236} whose end is in sight?
+
+@9016.2
+I would never betray the {v0136}.
+
+@9016.3
+Shall we end this idle chatter? Then I must ask you to leave.
+
+@9016.4
+What nonsense is this? You want me to change sides? {C184}, how ridiculous.
+
+@9016.5
+Foolishness... I will not listen to such a shameful proposal.
+
+@9017
+It seems {v0234}'s loyalty will not be easily shaken. I had better leave at once.
+
+@9018
+We are of the same family, after all. Will you not come over to the {v0136}, as {C2} has?
+
+@9018.1
+I have come today for one reason only. The {v0236} have no future. Will you serve me, {v0134}, from now on?
+
+@9018.2
+We will not treat you badly. Would you lend your strength, {C15}, to my lord?
+
+@9018.3
+Serving the {v0236}, you will never raise the {v0233} name.
+
+@9018.4
+We will not treat you badly. Would you lend your strength, {C15}, to my lord?
+
+@9018.5
+Serving the {v0236} will do you no good, {C15}.
+
+@9019
+{v0132} seems to have been invited to rebel by another clan.
+
+@9020
+{v0132}, who has already promised {v6f}, seems to have been invited to rebel by another clan.
+
+@9021
+We may be related by blood, but when your master changes you are as good as strangers. I decline such an offer.
+
+@9021.1
+However kindly I look at it, I cannot believe Lord {v0234} is better than my lord.
+
+@9021.2
+At least the {v0136} is a far more comfortable place than the {v0236}.
+
+@9021.3
+{C184}! Your master is not nearly of a calibre to match me.
+
+@9021.4
+There is simply no comparing my lord with your master, a lowborn creature like {v0332}.
+
+@9021.5
+Stay? I am what I am only because of the {v0136}.
+
+@9021.6
+It is useless, whatever you say. I happen to be the most loyal servant of the {v0136}.
+
+@9021.7
+What nonsense is this? You want me to change sides? {C184}, how ridiculous.
+
+@9021.8
+{C184}, you jest... Even comparing my lord with your master is presumptuous.
+
+@9021.9
+Foolishness... I will not listen to such a shameful proposal.
+
+@9022
+It seems {v0234}'s loyalty will not be easily shaken. I had better leave at once.
+
+@9023
+I shall leave the {v0136} at once, so please guide me.
+
+@9023.1
+Now that it is settled, the sooner the better. I shall go to Lord {v0237} at once.
+
+@9023.2
+I have no duty and no regret left for the {v0136}. I shall set out at once.
+
+@9024
+{C192}! I am truly grateful for your resolve, {C15}.
+
+@9025
+So {v0232} has agreed to turn? Well done indeed, {v0332}.
+
+@9026
+From now on Lord {v0237} is my master. Until the appointed day, {C214}.
+
+@9026.1
+I understand. I shall pick my moment and slip away.
+
+@9026.2
+...Very well... One day I shall surely come to the {v0236}.
+
+@9027
+{C15}, I have heard rumours that {v0334} has been slighting you of late... Does anything come to mind?
+
+@9027.1
+I know well your loyalty to {v0334}, {C15}. But {v0334} is not one to value such loyalty.
+
+@9027.2
+{C15}... Say nothing, just look at this. It will show you well what {v0334} thinks of you.
+
+@9028
+Lord {v0237}, {v0232} seems to have begun spreading rumours about {v0132}.
+
+@9029
+{C184}! My lord and I are of one heart. There could never be such a rift between us.
+
+@9029.1
+It is useless to try to come between my lord and me. Slander will not shake the unity of the {v0136}.
+
+@9029.2
+Do you mean to insult my lord, {C15}? Depending on your answer, you will pay for it... Answer me, {C15}...
+
+@9030
+To say nothing comes to mind... would be a lie... What can my lord be thinking...?
+
+@9030.1
+Now that you mention it, my lord has been rather cold to me lately... It does worry me.
+
+@9030.2
+Heh... No, that's absurd... It can't... no... wait... now that you mention it...
+
+@9031
+Lord {v0234}, the rumours have worked. {v0132} now seems to distrust the {v0137}, whom they serve.
+
+@9032
+{C192}, {v0234}'s rumours have worked. Well done indeed.
+
+@9033
+I hear {C15} says openly that endurance is the way to survive... Is that how a {C177} born into this age of war should live?
+
+@9033.1
+The world says that might is right. But in so foul a world, should we not at least keep ourselves untainted?
+
+@9033.2
+I hear {C15} is always saying that "might is right"... Is that not far too sad a way to live?
+
+@9034
+{C15}, in this troubled age you cannot survive unless you bow to the strong.
+
+@9034.1
+Trusting yourself is well and good, but confidence can turn to overconfidence. Living that way, do you think the {v0233} name will endure?
+
+@9034.2
+No one can live alone. Learning to endure is never a bad thing.
+
+@9035
+Well, {C15}... it seems we thought alike all along. {C184}, forgive me.
+
+@9035.1
+{C15}, you still seem to believe in enduring, but a path is something you carve out with your own hands!
+
+@9035.2
+If you see this line, the other officer's view of Prestige has been lost. Sorry, but please look into it.
+
+@9036
+{C15}... are you not trusting a little too much in your own strength? Cast aside such dangerous thoughts. Sometimes one must endure.
+
+@9036.1
+Well, {C15}... it seems we thought alike all along. {C184}, forgive me.
+
+@9036.2
+If you see this line, the other officer's view of Prestige has been lost. Sorry, but please look into it.
+
+@9037
+Well, {C15}... it seems we thought alike all along. {C184}, forgive me.
+
+@9037.1
+{C15}, you always say that serving a great power is the way to survive... Is that not a feeble thought for a {C177} born into this age?
+
+@9037.2
+If you see this line, the other officer's view of Prestige has been lost. Sorry, but please look into it.
+
+@9038
+{C15}, it seems you still wish to trust in your own strength... but serving a strong power is the way to preserve your house.
+
+@9038.1
+Well, {C15}... it seems we thought alike all along. {C184}, forgive me.
+
+@9038.2
+If you see this line, the other officer's view of Prestige has been lost. Sorry, but please look into it.
+
+@9039
+If you see this line, my own view of Prestige has been lost. Sorry, but please look into it.
+
+@9040
+If you see this line, my own view of Prestige has been lost. Sorry, but please look into it.
+
+@9041
+I understand what {C15} is saying, but I have no intention of changing how I live.
+
+@9041.1
+{C184}, is that all {C15} has to say? Then, as I am a busy person, I will take my leave.
+
+@9041.2
+...My, how that tongue of yours does run on. If you have time to preach to others, why not go and practise your swordplay?
+
+@9041.3
+Whatever others may say, this is the path I live by. ...I have no intention of changing my beliefs. Please leave.
+
+@9041.4
+Trying to change someone's heart... It seems {C15} has never heard that faith saves the faithful. Please go home.
+
+@9042
+{C190}, there is some truth in what {C15} says... I must reconsider my views a little.
+
+@9042.1
+I see... You are quite right. I feel as if the scales have fallen from my eyes. My thanks, {C15}.
+
+@9042.2
+Hmm... I see. Everything {C15} says is perfectly reasonable. I have heard some fine words today.
+
+@9043
+{C190}, there is some truth in what {C15} says... I must reconsider my views a little.
+
+@9043.1
+I see... You are quite right. I feel as if the scales have fallen from my eyes. My thanks, {C15}.
+
+@9043.2
+Hmm... I see. Everything {C15} says is perfectly reasonable. I have heard some fine words today.
+
+@9044
+You stand in the way of destroying the {v0236}. You must die.
+
+@9044.1
+So that we may take {v0238}, you will die here. ...Prepare yourself!
+
+@9045
+I bear you no grudge, but for the sake of the {v0136}, you must die.
+
+@9045.1
+By order of Lord {v0334}, you must die. Prepare yourself.
+
+@9046
+A waste of effort... You underestimated the {v0133} band. I knew you were coming long ago!
+
+@9046.1
+I, {v0132}, will not fall to the likes of you.
+
+@9047
+Trying to assassinate me... Laughable.
+
+@9047.1
+Did you think you could kill me with so little skill? How naive! ...{v0234}.
+
+@9048
+You seem not to know my skill, I who am famed as a master swordsman. With your skill, you cannot kill me.
+
+@9048.1
+{C184}, what was that swordplay? Allow me to give you a stern lesson.
+
+@9049
+I never knew the {v0236} had so skilled a kunoichi... I let my guard down... {C185}
+
+@9049.1
+So you are the skilled woman ninja I heard rumours of! I let my guard down... {C185}
+
+@9050
+I let my guard down... I never knew there was such a woman... {C185}
+
+@9050.1
+Slain by a woman... How careless... {C185}
+
+@9051
+For my ninja arts, this is no trouble at all.
+
+@9051.1
+Run through the dark, leave no trace, and vanish into the dark again: that is the ninja's law... My task is done. Farewell.
+
+@9051.2
+Now you know my power...
+
+@9052
+Well, I managed to kill {v0232}...
+
+@9052.1
+Still alive, are you? You should have died.
+
+@9052.2
+Do not hate me. Hate this age of war. Farewell.
+
+@9053
+I bear no grudge against Lord {v0232}, but for the sake of the {v0136}, I will have your life.
+
+@9053.1
+...Prepare yourself.
+
+@9053.2
+...
+
+@9053.3
+{C15}... your very existence is a threat to the {v0136}. I will have your life.
+
+@9053.4
+This is all for the sake of the {v0136}. {C15}, prepare yourself!
+
+@9053.5
+{v0232}, foe of the {v0136}, by my lord's command I will have your life. Prepare yourself!
+
+@9054
+Fool!! You are a hundred years too early to stop my rule of the realm by force with such petty tricks!!
+
+@9054.1
+{C184}, I am not one to be struck down so easily.
+
+@9054.2
+How naive, {v0232}. Did you think you could defeat me with such swordplay?
+
+@9054.3
+My motto is "always on the battlefield". This is no surprise attack at all!
+
+@9055
+{C185}... You are {v0234} of Iga!? I should not have made you my enemy...
+
+@9055.1
+Wh-what a giant of a man! You monster!! ...{C185}...{C185}
+
+@9055.2
+Hm! Black garb... An assassin of the {v0236}... S-so strong... {C185}
+
+@9055.3
+Slurp... What fine tea... {C185} D-damn... It was poisoned... {C185}
+
+@9055.4
+{C185}... {v0132}... the blunder of a lifetime...
+
+@9055.5
+Who goes there! Ugh... {C185}...
+
+@9055.6
+{C185}... Curse you, coward... I will haunt the {v0236} for ever...
+
+@9055.7
+{C185}... To fall in battle is one thing... but to die like this...
+
+@9055.8
+Wha! What are you doing! ...{C185}... An assassin of the {v0236}... {C185}
+
+@9055.9
+A spear from under my feet! D-damn... the {v0236}... how vile... {C185}
+
+@9055.10
+Ugh! This pain... A poisoned arrow! So, the {v0236}... {C185}...
+
+@9056
+Perish into the darkness.
+
+@9056.1
+I had heard {v0232} was a warrior of great valour... Not much of one, it turns out.
+
+@9056.2
+Well, I managed to kill {v0232}...
+
+@9056.3
+Still alive, are you? You should have died.
+
+@9056.4
+By my lord's command, I have taken your life.
+
+@9056.5
+Do not hate me. Hate this age of war. Farewell.
+
+@9057
+{v0132} of the {v0136} has been assassinated by an unknown hand.
+
+@9058
+Without {v0232}, the {v0236} is nothing to fear.
+
+@9058.1
+To strike down {v0234}, who shares the {v0333} blood, without batting an eye... Even as my own vassal, a fearsome man.
+
+@9058.2
+As expected of {v0332}. Such a task is no trouble at all.
+
+@9058.3
+I see, so you struck down {v0232} in fine style. {v0332}'s skill is remarkable.
+
+@9058.4
+{v0332} has easily killed {v0232}, whom we could not beat in battle. {C22} is worth more than thousands of soldiers.
+
+@9058.5
+Splendid, {v0332}! I can just picture the {v0236} running about in panic.
+
+@9059
+What! {C13} has been killed!? And the killer is... {v0332}!? Such a cowardly trick... As a fellow {v0133}, I am ashamed!
+
+@9059.1
+What! {C13} assassinated by an agent of the {v0336}! Curse them, what a cowardly act...
+
+@9059.2
+{C13} has been assassinated... So the {v0336} were behind it. To lose a pillar of our house like this...
+
+@9059.3
+What, {C13} assassinated? By the ninja of the {v0336}... The {v0336}... I will remember this...
+
+@9059.4
+I have not seen {C13} about... What, killed by an agent of the {v0336}!? Grrr... the {v0336}... I will not forget this...
+
+@9060
+Show them the terror of {C220}! Spread out and set the fires, {C183}!
+
+@9060.1
+Follow me, {C183}! Show them the skill of {C220}!
+
+@9061
+It seems that even for us, breaking the strength of {v0b32} will not be easy.
+
+@9061.1
+Tch... The weather has turned. Even we cannot set fires in this. Let us withdraw for now...
+
+@9062
+Everyone, at the signal, set fire to {v0b32} as planned... Understood?
+
+@9062.1
+A fine wind is rising... There will be no better night to burn {v0b32} to a cinder.
+
+@9062.2
+Towers, gates, stone walls, anything will do. Weaken {v0b32} as much as you can... Scatter!
+
+@9062.3
+Ready, everyone? We now set fire to {v0b32}. If we succeed, the way ahead opens for the {v0136}. Let's go!
+
+@9063
+...Rain again... Trying a ploy in the rainy season was asking too much, it seems... No help for it, we withdraw.
+
+@9063.1
+{C192}! Snow... In the snow our black garb will only stand out. No help for it, we withdraw.
+
+@9063.2
+...As expected of {v0b32}. With guards this tight, we cannot lay a finger on it... We will come back another time...
+
+@9063.3
+No opening to exploit... It is a pity, but let us withdraw for now...
+
+@9063.4
+...The wind has changed... This is no more than a bonfire now... Let us withdraw before they grow wary.
+
+@9063.5
+{C190}... I never thought {v0b32} would be so closely guarded... It cannot be helped. Let us withdraw.
+
+@9064
+The rice and the towers are burning! Now you know our power... {C184}
+
+@9064.1
+{C184}, burn, burn! Let the rice and the towers burn to ashes! {C184}... {C184}!
+
+@9064.2
+At this rate, the fire will reach the granary... {C184}
+
+@9064.3
+The fire has reached the granary... In that case, there is no need to linger!
+
+@9064.4
+{C192}, the fire has reached the granary! Let the men of {v0b32} suffer all they like... {C184}
+
+@9064.5
+{C192}, everything is burning! The towers, the granary... I will have a fine report to make.
+
+@9065
+The plot was a great success: the defence of {v0b32} is now {v65}, and its rice {v66}.
+
+@9066
+Now you know our power... {C184}! {v0b32} will be easier to attack now.
+
+@9066.1
+Not quite stripped bare, but {v0b32} seems much weakened.
+
+@9066.2
+{C184}, a fine wind. Even mighty {v0b32} is no match for these flames.
+
+@9066.3
+{C184}, even {v0b32} looks a sorry sight in a blaze like this. Everyone, we withdraw!
+
+@9066.4
+{C184}, the men of {v0b32} are running about in a panic. Right! We withdraw before they notice us.
+
+@9066.5
+With the fire this widespread, that should be enough. Everyone! We withdraw.
+
+@9067
+The plot succeeded: the defence of {v0b32} is now {v65}.
+
+@9068
+Only independent powers' castles are left, so no plots can be used.
+
+@9069
+Plots cannot be used against independent powers.
+
+@9070
+...Wait a moment. {C24} has already promised to turn for us. Going there may be pointless.
+
+@9070.1
+{C24} clearly favours us. If I go in person, they will surely swear to turn on the battlefield.
+
+@9070.2
+{C24} may hesitate to betray the {v0336}, but if I go, they will swear to turn.
+
+@9070.3
+It is hard to imagine {C24} betraying the {v0336}... but if I go in person, I may be able to persuade them.
+
+@9070.4
+Even if I go in person, I cannot see {C24} turning to our side. It may be wasted effort.
+
+@9071
+...Wait, {C14}. {C24} has already promised to turn for us. I fear it is pointless...
+
+@9071.1
+Leave it to me. I will bring {C24} to turn and join our side without fail.
+
+@9071.2
+I am confident I can bring {C24} over to us. Still, things may go awry; please bear that in mind.
+
+@9071.3
+I am not very confident... but I will do what I can. With the right approach, they may agree.
+
+@9071.4
+I have no confidence at all this time. That one will not fall for petty schemes.
+
+@9072
+...Wait a moment. {C24} has already promised us to rebel. Going there may be pointless.
+
+@9072.1
+{C24} clearly favours us. If I go in person, they will surely swear to rebel.
+
+@9072.2
+{C24} may hesitate to betray the {v0336}, but if I go, they will swear to rebel.
+
+@9072.3
+It is hard to imagine {C24} betraying the {v0336}... but if I go in person, I may be able to persuade them.
+
+@9072.4
+Even if I go in person, I cannot see {C24} turning to our side. It may be wasted effort.
+
+@9073
+...Wait, {C14}. {C24} has already promised us to rebel. I fear it is pointless...
+
+@9073.1
+Leave it to me. I will talk {C24} into rebelling against the {v0336} without fail.
+
+@9073.2
+I am confident I can lead {C24} to rebel. Still, things may go awry; please bear that in mind.
+
+@9073.3
+I am not very confident... but I will do what I can. With the right approach, they may agree.
+
+@9073.4
+I have no confidence at all this time. I hear that one is deeply loyal.
+
+@9074
+With my cunning, sowing doubt in {C24} will be easy.
+
+@9074.1
+Sowing doubt in {C24} is simple enough... but I cannot say it is certain.
+
+@9074.2
+{C24} is deeply loyal, but perhaps I could sow some doubt.
+
+@9074.3
+Whatever I do, {C24}'s loyalty will not waver.
+
+@9075
+Leave it to me. I will sow doubt in {C24} without fail.
+
+@9075.1
+I am confident I can sow doubt in {C24}. Still, things may go awry; please bear that in mind.
+
+@9075.2
+I am not very confident... but I will do what I can. With the right words, I may sow doubt.
+
+@9075.3
+I have no confidence at all this time. That one is not to be misled by cheap rumours.
+
+@9076
+With my cunning, swaying {C24} will be easy.
+
+@9076.1
+Swaying {C24} is simple enough... but I cannot say it is certain.
+
+@9076.2
+Shaking {C24}'s faith and convictions is hard... but I may yet manage it.
+
+@9076.3
+{C24}'s convictions are firm indeed. Bending them is beyond me.
+
+@9077
+Leave it to me. I will change {C24}'s convictions without fail.
+
+@9077.1
+I am confident I can bend {C24}'s convictions. Still, things may go awry; please bear that in mind.
+
+@9077.2
+I am not very confident... but I will do what I can. With the right approach, I may bend {C24}'s convictions.
+
+@9077.3
+I have no confidence at all this time. I hear that one is very stubborn.
+
+@9078
+With my skill, disposing of {C24} is as easy as twisting a baby's arm.
+
+@9078.1
+Nine times out of ten I can finish the job. But {C24} is highly skilled too. I must not let my guard down.
+
+@9078.2
+With {C24} as the target, it will not be easy. Yet with my skills, I may still do it.
+
+@9078.3
+With {C24} as the target, even my skills could not do it. It is impossible.
+
+@9079
+Leave it to me. I will send {C24} to the grave without fail.
+
+@9079.1
+I am confident I can dispose of {C24}. Still, things may go awry; please bear that in mind.
+
+@9079.2
+I am not very confident... but I will do what I can. With luck, I may strike them down unawares.
+
+@9079.3
+I have no confidence at all this time. I do not think I can catch that one off guard.
+
+@9080
+The weak points of {v0b32} are plain for anyone to see. I will surely wrap it in crimson flames.
+
+@9080.1
+It is not certain, but {v0b32} has many gaps. Setting it alight should not be hard.
+
+@9080.2
+{v0b32} is a famed stronghold and hard to set alight, but not without gaps. It is worth a try.
+
+@9080.3
+{v0b32} is a famed stronghold indeed, without the slightest gap to exploit. We had better give up.
+
+@9081
+Leave it to me. I will wrap {v0b32} in crimson flames without fail.
+
+@9081.1
+I am confident I can set {v0b32} ablaze. Still, things may go awry; please bear that in mind.
+
+@9081.2
+I am not very confident... but I will do what I can. If only I can catch {v0b32}'s guards off guard...
+
+@9081.3
+I have no confidence at all this time. I hear {v0b32} is proof against ninja.
+
+@9082
+Someone seems to have slipped into {v0b32}.
+
+@9083
+{v0132} of {v0b32} seems to be holding secret talks with someone.
+
